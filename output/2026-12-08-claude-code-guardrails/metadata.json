@@ -51,8 +51,8 @@
     "sources": "pass"
   },
   "post_sha256": "b463b6d6be09726d94cd33add5f5d5c7936aa69bdedf1d8ef88bd12dd8d4f6af",
-  "status": "draft",
-  "published": false,
+  "status": "published",
+  "published": true,
   "publication_attempts": [
     {
       "platform": "facebook",
@@ -60,5 +60,10 @@
       "exit_code": 1,
       "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token expired on 2026-12-08 13:00 PST"
     }
-  ]
+  ],
+  "publication": {
+    "platform": "facebook",
+    "post_id": "1479553115242043_122101453863574360",
+    "at": "2026-12-08T23:41:08.386866+00:00"
+  }
 }

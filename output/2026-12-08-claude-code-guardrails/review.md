@@ -30,3 +30,4 @@ Result: ready. Status: draft.
 ## Facebook publish
 Ran `scripts/publish_facebook.py --publish` once at 2026-12-08 22:20 UTC. Exit 1: Graph API HTTP 400, OAuthException
 190/463, the Page access token expired at 13:00 PST. Not retried. Draft stays unpublished.
+Retry at Juan's request (2026-12-08 23:4x UTC) with a working token: published, post 1479553115242043_122101453863574360.
