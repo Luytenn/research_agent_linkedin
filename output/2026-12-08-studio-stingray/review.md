@@ -30,3 +30,6 @@ Dropped: none. Not claimed: Stingray 1 release date beyond Canary 1/5 posts; any
 - Sources: pass (4 official Google pages + 1 extra Google blog post)
 
 Result: ready for review. Status: draft.
+
+## Facebook publish
+Attempted once with --publish at 2026-12-08 18:18 Lima. Exit 1: Graph API OAuthException 190/463, Page access token expired 2026-12-08 13:00 PST. Not retried. Dry run also crashes (KeyError 'approval') when approval comes from the standing policy; the --publish path is unaffected.
