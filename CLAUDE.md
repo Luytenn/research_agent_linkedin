@@ -29,13 +29,18 @@ Follow `.claude/skills/linkedin-research/SKILL.md` step by step. Summary:
 9. Update memory: `memory/topics.md`, `memory/research-history.md`, `memory/publishing-history.md`.
    Status is `draft` until publication is confirmed by a human.
 10. Commit to `main` with message `draft: YYYY-MM-DD <topic>` and push.
+11. Publish the new draft to the Facebook Page as described in Publishing, then commit and push again.
 
-## Publishing (Facebook only, approval-gated)
+## Publishing (Facebook Page only)
 - Only `scripts/publish_facebook.py` publishes, and only to the Facebook Page (Graph API).
-- Never run it with `--publish` on the agent's own initiative. It needs `approval` in the draft's
-  metadata.json, written by Juan, with `post_sha256` equal to the current linkedin_post.md hash.
-- Without approval the script exits 3. Agents must never write the approval block themselves.
-- Dry run: `python3 scripts/publish_facebook.py --draft output/<date>`.
+- Standing approval: `config/publish_policy.json` has `facebook_auto_publish: true`, granted by Juan
+  on 2026-12-08. After each new draft is committed, run
+  `python3 scripts/publish_facebook.py --draft output/<folder> --publish` once, then commit and push
+  the updated metadata.json.
+- Never publish a draft twice. The script refuses if the draft is already published.
+- Never change `config/publish_policy.json` yourself. Only Juan changes it.
+- LinkedIn is never published automatically.
+- Dry run: `python3 scripts/publish_facebook.py --draft output/<folder>`.
 
 ## Rules
 - Dates use America/Lima.

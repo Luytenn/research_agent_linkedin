@@ -3,9 +3,11 @@
 
 Safety gates (all must pass before any network call that publishes):
   1. --publish flag is given. Without it the script is a dry run and prints the payload.
-  2. output/<draft>/metadata.json has approval.approved == true and approval.approved_by set.
-  3. approval.post_sha256 equals the SHA-256 of the current linkedin_post.md, so any edit
-     after approval invalidates it.
+  2. The draft is not already published (metadata status/published), and either
+     config/publish_policy.json has facebook_auto_publish=true (standing approval from Juan),
+     or output/<draft>/metadata.json has approval.approved == true and approval.approved_by set.
+  3. For per-draft approval, approval.post_sha256 must equal the SHA-256 of the current
+     linkedin_post.md, so any edit after approval invalidates it.
 
 Environment:
   FB_PAGE_ID            numeric Page id
@@ -35,9 +37,24 @@ def die(msg, code=1):
     sys.exit(code)
 
 
+POLICY = Path(__file__).resolve().parent.parent / "config" / "publish_policy.json"
+
+
+def auto_publish_granted() -> bool:
+    try:
+        return json.loads(POLICY.read_text(encoding="utf-8")).get("facebook_auto_publish") is True
+    except (OSError, ValueError):
+        return False
+
+
 def load_approval(draft: Path, post_text: str) -> dict:
     meta = json.loads((draft / "metadata.json").read_text(encoding="utf-8"))
+    if meta.get("published") is True or meta.get("status") == "published":
+        die("Already published; refusing to post twice.", 4)
     approval = meta.get("approval") or {}
+    if auto_publish_granted():
+        # Standing approval from config/publish_policy.json covers new drafts.
+        return meta
     if approval.get("approved") is not True or not approval.get("approved_by"):
         die("Not approved: metadata.json needs approval.approved=true and approval.approved_by.", 3)
     digest = hashlib.sha256(post_text.encode("utf-8")).hexdigest()
