@@ -12,7 +12,7 @@ description: Daily research-to-LinkedIn-draft workflow for AI and Android topics
   "topic": "string",
   "category": "AI | AI Agents | Claude | Android | Kotlin/Compose | Automation",
   "sources": [{"title": "", "url": "", "publisher": "", "published": "YYYY-MM-DD"}],
-  "image": {"status": "generated | failed | skipped", "provider": "", "prompt": "", "error": ""},
+  "image": {"status": "generated | failed | skipped", "provider": "local/pillow", "title": "", "subtitle": "", "error": ""},
   "review": {"factual_accuracy": "pass|fail", "originality": "pass|fail", "writing": "pass|fail",
              "relevance": "pass|fail", "image_quality": "pass|fail|n/a", "sources": "pass|fail"},
   "status": "draft",

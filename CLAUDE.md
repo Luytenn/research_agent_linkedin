@@ -19,8 +19,10 @@ Follow `.claude/skills/linkedin-research/SKILL.md` step by step. Summary:
    source, flag contradictions, drop unsupported claims. Never invent sources or numbers.
 5. Write the post (English, professional, educational, hook first line, short paragraphs,
    3 to 6 hashtags, references at the end). Keep it under 3,000 characters.
-6. Image: run `python3 scripts/generate_image.py --prompt "<prompt>" --out output/<date>/generated_image.png`.
-   If it exits non-zero, record the failure in review.md and metadata.json. Never fake an image.
+6. Image: render locally (no third-party APIs, no API keys):
+   `python3 scripts/generate_image.py --title "<short headline>" --subtitle "<one-line idea>" --category "<category>" --tags "<tag1,tag2,...>" --footer "Sources: <publishers>" --out output/<date>/generated_image.png`
+   Then open the PNG and check the text fits and reads well. If it exits non-zero, record the
+   failure in review.md and metadata.json. Never fake an image.
 7. Review: accuracy, originality, writing quality, relevance, image quality, source validity.
 8. Save to `output/YYYY-MM-DD/`: research.md, sources.md, linkedin_post.md,
    generated_image.png (if generated), review.md, metadata.json.
@@ -35,5 +37,7 @@ Follow `.claude/skills/linkedin-research/SKILL.md` step by step. Summary:
 - Do not change past output folders except to fix a status the human confirmed.
 
 ## Image generation
-`scripts/generate_image.py` uses `OPENAI_API_KEY` (gpt-image-1) or `GEMINI_API_KEY`
-(Imagen) from the environment, whichever is set. With neither set it exits with code 2.
+`scripts/generate_image.py` renders a 1920x1080 (16:9) typographic card with Pillow: dark navy
+gradient, category accent colour, headline, subtitle, hashtag chips and a node-graph motif
+seeded by the title. It uses no network and no API keys; never add a third-party image API.
+Exit codes: 0 ok, 1 render error, 2 Pillow missing (`pip install pillow`).

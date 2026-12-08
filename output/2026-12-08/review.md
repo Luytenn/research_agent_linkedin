@@ -6,7 +6,7 @@
 | Originality | Pass | Own wording; recommendations explicitly labelled as the author's take. |
 | Writing quality | Pass | Hook, short paragraphs, takeaway list, question, 6 hashtags, 2,510 characters. |
 | Relevance | Pass | AI agents, Claude Code, software engineering automation; published today. |
-| Image quality | Fail (not generated) | No image provider configured (OPENAI_API_KEY / GEMINI_API_KEY missing). Script exited with code 2. Prompt saved in metadata.json for a re-run. |
+| Image quality | Pass | 1920x1080 local Pillow card, headline and chips fit, readable at LinkedIn preview size. Text only, no misleading visuals. |
 | Source validity | Pass | Primary: Unit 42 (2), OWASP, Anthropic docs. Secondary: The Hacker News. |
 
 ## Fact-check table
@@ -22,4 +22,4 @@
 | Claude Code: permission rules, sandbox network isolation, cloud push restrictions | [5] | Supported |
 
 ## Verdict
-Text is ready for human review. Image missing. Status: draft, not published.
+Text and image are ready for human review. Status: draft, not published.
