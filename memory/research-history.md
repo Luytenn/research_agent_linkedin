@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-08: Android Studio Stingray 1 Canary, AGP 9.6 test suites (sixth draft, folder output/2026-12-08-studio-stingray/)
+Status: draft (image rendered locally)
+Key findings: Canary 5 on 2026-12-03 with AGP 9.6.0-alpha08; experimental testOptions.customSuites (own source set, deps, JUnit Platform engines, variants), opt-in android.experimental.testSuiteSupport=true, needs AGP 9.6.0-alpha03+, Gradle 9.7.1+, JDK 17; Studio doesn't support custom suites yet; always rerun, no build cache; check needs withTestTaskProviders. Also Model Assignment and Compose Preview Screenshot Testing in release notes.
+Sources:
+- https://developer.android.com/studio/preview/features
+- https://developer.android.com/studio/preview/test-suites
+- https://developer.android.com/studio/preview/unit-test-suites
+- https://androidstudio.googleblog.com/2026/12/android-studio-stingray-1-canary-5-now.html
+- https://androidstudio.googleblog.com/2026/11/android-studio-stingray-1-canary-1-now.html
+Output: output/2026-12-08-studio-stingray/
+
 ## 2026-12-08: Claude Code 2.1.339/2.1.340 guardrail changes (fifth draft, folder output/2026-12-08-claude-code-guardrails/)
 Status: draft (image rendered locally)
 Key findings: 2.1.340 (Dec 8) accept edits asks before every mv, unattended runs need Bash(mv *) allow rule; auto mode blocks flagged MCP browser/simulator actions even if allowed by a rule; 2.1.339 (Dec 7) warns that auto mode's built-in safety check is ending in favour of the server-side check; gateways must forward anthropic-beta + safeguards and keep safeguard_results; /status shows Auto mode server row.

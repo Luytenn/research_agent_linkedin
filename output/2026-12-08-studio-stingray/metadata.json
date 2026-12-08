@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "topic": "Android Studio Stingray 1 Canary: experimental AGP 9.6 test suites",
+  "category": "Android",
+  "sources": [
+    {
+      "title": "Release notes for Android Studio preview (Stingray 1)",
+      "url": "https://developer.android.com/studio/preview/features",
+      "publisher": "Android Developers",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Test suites in the Android Gradle plugin",
+      "url": "https://developer.android.com/studio/preview/test-suites",
+      "publisher": "Android Developers",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Unit test suites",
+      "url": "https://developer.android.com/studio/preview/unit-test-suites",
+      "publisher": "Android Developers",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Android Studio Stingray 1 Canary 5 now available",
+      "url": "https://androidstudio.googleblog.com/2026/12/android-studio-stingray-1-canary-5-now.html",
+      "publisher": "Android Studio Release Updates",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Android Studio Stingray 1 Canary 1 now available",
+      "url": "https://androidstudio.googleblog.com/2026/11/android-studio-stingray-1-canary-1-now.html",
+      "publisher": "Android Studio Release Updates",
+      "published": "2026-11-16"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-08-studio-stingray/generated_image.png",
+    "title": "AGP 9.6 brings named test suites",
+    "subtitle": "Beyond test/ and androidTest/: per-suite engines, deps and variants",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "1c0882927b2d71c95b80a28648f8eaced49ee79fc1df4fe67bccb467ada564a2",
+  "status": "draft",
+  "published": false
+}

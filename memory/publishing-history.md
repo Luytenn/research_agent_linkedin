@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-08 | Android Studio Stingray 1 Canary: AGP 9.6 test suites | draft | | |
 | 2026-12-08 | Claude Code 2.1.339/2.1.340 guardrail changes | draft (Facebook publish failed: Page token expired, exit 1) | | |
 | 2026-12-08 | Kotlin 2.5.0: the changes Android teams will notice first | draft (awaiting approval) | | |
 | 2026-12-08 | Indirect prompt injection campaign targeting AI coding agents | draft (awaiting approval) | | |
