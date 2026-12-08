@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-08: Claude Code 2.1.339/2.1.340 guardrail changes (fifth draft, folder output/2026-12-08-claude-code-guardrails/)
+Status: draft (image rendered locally)
+Key findings: 2.1.340 (Dec 8) accept edits asks before every mv, unattended runs need Bash(mv *) allow rule; auto mode blocks flagged MCP browser/simulator actions even if allowed by a rule; 2.1.339 (Dec 7) warns that auto mode's built-in safety check is ending in favour of the server-side check; gateways must forward anthropic-beta + safeguards and keep safeguard_results; /status shows Auto mode server row.
+Sources:
+- https://code.claude.com/docs/en/changelog
+- https://github.com/anthropics/claude-code/releases
+- https://code.claude.com/docs/en/permission-modes
+- https://code.claude.com/docs/en/auto-mode-classifier-billing
+- https://claude.com/blog/auto-mode-default-in-claude-code
+Output: output/2026-12-08-claude-code-guardrails/
+
 ## 2026-12-08: Kotlin 2.5.0 (fourth draft, folder output/2026-12-08-kotlin25/)
 Status: draft (image rendered locally)
 Key findings: released 2026-12-02; unused return value checker on by default (check mode, warnings); pre-JDK-17 compiler runtime is an error, bypass removed in 2.5.20; min AGP 8.8.2, Gradle 8.14 to 9.8.1; name-based destructuring only-syntax default; Kotlin/Wasm Stable; Swift export Beta; full value classes experimental.
