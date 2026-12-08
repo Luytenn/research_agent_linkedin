@@ -38,8 +38,8 @@
     "image_quality": "pass",
     "sources": "pass"
   },
-  "status": "draft",
-  "published": false,
+  "status": "published",
+  "published": true,
   "approval": {
     "approved": true,
     "approved_by": "Juan",
@@ -47,5 +47,10 @@
     "approved_via": "decision card tap: 'Yes, publish Android 18 now'",
     "post_sha256": "9fdbdf91a6eb3961d7a612031c3e64237e9c6cfbdbb05566e7d63783495113fe",
     "platform": "facebook"
+  },
+  "publication": {
+    "platform": "facebook",
+    "post_id": "1479553115242043_122101298787574360",
+    "at": "2026-12-08T19:40:38.966712+00:00"
   }
 }

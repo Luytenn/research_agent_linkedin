@@ -5,3 +5,4 @@
 | 2026-12-08 | Indirect prompt injection campaign targeting AI coding agents | draft (awaiting approval) | | |
 | 2026-12-08 | Jetpack Compose November '26 release (1.13) | draft (awaiting approval) | | |
 | 2026-12-08 | Android 18 beta 1 behavior changes | draft (awaiting approval) | | |
+| 2026-12-08 | Android 18 beta 1 behavior changes | published to Facebook (post 1479553115242043_122101298787574360) | https://www.facebook.com/1479553115242043_122101298787574360 | Juan (decision card) |
