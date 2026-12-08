@@ -3,12 +3,49 @@
   "topic": "Android 18 beta 1: behavior changes to check now, plus developer verification in 2027",
   "category": "Android",
   "sources": [
-    {"title": "The first beta of Android 18", "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18", "publisher": "Android Developers Blog", "published": "2026-12-04"},
-    {"title": "Expanding Android developer verification in 2027", "url": "https://developer.android.com/blog/posts/android-developer-verification-2027", "publisher": "Android Developers Blog", "published": "2026-11-19"},
-    {"title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager", "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager", "publisher": "Android Developers Blog", "published": "2026-12-07"}
+    {
+      "title": "The first beta of Android 18",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "Expanding Android developer verification in 2027",
+      "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
+      "publisher": "Android Developers Blog",
+      "published": "2026-11-19"
+    },
+    {
+      "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
+      "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-07"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "path": "output/2026-12-08-android18/generated_image.png", "title": "Android 18 beta: five behavior changes to check this week", "subtitle": "Implicit URI grants, lock objects, MessageQueue reflection and more. Test before February.", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-08-android18/generated_image.png",
+    "title": "Android 18 beta: five behavior changes to check this week",
+    "subtitle": "Implicit URI grants, lock objects, MessageQueue reflection and more. Test before February.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "status": "draft",
-  "published": false
+  "published": false,
+  "approval": {
+    "approved": true,
+    "approved_by": "Juan",
+    "approved_at": "2026-12-08T19:17:33.096340+00:00",
+    "approved_via": "decision card tap: 'Yes, publish Android 18 now'",
+    "post_sha256": "9fdbdf91a6eb3961d7a612031c3e64237e9c6cfbdbb05566e7d63783495113fe",
+    "platform": "facebook"
+  }
 }

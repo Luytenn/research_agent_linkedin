@@ -93,6 +93,10 @@ def main():
         die("Set FB_PAGE_ID and FB_PAGE_ACCESS_TOKEN.", 2)
     try:
         result = publish(page_id, token, caption, image_path)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        body = body.replace(token, "REDACTED")
+        die(f"Graph API error: HTTP {e.code}: {body[:800]}", 1)
     except Exception as e:
         die(f"Graph API error: {e}", 1)
 
