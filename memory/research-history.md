@@ -13,3 +13,11 @@ Sources:
 - https://genai.owasp.org/llm2026/llm012026-prompt-injection/
 - https://code.claude.com/docs/en/security
 Output: output/2026-12-08/
+
+## 2026-12-08: Jetpack Compose November '26 release (1.13) (second draft, folder output/2026-12-08-compose/)
+Status: draft (image rendered locally)
+Key findings: FlexBox stable and supersedes FlowRow/FlowColumn; ConstraintLayout/MotionLayout in Compose deprecated; Material 3 1.5.0 stable; onFocusedBoundsChanged no-op in 1.13; requires Kotlin 2.2+ and compileSdk 37.1.
+Sources:
+- https://developer.android.com/blog/posts/jetpack-compose-november-2026-release
+- https://developer.android.com/blog/posts/the-first-beta-of-android-18
+Output: output/2026-12-08-compose/
