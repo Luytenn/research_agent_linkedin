@@ -30,6 +30,13 @@ Follow `.claude/skills/linkedin-research/SKILL.md` step by step. Summary:
    Status is `draft` until publication is confirmed by a human.
 10. Commit to `main` with message `draft: YYYY-MM-DD <topic>` and push.
 
+## Publishing (Facebook only, approval-gated)
+- Only `scripts/publish_facebook.py` publishes, and only to the Facebook Page (Graph API).
+- Never run it with `--publish` on the agent's own initiative. It needs `approval` in the draft's
+  metadata.json, written by Juan, with `post_sha256` equal to the current linkedin_post.md hash.
+- Without approval the script exits 3. Agents must never write the approval block themselves.
+- Dry run: `python3 scripts/publish_facebook.py --draft output/<date>`.
+
 ## Rules
 - Dates use America/Lima.
 - Never mark anything `published` without confirmation.
