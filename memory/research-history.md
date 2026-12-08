@@ -21,3 +21,12 @@ Sources:
 - https://developer.android.com/blog/posts/jetpack-compose-november-2026-release
 - https://developer.android.com/blog/posts/the-first-beta-of-android-18
 Output: output/2026-12-08-compose/
+
+## 2026-12-08: Android 18 beta 1 behavior changes (third draft, folder output/2026-12-08-android18/)
+Status: draft (image rendered locally)
+Key findings: implicit URI grants stop for API 38+; sync on value-based classes blocked; MessageQueue reflection returns null; sealed-class checks at load; addPermission deprecated; soft memory limits for background services; developer verification global January 2027.
+Sources:
+- https://developer.android.com/blog/posts/the-first-beta-of-android-18
+- https://developer.android.com/blog/posts/android-developer-verification-2027
+- https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
+Output: output/2026-12-08-android18/
