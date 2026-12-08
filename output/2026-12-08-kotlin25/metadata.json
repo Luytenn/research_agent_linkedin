@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "topic": "Kotlin 2.5.0: the changes Android teams will notice first",
+  "category": "Kotlin/Compose",
+  "sources": [
+    {"title": "What's new in Kotlin 2.5.0", "url": "https://kotlinlang.org/docs/whatsnew25.html", "publisher": "Kotlin docs (JetBrains)", "published": "2026-12-02"},
+    {"title": "Kotlin releases", "url": "https://kotlinlang.org/docs/releases.html", "publisher": "Kotlin docs (JetBrains)", "published": "2026-12-02"},
+    {"title": "Unused return value checker", "url": "https://kotlinlang.org/docs/unused-return-value-checker.html", "publisher": "Kotlin docs (JetBrains)", "published": ""},
+    {"title": "JetBrains выпустила Kotlin 2.5.0 со стабильным Kotlin/Wasm и Java 28", "url": "https://tproger.ru/news/jetbrains-vypustila-kotlin-2-5-0-so-stabilnym-kotlin-wasm-i-jav", "publisher": "Tproger", "published": "2026-12-03"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-08-kotlin25/generated_image.png",
+    "title": "Kotlin 2.5.0: what Android teams will notice first",
+    "subtitle": "Return-value warnings on by default, JDK 17 compiler, AGP 8.8.2 floor, Wasm Stable",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "961dff36b8117fc5546c02fd755485fc76044784c1db3be206fe3dd7a2a13adb",
+  "status": "draft",
+  "published": false
+}

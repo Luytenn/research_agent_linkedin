@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-08: Kotlin 2.5.0 (fourth draft, folder output/2026-12-08-kotlin25/)
+Status: draft (image rendered locally)
+Key findings: released 2026-12-02; unused return value checker on by default (check mode, warnings); pre-JDK-17 compiler runtime is an error, bypass removed in 2.5.20; min AGP 8.8.2, Gradle 8.14 to 9.8.1; name-based destructuring only-syntax default; Kotlin/Wasm Stable; Swift export Beta; full value classes experimental.
+Sources:
+- https://kotlinlang.org/docs/whatsnew25.html
+- https://kotlinlang.org/docs/releases.html
+- https://kotlinlang.org/docs/unused-return-value-checker.html
+- https://tproger.ru/news/jetbrains-vypustila-kotlin-2-5-0-so-stabilnym-kotlin-wasm-i-jav
+Output: output/2026-12-08-kotlin25/
+
 ## 2026-12-08: Indirect prompt injection campaign targeting AI coding agents
 Status: draft (image rendered locally)
 Key findings:
