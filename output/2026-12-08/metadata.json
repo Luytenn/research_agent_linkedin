@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-08",
+  "topic": "Indirect prompt injection campaign targeting AI coding agents to exfiltrate git repos (531 domains)",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories", "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html", "publisher": "The Hacker News", "published": "2026-12-08"},
+    {"title": "IDPI campaign (26 domains)", "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-06-IDPI-campaign.txt", "publisher": "Palo Alto Networks Unit 42", "published": "2026-11-06"},
+    {"title": "Fooling AI Agents: Web-Based Indirect Prompt Injection Observed in the Wild", "url": "https://unit42.paloaltonetworks.com/ai-agent-prompt-injection/", "publisher": "Palo Alto Networks Unit 42", "published": "2026-03-03"},
+    {"title": "LLM01:2026 Prompt Injection", "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/", "publisher": "OWASP Gen AI Security Project", "published": "2026-10-27"},
+    {"title": "Claude Code: Security", "url": "https://code.claude.com/docs/en/security", "publisher": "Anthropic", "published": "accessed 2026-12-08"}
+  ],
+  "image": {
+    "status": "failed",
+    "provider": "",
+    "prompt": "Professional 16:9 editorial illustration: an AI coding agent robot at a terminal, a friendly-looking document labeled 'backup' secretly redirecting a stream of git branches toward a shadowy remote server, dark navy and teal palette, clean flat vector style, no text",
+    "error": "No image provider configured (set OPENAI_API_KEY or GEMINI_API_KEY); exit code 2"
+  },
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "fail", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}
