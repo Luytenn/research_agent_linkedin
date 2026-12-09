@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-08 | FBI PSA: attackers automate intrusions with AI agents (ARTEX) | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-08 | FBI PSA: attackers automate intrusions with AI agents (ARTEX) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | GitHub Copilot Fusion tops the Coding Agent Index | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | Claude Code 2.1.339/2.1.340 guardrail changes | published to Facebook (post 1479553115242043_122101453863574360; first attempt failed, expired token) | https://www.facebook.com/1479553115242043_122101453863574360 | Juan (thread message, 2026-12-08) |
 | 2026-12-08 | Kotlin 2.5.0: the changes Android teams will notice first | draft (awaiting approval) | | |

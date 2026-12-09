@@ -26,3 +26,8 @@
 | Rate limits on high-impact APIs, alert on sequential lookups | [1] | Supported | |
 | UA strings changeable; spoofed "security-scan" | [1][3] | Supported | |
 | "Behaviour is a better signal than strings", "My take" | n/a | Opinion | labelled as author view |
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-08 20:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
