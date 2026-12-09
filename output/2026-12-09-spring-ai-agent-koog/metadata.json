@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "topic": "Spring AI Agent 0.8.0 (Spring + JetBrains) and the Koog feature freeze: typed agent graphs for Java and Kotlin, migration paths for Spring, Android and KMP",
+  "category": "Kotlin/Compose",
+  "sources": [
+    {
+      "title": "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin",
+      "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/",
+      "publisher": "Spring Blog",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "What Spring AI Agent Means for Koog Users",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/",
+      "publisher": "JetBrains",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+      "publisher": "JetBrains",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Spring и JetBrains выпустили экспериментальный фреймворк Spring AI Agent",
+      "url": "https://tproger.ru/news/spring-i-jetbrains-vypustili-eksperimentalnyj-frejmvork-spring",
+      "publisher": "Tproger",
+      "published": "2026-12-04"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-spring-ai-agent-koog/generated_image.png",
+    "title": "Koog freezes. Its ideas move to Spring.",
+    "subtitle": "Typed agent graphs for Kotlin and Java, stable in 2027",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "364b81291ba74d504a1ecaa800ae1f5669eb351029fe700c6b6e09d6639e823b",
+  "status": "draft",
+  "published": false
+}

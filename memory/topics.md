@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | Spring AI Agent 0.8.0 (Spring + JetBrains) and the Koog feature freeze: typed agent graphs, checkpoints, migration paths for Spring, Android and KMP | Kotlin/Compose | draft |
 | 2026-12-09 | Pacing the frontier: OpenAI's loss-based common limits vs Anthropic's case for multi-metric pacing (RL gains, gaming, embedded evaluators) | AI | draft |
 | 2026-12-09 | Microsoft governance for local coding agents: Entra Agent ID for Claude Code/Copilot CLI, Intune discovery, MXC containment, Defender runtime protection, MCP firewall limits | AI Agents | draft |
 | 2026-12-09 | GitHub Actions blocks pull_request_target by default in public repos (Dec 2): event policies, Policy insights, AI review bots and fork secrets | Automation | draft |

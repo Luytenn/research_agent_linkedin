@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Spring AI Agent 0.8.0 and the Koog feature freeze (folder output/2026-12-09-spring-ai-agent-koog/)
+Status: draft (image rendered locally)
+Key findings: Spring blog 2026-12-03 (Deleuze): Spring AI Agent 0.8.0, experimental, built on Spring AI 2.1 with JetBrains; Agent<I,O>, ChatClientAgent, ModelGraphAgent (model/tool calls, deterministic checks, human interrupts, subgraphs), GraphAgent (subagents, parallel + SelectionPolicy); SessionFeature, CheckpointFeature (after every node and tool round); A2A; Source<T> streaming on virtual threads; incubating in spring-projects-experimental, merge into Spring AI 3.0 May 2027 (no mandatory Reactor, Java 17/21, 25+ recommended). JetBrains 2026-12-03: Koog no new features, Apache 2.0, existing apps work, one-year no-breaking-change promise holds, migrate after stable, agent skills Q1 2027, not drop-in; KMP/Android: server Spring AI Agent via HTTP/MCP, ADK for Kotlin, Llamatik. JetBrains originals unreachable (client error), read via DevFeed mirror; Tproger feature list (present or planned) not used.
+Sources:
+- https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/
+- https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/
+- https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/
+- https://tproger.ru/news/spring-i-jetbrains-vypustili-eksperimentalnyj-frejmvork-spring
+Output: output/2026-12-09-spring-ai-agent-koog/
+
 ## 2026-12-09: Pacing the frontier with pretraining loss (folder output/2026-12-09-pacing-frontier/)
 Status: draft (image rendered locally)
 Key findings: OpenAI (Pachocki, 2026-11-22) log-perplexity on internal-codebase held-out set: GPT-3.5 ~0.99, GPT-4 ~0.91, transformative cyber/math below 0.8, ~0.76 model notable math results, next band 0.68-0.70; proposes common limits (perplexity + other measures) until a monitoring milestone. Anthropic (Kaplan, 2026-12-04) shares loss curve, scales not comparable; loss misses RL gains (GPT-4o/o1 ~0.904 loss, AECI 127 vs 142.5), can be gamed, capping pretraining pushes to RL; proposes capability-after-training, monitor evasion, AI R&D speed-up metrics; both labs committed to embedded evaluators. Misalignment audit scores (suggestive only) and secondary regulatory threshold claims not used.
