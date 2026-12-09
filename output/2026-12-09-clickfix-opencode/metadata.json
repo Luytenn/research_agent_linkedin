@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "topic": "ClickFix campaign installs and tasks the legitimate OpenCode coding agent (auto-approve, allow-all config, per-device prompts) to collect browser cookies; fake PDF Viewer extension; hourly PDFViewerMaintenance persistence",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "ClickFix campaign targets crypto users with AI coding agent", "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/", "publisher": "Microsoft Security Blog", "published": "2026-12-08"},
+    {"title": "Hackers Hijack OpenCode AI Agent to Steal Browser Data in ClickFix Attacks on Crypto Users", "url": "https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent", "publisher": "Cyber Security News", "published": "2026-12-09"},
+    {"title": "Permissions", "url": "https://opencode.ai/docs/permissions/", "publisher": "OpenCode docs", "published": ""},
+    {"title": "Think before you Click(Fix): Analyzing the ClickFix social engineering technique", "url": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique", "publisher": "Microsoft Security Blog", "published": "2025-08-21"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-clickfix-opencode/generated_image.png",
+    "title": "Your coding agent, their prompt",
+    "subtitle": "A ClickFix campaign tasks OpenCode to grab cookies",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "12384bbeb891628ff610e8d68388ae1ffdf10382e1d250f9e99be78b68a69751",
+  "status": "draft",
+  "published": false
+}

@@ -185,3 +185,13 @@ Sources:
 - https://developer.android.com/games/develop/vulkan/overview
 - https://developer.android.com/games/engines/unity/unity-vkquality
 Output: output/2026-12-09-vulkan-android/
+
+## 2026-12-09: ClickFix campaign tasks the legitimate OpenCode coding agent (folder output/2026-12-09-clickfix-opencode/)
+Status: draft (image rendered locally)
+Key findings: fake CAPTCHA on compromised crypto-price site, Win+R paste; fake PDF Viewer 1.0.5 extension (cookies, 5,000 history entries, tab capture, form fields, remote JS) in Chrome/Edge/Brave/Opera; run-ai.ps1 installs OpenCode, allow-all config via OPENCODE_CONFIG, auto-approve, free-tier models, per-device prompt; fallback "Emergency backup stage 1/3" collects Chrome/Edge cookie DBs; hourly PDFViewerMaintenance task; OpenCode abused, not vulnerable; OpenCode base policy allows most actions.
+Sources:
+- https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
+- https://cybersecuritynews.com/hackers-hijack-opencode-ai-agent
+- https://opencode.ai/docs/permissions/
+- https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique
+Output: output/2026-12-09-clickfix-opencode/
