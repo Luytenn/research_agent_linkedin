@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "topic": "Compose Multiplatform 1.13.0: iOS password autofill via TextFieldState, SwiftUI/UIKit content-based sizing, web insets and WebGL, desktop AOT startup",
+  "category": "Kotlin/Compose",
+  "sources": [
+    {"title": "What's new in Compose Multiplatform 1.13.0", "url": "https://kotlinlang.org/docs/multiplatform/whats-new-compose-113.html", "publisher": "Kotlin docs (JetBrains)", "published": "2026-12-01"},
+    {"title": "Compose Multiplatform 1.13.0 Released", "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/", "publisher": "JetBrains", "published": "2026-12-01"},
+    {"title": "What's new in the Jetpack Compose November '26 release", "url": "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release", "publisher": "Android Developers Blog", "published": "2026-11-18"},
+    {"title": "Compatibility and versions", "url": "https://kotlinlang.org/docs/multiplatform/compose-compatibility-and-versioning.html", "publisher": "Kotlin docs (JetBrains)", "published": "2026-12-01"},
+    {"title": "JetBrains Releases Compose Multiplatform 1.13.0 with Improvements for iOS, Web, and Desktop Launch Speed", "url": "https://certi.news/en/article/18917", "publisher": "certi.news", "published": "2026-12-01"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-cmp-113/generated_image.png",
+    "title": "One text field, two platforms",
+    "subtitle": "Compose Multiplatform 1.13: iOS autofill, SwiftUI sizing, faster desktop",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "5136505a91adbb19055f8c69000b833d5b767c91e99a50f591886600e11eb94e",
+  "status": "draft",
+  "published": false
+}

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-09: Compose Multiplatform 1.13.0 (folder output/2026-12-09-cmp-113/)
+Status: draft (image rendered locally)
+Key findings: released 2026-12-01 (JetBrains, Elvira Mustafina), based on Jetpack Compose 1.13 / Material3 1.5.0 (stable FlexBox, Grid, LazyLayoutCacheWindow, state-based BasicTextField); iOS password save/autofill with TextField + SecureTextField on TextFieldState, both fields on screen, partial in 1.13.0, full in 1.13.1; iOS content-based sizing (PreferredSizeReportingStrategy.SizeThatFits default, IntrinsicContentSize for SwiftUI < iOS 16); ComposeUIView/ComposeViewport configs stable; web enableBrowserWindowInsets (viewport-fit=cover), experimental WebGLRenderTarget, font fallback URL, skiko.wasm 8.6 -> 7.4 MB; desktop aot { AotMode.AotPrebuild }, JBR 25, M1 Ultra cold 2017 -> 424 ms (4.8x), Windows ~2x, demo app only; live resize flags; stripJreFonts. minSdk contradictory (alpha01 notes 24 vs compat page API 21), dropped.
+Sources:
+- https://kotlinlang.org/docs/multiplatform/whats-new-compose-113.html
+- https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/
+- https://developer.android.com/blog/posts/jetpack-compose-november-2026-release
+- https://kotlinlang.org/docs/multiplatform/compose-compatibility-and-versioning.html
+- https://certi.news/en/article/18917
+Output: output/2026-12-09-cmp-113/
+
 ## 2026-12-09: Spring AI Agent 0.8.0 and the Koog feature freeze (folder output/2026-12-09-spring-ai-agent-koog/)
 Status: draft (image rendered locally)
 Key findings: Spring blog 2026-12-03 (Deleuze): Spring AI Agent 0.8.0, experimental, built on Spring AI 2.1 with JetBrains; Agent<I,O>, ChatClientAgent, ModelGraphAgent (model/tool calls, deterministic checks, human interrupts, subgraphs), GraphAgent (subagents, parallel + SelectionPolicy); SessionFeature, CheckpointFeature (after every node and tool round); A2A; Source<T> streaming on virtual threads; incubating in spring-projects-experimental, merge into Spring AI 3.0 May 2027 (no mandatory Reactor, Java 17/21, 25+ recommended). JetBrains 2026-12-03: Koog no new features, Apache 2.0, existing apps work, one-year no-breaking-change promise holds, migrate after stable, agent skills Q1 2027, not drop-in; KMP/Android: server Spring AI Agent via HTTP/MCP, ADK for Kotlin, Llamatik. JetBrains originals unreachable (client error), read via DevFeed mirror; Tproger feature list (present or planned) not used.
