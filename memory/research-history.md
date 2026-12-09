@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Google Agent Anomaly Detection Token Misuse detector (folder output/2026-12-09-agent-token-misuse/)
+Status: draft (image rendered locally)
+Key findings: Google blog 2026-12-03 (Kevin Islas); Private Preview on Gemini Enterprise Agent Platform, on by default, ADK 2.1.0+; patterns token spike (30,000-word demand), recursive meta-summary, infinite loop; stage 1 statistical screen incl. token usage escalation, stage 2 Gemini reads flagged sessions; ~2 min behind, no latency, never blocks; findings in Security Command Center with severity/probability/explanation/fixes; 7-hour A/B on simulated legal doc review (106 abuse sessions): recall 29%->76%, precision 94%->98%, zero FP on honest power users; tuned on doc review; recommends capping single-turn output/follow-ups without new sources over flat caps, ADK callback can stop session. Docs list ASI02/03/08/10 + resource exhaustion. Sept launch post said ADK 1.2+, superseded.
+Sources:
+- https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/
+- https://docs.cloud.google.com/gemini-enterprise-agent-platform/agent-anomalies-overview
+- https://developers.googleblog.com/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform/
+- https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool
+Output: output/2026-12-09-agent-token-misuse/
+
 ## 2026-12-09: AI-discovered crypto weaknesses and the P-256 CA distrust (folder output/2026-12-09-ai-crypto-p256/)
 Status: draft (image rendered locally)
 Key findings: Anthropic/OpenAI joint statement 2026-12-05: unreleased models separately found long-standing weaknesses in the mathematics of some widely used cryptography, reported to US government (referenced in its Dec 2 announcement), algorithms not named, NIST PQC unaffected, no immediate threat, labs move own PQC migration to H1 2027; Chrome (Dec 3) and Edge (Dec 4, cites NSA Dec 2 advisory, includes WebView2) distrust ECDSA P-256 CA keys from 2027-03-15 with full-page warning, recommend X25519MLKEM768, MTCs planned; NIST "remains confident" in PQC, will publish more aggressive deprecation timeline; Let's Encrypt defaults ECDSA 384 / RSA 3072, ML-DSA + MTCs target early Feb 2027. Secondary-only numbers (8 CAs, quarter of certs) and Schneier "broken" hearsay not used.

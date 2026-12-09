@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "topic": "Google Agent Anomaly Detection adds a Token Misuse detector for AI agent sessions",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Catch token misuse with Agent Anomaly Detection",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "publisher": "Google for Developers Blog",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Agent Anomaly Detection overview",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agent-anomalies-overview",
+      "publisher": "Google Cloud documentation",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Agent Anomaly Detection, now in Private Preview on the Gemini Enterprise Agent Platform",
+      "url": "https://developers.googleblog.com/agent-anomaly-detection-now-in-private-preview-on-the-gemini-enterprise-agent-platform/",
+      "publisher": "Google for Developers Blog",
+      "published": "2026-09-16"
+    },
+    {
+      "title": "Google's Token Misuse detector flags costly AI usage",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool",
+      "publisher": "Help Net Security",
+      "published": "2026-12-07"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-agent-token-misuse/generated_image.png",
+    "title": "Catching token misuse",
+    "subtitle": "Read the agent session, not just the token count",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "ad221dfa61ca81b6bb75ed57df2fa1f931c9a0008e8d40a9d7a126a3d204738a",
+  "status": "draft",
+  "published": false
+}
