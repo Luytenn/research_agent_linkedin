@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-08: GitHub Copilot Fusion multi-model orchestration (sixth draft, folder output/2026-12-08-copilot-fusion/)
+Status: draft (image rendered locally)
+Key findings: Fusion GA 2026-10-28, effort levels Standard/High/Max, workflows Single/Cascade/Critique; AA index v2.1 score 60, $4.13 and 29.8 min per task; reported #1 on 2026-12-04, one point ahead of Gemini 4 Neon in Antigravity CLI; HydraFusion CheckpointBench 77.5% at $8.50 vs Opus 5 77.6% at $24.10; best on first-turn tasks; billed per model, 30% discount to 2026-12-31; only org-allowed models.
+Sources:
+- https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion
+- https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/
+- https://artificialanalysis.ai/agents/coding-agents/copilot-cli
+- https://artificialanalysis.ai/methodology/coding-agents-benchmarking
+- https://daily.dev/posts/copilot-fusion-tops-the-coding-agent-index-by-borrowing-everyone-s-models-ftyh9w0fe
+Output: output/2026-12-08-copilot-fusion/
+
 ## 2026-12-08: Claude Code 2.1.339/2.1.340 guardrail changes (fifth draft, folder output/2026-12-08-claude-code-guardrails/)
 Status: draft (image rendered locally)
 Key findings: 2.1.340 (Dec 8) accept edits asks before every mv, unattended runs need Bash(mv *) allow rule; auto mode blocks flagged MCP browser/simulator actions even if allowed by a rule; 2.1.339 (Dec 7) warns that auto mode's built-in safety check is ending in favour of the server-side check; gateways must forward anthropic-beta + safeguards and keep safeguard_results; /status shows Auto mode server row.
