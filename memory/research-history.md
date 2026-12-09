@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-09: AI-discovered crypto weaknesses and the P-256 CA distrust (folder output/2026-12-09-ai-crypto-p256/)
+Status: draft (image rendered locally)
+Key findings: Anthropic/OpenAI joint statement 2026-12-05: unreleased models separately found long-standing weaknesses in the mathematics of some widely used cryptography, reported to US government (referenced in its Dec 2 announcement), algorithms not named, NIST PQC unaffected, no immediate threat, labs move own PQC migration to H1 2027; Chrome (Dec 3) and Edge (Dec 4, cites NSA Dec 2 advisory, includes WebView2) distrust ECDSA P-256 CA keys from 2027-03-15 with full-page warning, recommend X25519MLKEM768, MTCs planned; NIST "remains confident" in PQC, will publish more aggressive deprecation timeline; Let's Encrypt defaults ECDSA 384 / RSA 3072, ML-DSA + MTCs target early Feb 2027. Secondary-only numbers (8 CAs, quarter of certs) and Schneier "broken" hearsay not used.
+Sources:
+- https://www.anthropic.com/news/joint-statement-cryptography
+- https://blog.google/security/keeping-https-connections-safe-in-chrome/
+- https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+- https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+- https://letsencrypt.org/2026/12/03/crypto-algorithms.html
+- https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256
+Output: output/2026-12-09-ai-crypto-p256/
+
 ## 2026-12-09: Google A2UI 1.0 (folder output/2026-12-09-a2ui-1/)
 Status: draft (image rendered locally)
 Key findings: Google blog 2026-11-11 calls 1.0 the first stable version; InfoQ coverage 2026-12-07; bidirectional calls (callRendererFunction replaces callFunction, new callAgentFunction/agentFunctionResponse); allowedCallers rendererOnly (default)/agentOnly/rendererOrAgent, INVALID_FUNCTION_CALL; requiresUserActivation (openUrl); breaking: client/server -> renderer/agent, @ prefix keys, updateDataModel value required, MIME application/a2ui+json, protocolVersion defaults to 0.9; multi-catalog surfaces; renderers React/Angular/Lit/Flutter/SwiftUI, Compose v0.9.1 with 1.0 coming soon; adopters Atlassian, Alation, Bloomberg, ByteDance Lynx. InfoQ claim that issue #3535 is open was contradicted (closed 2026-11-06), dropped.

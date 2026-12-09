@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "topic": "AI-discovered weaknesses in cryptography: Anthropic/OpenAI joint statement and the Chrome/Edge P-256 CA distrust (March 15, 2027)",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Joint statement on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publisher": "Anthropic",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Keeping HTTPS connections safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "publisher": "Google",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Post-quantum certificate changes coming to Microsoft Edge",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+      "publisher": "Microsoft Edge Blog",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "NIST statement on implications of recent research for cryptographic security",
+      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "publisher": "NIST",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Crypto algorithms update",
+      "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html",
+      "publisher": "Let's Encrypt",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "OpenAI, Anthropic confirm cryptographic flaws as browsers move away from P-256",
+      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
+      "publisher": "SecurityWeek",
+      "published": "2026-12-07"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-ai-crypto-p256/generated_image.png",
+    "title": "AI found cracks in the math of crypto",
+    "subtitle": "Chrome and Edge distrust P-256 CA keys March 15, 2027",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "9f7a396fb7889824606c9053196468f67e496afee26f22cfd43ecb0d04435ff5",
+  "status": "draft",
+  "published": false
+}

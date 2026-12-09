@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | AI-discovered crypto weaknesses (Anthropic/OpenAI joint statement); Chrome/Edge distrust P-256 CA keys March 15, 2027; NIST accelerates PQC | AI | draft |
 | 2026-12-09 | Google A2UI 1.0: stable generative UI protocol, bidirectional function calls, allowedCallers permissions, Compose renderer still 0.9.1 | AI Agents | draft |
 | 2026-12-08 | Google Play adaptive quality: Tier 3 + foldable screenshots April 2027, target API 37 August 2027 | Android | draft |
 | 2026-12-08 | Android 17 QPR2 in AOSP: app memory budgets, REASON_MEMORY_LIMITER, self-broadcasts no longer keep apps alive | Android | draft |
