@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "topic": "How Uber evaluates agent skills: blind with/without ablations, trajectory grading and per-skill cost",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "How Uber Evals 1 Million Agent Skill Invocations a Month", "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/", "publisher": "Uber Engineering", "published": "2026-11-23"},
+    {"title": "How Uber Tests Whether Agent Skills Improve Results", "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/", "publisher": "InfoQ", "published": "2026-12-09"},
+    {"title": "Agent Skills specification", "url": "https://agentskills.io/specification", "publisher": "agentskills.io", "published": ""}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Does your agent skill actually help?",
+    "subtitle": "Uber replays real prompts with and without each skill, and a blind judge picks the winner",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

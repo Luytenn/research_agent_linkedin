@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | How Uber evaluates agent skills: blind with/without ablations (87% win, 6x tool errors without), trajectory grading, per-skill cost, 70-90% pass-rate evals | AI Agents | draft |
 | 2026-12-09 | Anthropic 13-step agent playbook: check whether plain code will do, day-one access/security reviews, production-data evals, shadow mode, named owner and regression evals on model upgrades | AI Agents | draft |
 | 2026-12-09 | GitHub requires expiring user tokens for new GitHub Apps/OAuth apps from Jan 5, 2027: 8-hour ghu_, 6-month single-use ghr_ refresh, opt-out removed; React2Keys token theft as context | Automation | draft |
 | 2026-12-09 | Anthropic randomized trial of Claude Code in social science: 46% vs 27% adoption, 14% more projects, finished papers +3.5% (CI crosses zero); bottlenecks are data and writing | Claude | draft |

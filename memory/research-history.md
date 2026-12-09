@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-09: How Uber evaluates agent skills (folder output/2026-12-09-uber-agent-skills/)
+Status: draft (image rendered locally)
+Key findings: Uber Engineering 2026-11-23 (Mager, Varbedian, Medisetty): 1 skill Oct 2025 -> 5,000+, 1M+ invocations in one month, ~100 always-on; Git repo, tiers domain (1 peer approval + CI)/core/always-on; aifx CLI across Claude Code, Codex, OpenCode, internal agent, six config layers; eval mix 5% golden / 80% real prompts graded on trajectory / 15% author-judged; clean-room evals (Minion, AES, devpods); ablation with/without/partial skill + blind judge; warehouse skill 87% win, without skill 13% more tool calls, 6x tool errors, 31% longer; tracing skill cost/invocation -46%, search skill -32%; 100+ MCP tool defs 50k-70k tokens up front; evals passing 70-90% more useful than 100%; OpenTelemetry without prompt text. InfoQ 2026-12-09 consistent. Agent Skills spec: metadata ~100 tokens, SKILL.md <500 lines.
+Sources:
+- https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/
+- https://www.infoq.com/news/2026/12/uber-agent-skills/
+- https://agentskills.io/specification
+Output: output/2026-12-09-uber-agent-skills/
+
 ## 2026-12-09: Anthropic agent playbook, idea to production (folder output/2026-12-09-agent-playbook/)
 Status: draft (image rendered locally)
 Key findings: claude.com 2026-12-07 (Abby Sticha et al.), FDE playbook, 5 phases / 13 steps; prototype in days, production much longer (access, expert review, risk sign-off); rule out existing product, ML model, OR solver, plain code, single API call ("Where deterministic rules are enough, we recommend writing code"); routes Build/Delay/Redirect/Backlog; start access + security reviews day one; acceptance criteria in writing before build; evals from production snapshots, synthetic only for first prototypes; hillclimb most common failure first; shadow mode early without acting on outputs; owner before go-live, regression evals incl. model upgrades, drift and cost-per-case alerts; MCP usually one server per source system. Context: Building effective agents (2024-12-19) "simplest solution possible". The Decoder 2026-12-08 consistent. startuphub.ai fetch failed, not used.

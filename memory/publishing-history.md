@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-09 | How Uber evaluates agent skills (blind ablations, trajectory grading, cost) | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Anthropic 13-step playbook for taking an AI agent from idea to production | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | GitHub retires never-expiring user tokens for new apps | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Claude Code randomized trial: more projects, not more papers | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
