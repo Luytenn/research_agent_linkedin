@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-08: Porter + ProfilingManager production profiling (eighth draft, folder output/2026-12-08-profilingmanager/)
+Status: draft (image rendered locally)
+Key findings: Android Developers Blog case study 2026-12-07; Android vitals end of June vs early Sept: user-perceived ANR -56%, fatal OOM/week -71.5%, P99 memory -35.5% (Porter internal); root causes: uncancelled getCurrentLocation token kept 25 MainActivity instances, third-party SDK WorkManager REPLACE/0 s re-enqueue loop (625k+ objects, ~65% heap), 4.5 MB looping GIF in WebView (~80% median jank, ~850 ms stall); ANR system trigger insufficient on low-end CPU starvation, app-driven heap dumps and UI-journey traces added value; ProfilingManager app-driven API 35, triggers API 36, rate limited, triggers persist.
+Sources:
+- https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
+- https://developer.android.com/topic/performance/tracing/profiling-manager/overview
+- https://developer.android.com/topic/performance/tracing/profiling-manager/trigger-based-capture
+- https://developer.android.com/topic/performance/tracing/profiling-manager/how-to-capture
+Output: output/2026-12-08-profilingmanager/
+
 ## 2026-12-08: FBI PSA on AI-agent-driven attacks, ARTEX (seventh draft, folder output/2026-12-08-fbi-ai-agent-attacks/)
 Status: draft (image rendered locally)
 Key findings: FBI/IC3 PSA I-120526-PSA (2026-12-05); agentic tools automate reconnaissance through exfiltration since at least Oct 2026 against government, law enforcement and critical infrastructure; ARTEX open-source AI pentest framework, UA "artex-auth-pentest" spoofable; mitigations: automated containment with post-hoc review, short-lived task-scoped tokens, AI tools on untrusted input barred from payments/records/settings without human validation, API rate limits; CISA has responded to numerous AOF incidents.

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "topic": "Porter cut user-perceived ANRs 56% with ProfilingManager: production heap dumps and traces on Android",
+  "category": "Android",
+  "sources": [
+    {
+      "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
+      "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "ProfilingManager overview",
+      "url": "https://developer.android.com/topic/performance/tracing/profiling-manager/overview",
+      "publisher": "Android Developers",
+      "published": ""
+    },
+    {
+      "title": "Trigger-based profiling",
+      "url": "https://developer.android.com/topic/performance/tracing/profiling-manager/trigger-based-capture",
+      "publisher": "Android Developers",
+      "published": ""
+    },
+    {
+      "title": "App-driven profiling",
+      "url": "https://developer.android.com/topic/performance/tracing/profiling-manager/how-to-capture",
+      "publisher": "Android Developers",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-08-profilingmanager/generated_image.png",
+    "title": "Field heap dumps found the leak",
+    "subtitle": "Porter cut user-perceived ANRs 56% with ProfilingManager",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "69afbe45b8dbfe014f2f139f3e631c55084b1a85cc7936953b85ab5689fc22b1",
+  "status": "draft",
+  "published": false
+}
