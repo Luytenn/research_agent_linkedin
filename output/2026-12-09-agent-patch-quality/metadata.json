@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "topic": "Coding agents over-engineer patches and swallow documented errors: why green CI is not the whole review",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It", "url": "https://arxiv.org/abs/2612.04613", "publisher": "arXiv (Desai, Wu, Sengamedu)", "published": "2026-12-02"},
+    {"title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug", "url": "https://arxiv.org/abs/2612.02421", "publisher": "arXiv (Chen, Mo, He)", "published": "2026-12-01"},
+    {"title": "A short prompt cut coding agent over-engineering", "url": "https://buttondown.com/dailyeval/archive/a-short-prompt-cut-coding-agent-over-engineering/", "publisher": "Daily Eval", "published": "2026-12-04"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Green CI is not the whole review", "subtitle": "Coding agents over-engineer patches and silence the errors docstrings say must raise", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

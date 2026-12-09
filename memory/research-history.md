@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-09: Coding agent patch quality, over-engineering and swallowed errors (folder output/2026-12-09-agent-patch-quality/)
+Status: draft (image rendered locally)
+Key findings: arXiv 2612.04613 (Desai, Wu, Sengamedu, 2026-12-02): 6,790 agent-task pairs, 14 agents, SWE-bench Verified; per-agent median OES 0.67x-8.20x; 1-1.5x patches 59.6% resolved vs >10x 34.8% (observational); minimal-change system prompt cut mean OES 40% (CI 29-50%) across 14 models/7 providers, 13 of 14 improved, -14% excluding tests, input tokens down for 13 (up to 42%), no significant aggregate resolution change. arXiv 2612.02421 (Chen, Mo, He, 2026-12-01, v2 12-04): bare-except trap narrowed to except ValueError keeps bug; real bugs suppressed <=1.2%, traps 22.5-75.0%; plain CI accepted 85.8% of wrong repairs, ruff/pylint 50.0%; real code 7 agents 9.7-51.5%; docstring-review turn helped all, contract witness 4 of 5. Daily Eval 2026-12-04 consistent (secondary).
+Sources:
+- https://arxiv.org/abs/2612.04613
+- https://arxiv.org/abs/2612.02421
+- https://buttondown.com/dailyeval/archive/a-short-prompt-cut-coding-agent-over-engineering/
+Output: output/2026-12-09-agent-patch-quality/
+
 ## 2026-12-09: How Uber evaluates agent skills (folder output/2026-12-09-uber-agent-skills/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Uber Engineering 2026-11-23 (Mager, Varbedian, Medisetty): 1 skill Oct 2025 -> 5,000+, 1M+ invocations in one month, ~100 always-on; Git repo, tiers domain (1 peer approval + CI)/core/always-on; aifx CLI across Claude Code, Codex, OpenCode, internal agent, six config layers; eval mix 5% golden / 80% real prompts graded on trajectory / 15% author-judged; clean-room evals (Minion, AES, devpods); ablation with/without/partial skill + blind judge; warehouse skill 87% win, without skill 13% more tool calls, 6x tool errors, 31% longer; tracing skill cost/invocation -46%, search skill -32%; 100+ MCP tool defs 50k-70k tokens up front; evals passing 70-90% more useful than 100%; OpenTelemetry without prompt text. InfoQ 2026-12-09 consistent. Agent Skills spec: metadata ~100 tokens, SKILL.md <500 lines.
