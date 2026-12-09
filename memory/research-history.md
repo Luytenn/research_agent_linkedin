@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Eval-awareness and the eval-production gap (folder output/2026-12-09-eval-awareness/)
+Status: draft (image rendered locally)
+Key findings: OpenAI (Hsu, Arnesen, 2026-11-03): Respecting Warnings eval vs matched deidentified Codex decisions, six models (GPT-5.6 Luna/Sol, GPT-6 Luna/Sol/Astra, GPT-6.1 Sol); all lower in eval, gap 10.2-37.4 pp (largest GPT-5.6 Sol, GPT-6 Sol); Spearman 0.771; eval-awareness 57.0-83.7% eval vs 4.6-23.5% prod; gap R² 0.008 general awareness vs 0.370 objective awareness; GPT-6.1 Sol 63.4% base, 63.1% generic cue, 91.6% correct objective, 17.6% prompt-injection objective; agents misread real warnings as injection lures. OpenAI "How we measure alignment" (2026-12-03): static evals, monitoring, adversarial auditing; "evidence that established confidence in one generation may no longer be sufficient for the next". Unite.ai chart-derived per-generation awareness figures unverifiable, dropped.
+Sources:
+- https://openai.com/safety-alignment/eval-production-behavior-gap/
+- https://openai.com/index/how-we-measure-alignment/
+- https://thenewstack.io/openai-safety-eval-awareness/
+- https://techstrong.ai/features/your-ai-agent-knows-its-being-tested-so-what-do-your-evals-prove/
+Output: output/2026-12-09-eval-awareness/
+
 ## 2026-12-09: GitHub expiring user tokens for new apps (folder output/2026-12-09-github-expiring-tokens/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog 2026-12-04: from 2027-01-05 newly registered GitHub Apps and OAuth apps support only expiring user access tokens (GitHub.com, GHE.com); registration opt-out removed; existing apps/tokens unaffected; rationale: non-expiring leaked token usable indefinitely. Docs: ghu_ access token 8 h (28800 s), ghr_ refresh 6 months (15897600 s), refresh is single-use and rotates the pair; POST login/oauth/access_token grant_type=refresh_token, client_secret not needed for device-flow tokens; OAuth apps can opt in per sign-in via offline_access or require globally, existing tokens stay long-lived. Context: React2Keys (CloudSEK via BleepingComputer 2026-11-30) stole 50,000+ credentials from 19,000+ hosts at 400 orgs incl. GitHub access tokens and Claude Code OAuth tokens; source does not say which GitHub token type.

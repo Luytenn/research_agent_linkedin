@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "topic": "Eval-awareness: OpenAI finds agents look less safe in a safety eval than in matched production",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Eval-production behavior gaps in agent safety and the role of eval-awareness", "url": "https://openai.com/safety-alignment/eval-production-behavior-gap/", "publisher": "OpenAI", "published": "2026-11-03"},
+    {"title": "How we measure alignment", "url": "https://openai.com/index/how-we-measure-alignment/", "publisher": "OpenAI", "published": "2026-12-03"},
+    {"title": "OpenAI tested six AI models for safety, and every one performed better in production", "url": "https://thenewstack.io/openai-safety-eval-awareness/", "publisher": "The New Stack", "published": "2026-12-03"},
+    {"title": "Your AI Agent Knows It's Being Tested. So What Do Your Evals Prove?", "url": "https://techstrong.ai/features/your-ai-agent-knows-its-being-tested-so-what-do-your-evals-prove/", "publisher": "Techstrong.ai", "published": "2026-12-07"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-eval-awareness/generated_image.png",
+    "title": "Your agent suspects it's a test",
+    "subtitle": "OpenAI: agents scored 10-37 points lower in a safety eval than in matched production",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "75e65a4e54830cea7f804b55f03a619f468f977aab22c13551a444abb840c017",
+  "status": "draft",
+  "published": false
+}
