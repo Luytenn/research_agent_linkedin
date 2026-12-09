@@ -25,3 +25,6 @@ No numbers in the post. No unsourced statistics.
 - Relevance: pass (AI agents, Claude ecosystem standards, engineering automation)
 - Image quality: pass (1920x1080; first two renders left a one-word orphan in the subtitle, re-rendered with a shorter subtitle; all text readable)
 - Sources: pass (primary letter, Reuters wire, specialist outlet, official Agent Skills and OpenAI pages; Bloomberg original paywalled, not cited directly)
+
+## Facebook publish
+Attempted once at 2026-12-09 11:19 (America/Lima): exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
