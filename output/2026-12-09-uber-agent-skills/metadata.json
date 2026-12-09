@@ -3,9 +3,24 @@
   "topic": "How Uber evaluates agent skills: blind with/without ablations, trajectory grading and per-skill cost",
   "category": "AI Agents",
   "sources": [
-    {"title": "How Uber Evals 1 Million Agent Skill Invocations a Month", "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/", "publisher": "Uber Engineering", "published": "2026-11-23"},
-    {"title": "How Uber Tests Whether Agent Skills Improve Results", "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/", "publisher": "InfoQ", "published": "2026-12-09"},
-    {"title": "Agent Skills specification", "url": "https://agentskills.io/specification", "publisher": "agentskills.io", "published": ""}
+    {
+      "title": "How Uber Evals 1 Million Agent Skill Invocations a Month",
+      "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
+      "publisher": "Uber Engineering",
+      "published": "2026-11-23"
+    },
+    {
+      "title": "How Uber Tests Whether Agent Skills Improve Results",
+      "url": "https://www.infoq.com/news/2026/12/uber-agent-skills/",
+      "publisher": "InfoQ",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Agent Skills specification",
+      "url": "https://agentskills.io/specification",
+      "publisher": "agentskills.io",
+      "published": ""
+    }
   ],
   "image": {
     "status": "generated",
@@ -23,5 +38,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-09T22:19:00Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

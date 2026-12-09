@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-09: How Uber evaluates agent skills (folder output/2026-12-09-uber-agent-skills/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Uber Engineering 2026-11-23 (Mager, Varbedian, Medisetty): 1 skill Oct 2025 -> 5,000+, 1M+ invocations in one month, ~100 always-on; Git repo, tiers domain (1 peer approval + CI)/core/always-on; aifx CLI across Claude Code, Codex, OpenCode, internal agent, six config layers; eval mix 5% golden / 80% real prompts graded on trajectory / 15% author-judged; clean-room evals (Minion, AES, devpods); ablation with/without/partial skill + blind judge; warehouse skill 87% win, without skill 13% more tool calls, 6x tool errors, 31% longer; tracing skill cost/invocation -46%, search skill -32%; 100+ MCP tool defs 50k-70k tokens up front; evals passing 70-90% more useful than 100%; OpenTelemetry without prompt text. InfoQ 2026-12-09 consistent. Agent Skills spec: metadata ~100 tokens, SKILL.md <500 lines.
 Sources:
 - https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/
