@@ -28,3 +28,8 @@
 | "82% cut came from that, not the API switch alone" | [1] | Supported | blog attributes it to building PSOs before matches |
 
 post_sha256: 074e7f2ae538a6b0df35d763ff0846170f22f95c105f9fdefc309b5312771474
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-09 04:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
