@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-08: FBI PSA on AI-agent-driven attacks, ARTEX (seventh draft, folder output/2026-12-08-fbi-ai-agent-attacks/)
+Status: draft (image rendered locally)
+Key findings: FBI/IC3 PSA I-120526-PSA (2026-12-05); agentic tools automate reconnaissance through exfiltration since at least Oct 2026 against government, law enforcement and critical infrastructure; ARTEX open-source AI pentest framework, UA "artex-auth-pentest" spoofable; mitigations: automated containment with post-hoc review, short-lived task-scoped tokens, AI tools on untrusted input barred from payments/records/settings without human validation, API rate limits; CISA has responded to numerous AOF incidents.
+Sources:
+- https://www.ic3.gov/PSA/2026/PSA261205
+- https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+- https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks
+- https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/
+Output: output/2026-12-08-fbi-ai-agent-attacks/
+
 ## 2026-12-08: GitHub Copilot Fusion multi-model orchestration (sixth draft, folder output/2026-12-08-copilot-fusion/)
 Status: draft (image rendered locally)
 Key findings: Fusion GA 2026-10-28, effort levels Standard/High/Max, workflows Single/Cascade/Critique; AA index v2.1 score 60, $4.13 and 29.8 min per task; reported #1 on 2026-12-04, one point ahead of Gemini 4 Neon in Antigravity CLI; HydraFusion CheckpointBench 77.5% at $8.50 vs Opus 5 77.6% at $24.10; best on first-turn tasks; billed per model, 30% discount to 2026-12-31; only org-allowed models.

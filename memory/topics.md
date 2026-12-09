@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-08 | FBI PSA on AI-agent-driven attacks (ARTEX): automate containment, short-lived tokens, human sign-off for agents reading untrusted input | AI Agents | draft |
 | 2026-12-08 | GitHub Copilot Fusion: multi-model orchestration tops the Coding Agent Index (single/cascade/critique) | AI Agents | draft |
 | 2026-12-08 | Claude Code 2.1.339/2.1.340: mv asks in accept edits, MCP browser actions checked, auto mode safety check moves server-side | Claude | published (Facebook) |
 | 2026-12-08 | Kotlin 2.5.0: return-value checker default, JDK 17 compiler, AGP 8.8.2, Wasm Stable | Kotlin/Compose | draft |

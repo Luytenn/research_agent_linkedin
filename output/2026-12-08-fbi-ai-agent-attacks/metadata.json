@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "topic": "FBI PSA: attackers automate intrusions with AI agent frameworks (ARTEX), and what agent builders should change",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "publisher": "FBI / IC3",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "FBI warns hackers are using autonomous AI frameworks",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "publisher": "The Hacker News",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+      "publisher": "BleepingComputer",
+      "published": "2026-12-06"
+    },
+    {
+      "title": "CISA responding to 'numerous' AI-driven cyber incidents",
+      "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/",
+      "publisher": "Federal News Network",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-08-fbi-ai-agent-attacks/generated_image.png",
+    "title": "Attackers run AI agents now. Harden yours.",
+    "subtitle": "FBI PSA: automate containment, short-lived tokens, human sign-off on risky actions",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "c676c0ab6f479054ae028923e148b42c81e1a49463cdb093dbe82de94d927b50",
+  "status": "draft",
+  "published": false
+}
