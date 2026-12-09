@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-09 | Google Agent Anomaly Detection: Token Misuse detector | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-09 | Google Agent Anomaly Detection: Token Misuse detector | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | AI-discovered crypto weaknesses and the P-256 CA distrust | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Google A2UI 1.0: agents that reply with UI | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | Google Play adaptive quality requirements (Tier 3, April 2027) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

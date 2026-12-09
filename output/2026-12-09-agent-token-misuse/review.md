@@ -27,3 +27,8 @@
 | Cost is a security signal; flat caps punish best users | n/a | Opinion | labelled as takeaways |
 
 post_sha256: ad221dfa61ca81b6bb75ed57df2fa1f931c9a0008e8d40a9d7a126a3d204738a
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-09 03:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
