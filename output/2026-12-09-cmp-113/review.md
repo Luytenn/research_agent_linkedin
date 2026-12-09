@@ -23,3 +23,6 @@ No number without a source. minSdk claim dropped (sources contradict).
 - Relevance: pass (Kotlin/Compose, KMP, Android teams)
 - Image quality: pass (1920x1080; headline, subtitle, chips and footer readable, nothing clipped)
 - Sources: pass (four primary JetBrains/Google pages, one secondary for corroboration; JetBrains blog read via its feed because the page returned a client error)
+
+## Facebook publish
+Attempted once at 2026-12-09 09:19 (America/Lima): exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
