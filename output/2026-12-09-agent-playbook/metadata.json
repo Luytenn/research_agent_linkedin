@@ -3,12 +3,49 @@
   "topic": "Anthropic's 13-step playbook for taking an AI agent from idea to production",
   "category": "AI Agents",
   "sources": [
-    {"title": "How Anthropic's engineers turn ideas into AI agents", "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents", "publisher": "Anthropic", "published": "2026-12-07"},
-    {"title": "Anthropic tells companies to check whether simple code will do before building an AI agent", "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/", "publisher": "The Decoder", "published": "2026-12-08"},
-    {"title": "Building effective agents", "url": "https://www.anthropic.com/research/building-effective-agents", "publisher": "Anthropic", "published": "2024-12-19"}
+    {
+      "title": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "publisher": "Anthropic",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "publisher": "The Decoder",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Building effective agents",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "publisher": "Anthropic",
+      "published": "2024-12-19"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "title": "Check if code will do before you build an agent", "subtitle": "Anthropic's 13-step playbook from idea to production", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Check if code will do before you build an agent",
+    "subtitle": "Anthropic's 13-step playbook from idea to production",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-09T21:18:56Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

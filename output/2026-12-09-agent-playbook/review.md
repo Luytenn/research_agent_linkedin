@@ -25,3 +25,6 @@ No numbers without a source. No contradictions between [1] and [2].
 - Relevance: pass (AI agents, Claude, engineering practice)
 - Image quality: pass (1920x1080, headline re-rendered to avoid a one-word orphan line; text fits)
 - Sources: pass (primary + reputable secondary + Anthropic engineering post)
+
+## Facebook publish
+Attempted once 2026-12-09 16:18 America/Lima. Exit 1: Graph API HTTP 400, OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
