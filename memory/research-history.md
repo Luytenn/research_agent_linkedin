@@ -134,3 +134,12 @@ Sources:
 - https://developer.android.com/blog/posts/android-developer-verification-2027
 - https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
 Output: output/2026-12-08-android18/
+
+## 2026-12-09: Vulkan becomes the Android graphics standard (folder output/2026-12-09-vulkan-android/)
+Status: draft (image rendered locally)
+Key findings: OpenGL ES no longer under active feature development; ANGLE in Android 15+, to ship as GL system driver on more devices, GLES ultimately only via ANGLE; Dragon Quest Walk missed-60fps frames 59%->4%, battery -12%; Critical Strike Adreno 618 median 21.8->17.9 ms, >50 ms first-match frames -82% via early PSO builds; VkQuality keeps Android <=9 / no Vulkan 1.1 on GLES.
+Sources:
+- https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming
+- https://developer.android.com/games/develop/vulkan/overview
+- https://developer.android.com/games/engines/unity/unity-vkquality
+Output: output/2026-12-09-vulkan-android/

@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | Vulkan as Android's graphics standard: OpenGL ES feature-frozen, ANGLE as GL driver roadmap, Dragon Quest Walk 59%->4% missed frames, VkQuality gating | Android | draft |
 | 2026-12-09 | Google Agent Anomaly Detection Token Misuse detector: token spikes, recursive meta-summaries, loops; two-stage screening, recall 29%->76% | AI Agents | draft |
 | 2026-12-09 | AI-discovered crypto weaknesses (Anthropic/OpenAI joint statement); Chrome/Edge distrust P-256 CA keys March 15, 2027; NIST accelerates PQC | AI | draft |
 | 2026-12-09 | Google A2UI 1.0: stable generative UI protocol, bidirectional function calls, allowedCallers permissions, Compose renderer still 0.9.1 | AI Agents | draft |

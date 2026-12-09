@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-09",
+  "topic": "Vulkan becomes the Android graphics standard: OpenGL ES feature-frozen, ANGLE roadmap, Dragon Quest Walk and Critical Strike case studies",
+  "category": "Android",
+  "sources": [
+    {
+      "title": "Vulkan: The Essential Standard for High-Performance Android Gaming",
+      "url": "https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Vulkan overview",
+      "url": "https://developer.android.com/games/develop/vulkan/overview",
+      "publisher": "Android Developers",
+      "published": "2026-10-08"
+    },
+    {
+      "title": "VkQuality Unity engine plugin",
+      "url": "https://developer.android.com/games/engines/unity/unity-vkquality",
+      "publisher": "Android Developers",
+      "published": "2026-10-23"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-vulkan-android/generated_image.png",
+    "title": "OpenGL ES is frozen. Vulkan is the path.",
+    "subtitle": "Dragon Quest Walk: missed 60 fps frames 59% to 4%",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "074e7f2ae538a6b0df35d763ff0846170f22f95c105f9fdefc309b5312771474",
+  "status": "draft",
+  "published": false
+}
