@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "topic": "Google A2UI 1.0: stable generative UI protocol with bidirectional function calls and caller permissions",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "A2UI 1.0: Build delightful, fast and reliable agentic experiences",
+      "url": "https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
+      "publisher": "Google Developers Blog",
+      "published": "2026-11-11"
+    },
+    {
+      "title": "A2UI v1.0 evolution guide",
+      "url": "https://a2ui.org/specification/v1.0-evolution-guide/",
+      "publisher": "a2ui.org",
+      "published": ""
+    },
+    {
+      "title": "A2UI v1.0 specification",
+      "url": "https://a2ui.org/specification/v1.0-a2ui/",
+      "publisher": "a2ui.org",
+      "published": "2026-06-08"
+    },
+    {
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
+      "publisher": "InfoQ",
+      "published": "2026-12-07"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-a2ui-1/generated_image.png",
+    "title": "Agents reply with UI",
+    "subtitle": "A2UI 1.0: two-way function calls, caller permissions",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "11d829c115b7fb482e0c4c23aefe5f904f2f13800706616c3ace9ed1573a3587",
+  "status": "draft",
+  "published": false
+}

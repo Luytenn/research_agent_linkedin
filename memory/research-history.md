@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Google A2UI 1.0 (folder output/2026-12-09-a2ui-1/)
+Status: draft (image rendered locally)
+Key findings: Google blog 2026-11-11 calls 1.0 the first stable version; InfoQ coverage 2026-12-07; bidirectional calls (callRendererFunction replaces callFunction, new callAgentFunction/agentFunctionResponse); allowedCallers rendererOnly (default)/agentOnly/rendererOrAgent, INVALID_FUNCTION_CALL; requiresUserActivation (openUrl); breaking: client/server -> renderer/agent, @ prefix keys, updateDataModel value required, MIME application/a2ui+json, protocolVersion defaults to 0.9; multi-catalog surfaces; renderers React/Angular/Lit/Flutter/SwiftUI, Compose v0.9.1 with 1.0 coming soon; adopters Atlassian, Alation, Bloomberg, ByteDance Lynx. InfoQ claim that issue #3535 is open was contradicted (closed 2026-11-06), dropped.
+Sources:
+- https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/
+- https://a2ui.org/specification/v1.0-evolution-guide/
+- https://a2ui.org/specification/v1.0-a2ui/
+- https://www.infoq.com/news/2026/12/google-a2ui-1
+Output: output/2026-12-09-a2ui-1/
+
 ## 2026-12-08: Google Play adaptive quality requirements (tenth draft, folder output/2026-12-08-play-adaptive/)
 Status: draft (image rendered locally)
 Key findings: announced 2026-11-18; April 2027 new apps/updates must meet Tier 3 Adaptive ready and include 3 foldable + 2 phone screenshots, else no publish/update and reduced visibility, un-updated apps stay downloadable; Tier 3 = no letterboxing/compat mode, state kept (scroll, text, playback) across rotate/fold/resize, multi-window, multi-resume, camera/mic release, keyboard/mouse/stylus basics; August 2027 target API 37 removes orientation/resizability opt-outs on large screens; games: screenshots April 2027, Tier 3 August 2027; Tier 2/1 can apply for Large Screen Badge now; 580M+ large-screen devices.
