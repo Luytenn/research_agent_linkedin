@@ -3,10 +3,30 @@
   "topic": "Google Play adaptive app quality requirements: Tier 3 and foldable screenshots from April 2027, target API 37 from August 2027",
   "category": "Android",
   "sources": [
-    {"title": "Elevating apps: New adaptive quality standards on Google Play", "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards", "publisher": "Android Developers Blog", "published": "2026-11-18"},
-    {"title": "Tier 3: Adaptive ready", "url": "https://developer.android.com/docs/quality-guidelines/adaptive-app-quality/tier-3", "publisher": "Android Developers", "published": ""},
-    {"title": "Elevating games: New large screens and foldables quality standards on Google Play", "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play", "publisher": "Android Developers Blog", "published": "2026-11-18"},
-    {"title": "Google Play wants Android apps to nail foldable basics by April 2027", "url": "https://9to5google.com/2026/11/18/android-foldable-apps-google-play/", "publisher": "9to5Google", "published": "2026-11-18"}
+    {
+      "title": "Elevating apps: New adaptive quality standards on Google Play",
+      "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "publisher": "Android Developers Blog",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Tier 3: Adaptive ready",
+      "url": "https://developer.android.com/docs/quality-guidelines/adaptive-app-quality/tier-3",
+      "publisher": "Android Developers",
+      "published": ""
+    },
+    {
+      "title": "Elevating games: New large screens and foldables quality standards on Google Play",
+      "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
+      "publisher": "Android Developers Blog",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Google Play wants Android apps to nail foldable basics by April 2027",
+      "url": "https://9to5google.com/2026/11/18/android-foldable-apps-google-play/",
+      "publisher": "9to5Google",
+      "published": "2026-11-18"
+    }
   ],
   "image": {
     "status": "generated",
@@ -16,8 +36,23 @@
     "subtitle": "Play enforces Tier 3 adaptive quality in April 2027",
     "error": ""
   },
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "post_sha256": "5e2831124e5196a798b8a9eb989818111e9b39dfef73e694653353bce8725e49",
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-09T04:18:42Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token expired on 2026-12-08 16:00 PST"
+    }
+  ]
 }

@@ -27,3 +27,8 @@
 | screenOrientation / resizeableActivity locks are what gets punished | [1][2] | Opinion | labelled "My take", grounded in [2] test notes |
 
 post_sha256: 5e2831124e5196a798b8a9eb989818111e9b39dfef73e694653353bce8725e49
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-08 23:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
