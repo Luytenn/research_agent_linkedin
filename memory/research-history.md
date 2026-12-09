@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-09: Anthropic agent playbook, idea to production (folder output/2026-12-09-agent-playbook/)
+Status: draft (image rendered locally)
+Key findings: claude.com 2026-12-07 (Abby Sticha et al.), FDE playbook, 5 phases / 13 steps; prototype in days, production much longer (access, expert review, risk sign-off); rule out existing product, ML model, OR solver, plain code, single API call ("Where deterministic rules are enough, we recommend writing code"); routes Build/Delay/Redirect/Backlog; start access + security reviews day one; acceptance criteria in writing before build; evals from production snapshots, synthetic only for first prototypes; hillclimb most common failure first; shadow mode early without acting on outputs; owner before go-live, regression evals incl. model upgrades, drift and cost-per-case alerts; MCP usually one server per source system. Context: Building effective agents (2024-12-19) "simplest solution possible". The Decoder 2026-12-08 consistent. startuphub.ai fetch failed, not used.
+Sources:
+- https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
+- https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/
+- https://www.anthropic.com/research/building-effective-agents
+Output: output/2026-12-09-agent-playbook/
+
 ## 2026-12-09: GitHub expiring user tokens for new apps (folder output/2026-12-09-github-expiring-tokens/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog 2026-12-04: from 2027-01-05 newly registered GitHub Apps and OAuth apps support only expiring user access tokens (GitHub.com, GHE.com); registration opt-out removed; existing apps/tokens unaffected; rationale: non-expiring leaked token usable indefinitely. Docs: ghu_ access token 8 h (28800 s), ghr_ refresh 6 months (15897600 s), refresh is single-use and rotates the pair; POST login/oauth/access_token grant_type=refresh_token, client_secret not needed for device-flow tokens; OAuth apps can opt in per sign-in via offline_access or require globally, existing tokens stay long-lived. Context: React2Keys (CloudSEK via BleepingComputer 2026-11-30) stole 50,000+ credentials from 19,000+ hosts at 400 orgs incl. GitHub access tokens and Claude Code OAuth tokens; source does not say which GitHub token type.
