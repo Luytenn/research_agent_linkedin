@@ -24,3 +24,7 @@ No unsupported numbers remain. Vendor "72% lower cost" claim excluded.
 - Sources: pass (2 primary GitHub, 2 Artificial Analysis, 1 secondary)
 
 Result: ready as draft.
+
+## Facebook publish
+Attempted once on 2026-12-08 19:19 America/Lima: exit 1, Graph API HTTP 400 OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
+Note: dry-run mode of scripts/publish_facebook.py raises KeyError 'approval' when the standing policy is used and metadata has no approval block (publish path unaffected).
