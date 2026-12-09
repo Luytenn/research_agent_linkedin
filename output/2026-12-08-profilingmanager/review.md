@@ -29,3 +29,11 @@
 | "a low minSdk is no excuse..." | n/a | Opinion | labelled "My take" |
 
 post_sha256: 69afbe45b8dbfe014f2f139f3e631c55084b1a85cc7936953b85ab5689fc22b1
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-08 21:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
+
+Note: the dry run (`--draft` without `--publish`) crashes with KeyError 'approval' when the draft relies on
+the standing policy, because the dry-run output reads meta["approval"]["approved_by"]. Publishing path is unaffected.
