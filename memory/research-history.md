@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-09: Microsoft governance for local coding agents (folder output/2026-12-09-local-agent-identity/)
+Status: draft (image rendered locally)
+Key findings: MS Security roundup 2026-12-03: Entra Agent ID (preview) assignable to local agents starting with GitHub Copilot CLI and Claude Code; Intune public preview discovers local agents (app inventory + Agent 365), compliance marks unapproved-agent devices noncompliant for Conditional Access; MXC containment GA on Windows 11 (folder/network ceilings, Copilot CLI + Codex CLI first); Defender local agent runtime protection GA on Windows, Audit/Block; Intune preview only Win32/Store host apps, not npm/extensions/executables; Entra Agent ID local agents as OAuth public clients with auth code + PKCE; agentSignIn/agentType log fields; MCP firewall preview: remote servers only, HTTP/SSE, TLS inspection, no stdio. Retention figures secondary-only, not used.
+Sources:
+- https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/
+- https://techcommunity.microsoft.com/blog/IntuneCustomerSuccess/a-guide-to-governing-local-ai-agents-with-intune/4573284
+- https://learn.microsoft.com/en-us/entra/agent-id/whats-new-agent-id
+- https://learn.microsoft.com/en-us/entra/agent-id/sign-in-audit-logs-agents
+- https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-mcp-firewall
+Output: output/2026-12-09-local-agent-identity/
+
 ## 2026-12-09: GitHub Actions blocks pull_request_target by default (folder output/2026-12-09-gh-pull-request-target/)
 Status: draft (image rendered locally)
 Key findings: enforced 2026-12-02 (moved from 2026-11-02); public repos on Free/Team/Enterprise Cloud, private/internal and GHES excluded, existing event policies still apply; default event policy, evaluate mode first, brownouts 11-09 and 11-16 16:00-18:00 UTC; rationale: base-repo context + secrets vs untrusted fork code; fix: Policy insights, move to pull_request (read-only token, no fork secrets), split untrusted code from secret access, workflow_run artifacts untrusted, allow per workflow file only if no PR code executes; policies at enterprise/org/repo level; Socket ties variants to Nx, PostHog, TanStack incidents. Evaluate-mode plan availability conflicting across sources, dropped.

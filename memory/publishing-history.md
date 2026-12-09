@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-09 | Microsoft governance for local coding agents (Entra Agent ID) | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | GitHub Actions blocks pull_request_target by default | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Vulkan becomes the Android graphics standard | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Google Agent Anomaly Detection: Token Misuse detector | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

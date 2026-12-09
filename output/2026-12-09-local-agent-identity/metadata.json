@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "topic": "Microsoft governance for local coding agents: Entra Agent ID for Claude Code and Copilot CLI, Intune discovery, MXC containment, Defender runtime protection, MCP firewall",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "What's new in Microsoft Security, December 2026",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+      "publisher": "Microsoft Security Blog",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "A guide to governing local AI agents with Intune",
+      "url": "https://techcommunity.microsoft.com/blog/IntuneCustomerSuccess/a-guide-to-governing-local-ai-agents-with-intune/4573284",
+      "publisher": "Microsoft Tech Community",
+      "published": "2026-11-17"
+    },
+    {
+      "title": "What's new in Microsoft Entra Agent ID",
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/whats-new-agent-id",
+      "publisher": "Microsoft Learn",
+      "published": "2026-11-17"
+    },
+    {
+      "title": "Agent sign-in and audit logs",
+      "url": "https://learn.microsoft.com/en-us/entra/agent-id/sign-in-audit-logs-agents",
+      "publisher": "Microsoft Learn",
+      "published": "2026-05-01"
+    },
+    {
+      "title": "Configure the MCP firewall",
+      "url": "https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-configure-mcp-firewall",
+      "publisher": "Microsoft Learn",
+      "published": "2026-08-06"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-local-agent-identity/generated_image.png",
+    "title": "Your coding agent gets its own identity",
+    "subtitle": "Entra Agent ID, Intune, Defender and an MCP firewall for local agents",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "dc2a45217c22f129202ece5bae09cd2b50a90cf94dbc9eae1546124ba93b4cc2",
+  "status": "draft",
+  "published": false
+}
