@@ -3,10 +3,30 @@
   "topic": "Hugging Face harness adapters: per-harness LoRAs trained with GRPO inside the agent loop (Pi 56.2% -> 70.8% on Terminal-Bench 2.1, fewer tokens and tool calls)",
   "category": "AI Agents",
   "sources": [
-    {"title": "Harness Adapters for All, Now!", "url": "https://huggingface.co/blog/harness-adapters-for-all", "publisher": "Hugging Face", "published": "2026-12-07"},
-    {"title": "Harness adapters: Safe RL for efficient agentic development", "url": "https://huggingface.co/blog/harness-hub/harness-adapters", "publisher": "Hugging Face", "published": "2026-11-06"},
-    {"title": "Harness adapters (TRL Recipes)", "url": "https://trl-lib-trl-recipes.static.hf.space/recipes/harness-adapters/index.html", "publisher": "Hugging Face TRL", "published": ""},
-    {"title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes", "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/", "publisher": "InfoQ", "published": "2026-12-01"}
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publisher": "Hugging Face",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Harness adapters: Safe RL for efficient agentic development",
+      "url": "https://huggingface.co/blog/harness-hub/harness-adapters",
+      "publisher": "Hugging Face",
+      "published": "2026-11-06"
+    },
+    {
+      "title": "Harness adapters (TRL Recipes)",
+      "url": "https://trl-lib-trl-recipes.static.hf.space/recipes/harness-adapters/index.html",
+      "publisher": "Hugging Face TRL",
+      "published": ""
+    },
+    {
+      "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+      "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/",
+      "publisher": "InfoQ",
+      "published": "2026-12-01"
+    }
   ],
   "image": {
     "status": "generated",
@@ -16,8 +36,23 @@
     "subtitle": "Small LoRAs trained inside the agent loop cut tokens and tool calls",
     "error": ""
   },
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "post_sha256": "8f241a3d242a15dccb6e3f805dc11c8191c481a9e36ae7d24eda3d018ebb3672",
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-09T17:19:04Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token expired on 2026-12-08 16:00 PST"
+    }
+  ]
 }

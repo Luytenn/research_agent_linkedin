@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-09 | Hugging Face harness adapters (per-harness LoRAs) | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-09 | Hugging Face harness adapters (per-harness LoRAs) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Interoperable Context working group for portable agent context | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | ClickFix campaign hands a legitimate coding agent (OpenCode) a prompt | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Spring AI Agent 0.8.0 and the Koog feature freeze | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
