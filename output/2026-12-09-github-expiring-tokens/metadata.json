@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "topic": "GitHub requires expiring user tokens for new GitHub Apps and OAuth apps from January 5, 2027",
+  "category": "Automation",
+  "sources": [
+    {"title": "New GitHub Apps and OAuth apps require expiring user tokens", "url": "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/", "publisher": "GitHub Changelog", "published": "2026-12-04"},
+    {"title": "Refreshing user access tokens", "url": "https://docs.github.com/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens", "publisher": "GitHub Docs", "published": ""},
+    {"title": "Authorizing OAuth apps: Expiring access tokens", "url": "https://docs.github.com/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps#expiring-access-tokens", "publisher": "GitHub Docs", "published": ""},
+    {"title": "AI-powered React2Keys campaign steals secrets from 400 organizations", "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/", "publisher": "BleepingComputer", "published": "2026-11-30"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-github-expiring-tokens/generated_image.png",
+    "title": "GitHub retires never-expiring user tokens",
+    "subtitle": "New GitHub Apps and OAuth apps get 8-hour tokens from January 5, 2027",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "966755ac95e1614e6bbc724d323422228da1e8ff13f6ae9c97c8b4ddec8cc9d6",
+  "status": "draft",
+  "published": false
+}
