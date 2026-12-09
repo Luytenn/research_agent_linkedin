@@ -26,3 +26,8 @@
 | Python SDK lacks v1.0 helpers (InfoQ) | [5] | Contradicted | issue closed 2026-11-06; dropped |
 
 post_sha256: 11d829c115b7fb482e0c4c23aefe5f904f2f13800706616c3ace9ed1573a3587
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-09 01:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
