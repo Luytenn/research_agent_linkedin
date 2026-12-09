@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-09: GitHub Actions blocks pull_request_target by default (folder output/2026-12-09-gh-pull-request-target/)
+Status: draft (image rendered locally)
+Key findings: enforced 2026-12-02 (moved from 2026-11-02); public repos on Free/Team/Enterprise Cloud, private/internal and GHES excluded, existing event policies still apply; default event policy, evaluate mode first, brownouts 11-09 and 11-16 16:00-18:00 UTC; rationale: base-repo context + secrets vs untrusted fork code; fix: Policy insights, move to pull_request (read-only token, no fork secrets), split untrusted code from secret access, workflow_run artifacts untrusted, allow per workflow file only if no PR code executes; policies at enterprise/org/repo level; Socket ties variants to Nx, PostHog, TanStack incidents. Evaluate-mode plan availability conflicting across sources, dropped.
+Sources:
+- https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/
+- https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/
+- https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target
+- https://docs.github.com/actions/how-tos/administer/control-workflow-execution
+- https://socket.dev/blog/github-to-block-pull-request-target
+Output: output/2026-12-09-gh-pull-request-target/
+
 ## 2026-12-09: Google Agent Anomaly Detection Token Misuse detector (folder output/2026-12-09-agent-token-misuse/)
 Status: draft (image rendered locally)
 Key findings: Google blog 2026-12-03 (Kevin Islas); Private Preview on Gemini Enterprise Agent Platform, on by default, ADK 2.1.0+; patterns token spike (30,000-word demand), recursive meta-summary, infinite loop; stage 1 statistical screen incl. token usage escalation, stage 2 Gemini reads flagged sessions; ~2 min behind, no latency, never blocks; findings in Security Command Center with severity/probability/explanation/fixes; 7-hour A/B on simulated legal doc review (106 abuse sessions): recall 29%->76%, precision 94%->98%, zero FP on honest power users; tuned on doc review; recommends capping single-turn output/follow-ups without new sources over flat caps, ADK callback can stop session. Docs list ASI02/03/08/10 + resource exhaustion. Sept launch post said ADK 1.2+, superseded.

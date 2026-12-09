@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "topic": "GitHub Actions blocks pull_request_target by default in public repos (enforced Dec 2, 2026)",
+  "category": "Automation",
+  "sources": [
+    {
+      "title": "GitHub Actions will block pull_request_target by default in affected public repositories",
+      "url": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "pull_request_target blocked by default December 2",
+      "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-11-02"
+    },
+    {
+      "title": "Securely using pull_request_target",
+      "url": "https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target",
+      "publisher": "GitHub Docs",
+      "published": ""
+    },
+    {
+      "title": "Controlling workflow execution",
+      "url": "https://docs.github.com/actions/how-tos/administer/control-workflow-execution",
+      "publisher": "GitHub Docs",
+      "published": ""
+    },
+    {
+      "title": "GitHub to Block pull_request_target Workflows by Default Starting December 2",
+      "url": "https://socket.dev/blog/github-to-block-pull-request-target",
+      "publisher": "Socket",
+      "published": "2026-11-05"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-gh-pull-request-target/generated_image.png",
+    "title": "pull_request_target is now blocked by default",
+    "subtitle": "Public repos: fork PRs no longer reach your secrets without a policy",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "12a9c7e775c8b2ca9099467b372c4183f9b618690f8d1ea597c198cbc8560021",
+  "status": "draft",
+  "published": false
+}
