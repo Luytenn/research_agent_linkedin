@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-08: Google Play adaptive quality requirements (tenth draft, folder output/2026-12-08-play-adaptive/)
+Status: draft (image rendered locally)
+Key findings: announced 2026-11-18; April 2027 new apps/updates must meet Tier 3 Adaptive ready and include 3 foldable + 2 phone screenshots, else no publish/update and reduced visibility, un-updated apps stay downloadable; Tier 3 = no letterboxing/compat mode, state kept (scroll, text, playback) across rotate/fold/resize, multi-window, multi-resume, camera/mic release, keyboard/mouse/stylus basics; August 2027 target API 37 removes orientation/resizability opt-outs on large screens; games: screenshots April 2027, Tier 3 August 2027; Tier 2/1 can apply for Large Screen Badge now; 580M+ large-screen devices.
+Sources:
+- https://developer.android.com/blog/posts/google-play-adaptive-quality-standards
+- https://developer.android.com/docs/quality-guidelines/adaptive-app-quality/tier-3
+- https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play
+- https://9to5google.com/2026/11/18/android-foldable-apps-google-play/
+Output: output/2026-12-08-play-adaptive/
+
 ## 2026-12-08: Android 17 QPR2 memory budgets and self-broadcasts (ninth draft, folder output/2026-12-08-android17-qpr2/)
 Status: draft (image rendered locally)
 Key findings: QPR2 (SDK 37.2) in AOSP 2026-12-03, no target-SDK behavior changes; App Memory Budgets via <memory-budget> (maxMb per foreground/perceptible/background, density scaling, release builds only) and MemoryBudgetManager + OnOverBudgetListener; over budget = cold-page reclaim/zRAM, not a kill; REASON_MEMORY_LIMITER replaces REASON_OTHER "MemoryLimiter:AnonSwap"; self-broadcasts no longer raise importance, wait while frozen, lost on kill, all apps; USSD call-forwarding blocked for CALL_PHONE-only; guard SDK_INT >= BAKLAVA before SDK_INT_FULL.

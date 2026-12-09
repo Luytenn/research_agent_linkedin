@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-08 | Google Play adaptive quality: Tier 3 + foldable screenshots April 2027, target API 37 August 2027 | Android | draft |
 | 2026-12-08 | Android 17 QPR2 in AOSP: app memory budgets, REASON_MEMORY_LIMITER, self-broadcasts no longer keep apps alive | Android | draft |
 | 2026-12-08 | Porter + ProfilingManager: field heap dumps and traces cut user-perceived ANRs 56% (leaks, WorkManager loop, GIF jank) | Android | draft |
 | 2026-12-08 | FBI PSA on AI-agent-driven attacks (ARTEX): automate containment, short-lived tokens, human sign-off for agents reading untrusted input | AI Agents | draft |

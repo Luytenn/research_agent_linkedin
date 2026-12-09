@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-08 | Google Play adaptive quality requirements (Tier 3, April 2027) | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | Android 17 QPR2: app memory budgets and the self-broadcast change | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | Porter + ProfilingManager: field profiling cut user-perceived ANRs 56% | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | FBI PSA: attackers automate intrusions with AI agents (ARTEX) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
