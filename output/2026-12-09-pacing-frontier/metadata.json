@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "topic": "Pacing the frontier: OpenAI proposes loss-based common limits, Anthropic argues loss alone misses RL gains and can be gamed",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "publisher": "Anthropic",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "publisher": "OpenAI",
+      "published": "2026-11-22"
+    },
+    {
+      "title": "OpenAI's Jakub Pachocki Proposes AI Scaling Limits Scored on Private Test Only OpenAI Can Run",
+      "url": "https://www.techtimes.com/articles/331307/20261123/openais-jakub-pachocki-proposes-ai-scaling-limits-scored-private-test-only-openai-can-run.htm",
+      "publisher": "Tech Times",
+      "published": "2026-11-23"
+    },
+    {
+      "title": "Anthropic shares pretraining loss curve and weighs loss as pacing metric",
+      "url": "https://letsdatascience.com/news/anthropic-shares-pretraining-loss-curve-and-weighs-loss-as-p-2f525f45",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "OpenAI proposes shared perplexity limits on frontier AI",
+      "url": "https://betanews.com/article/openai-perplexity-limits-frontier-ai/",
+      "publisher": "BetaNews",
+      "published": "2026-11-22"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-pacing-frontier/generated_image.png",
+    "title": "Who sets the AI speed limit?",
+    "subtitle": "OpenAI proposes loss-based caps. Anthropic says one number is not enough.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "9c87c578eb6ef75227de478560175bb323345ae4f3feabdcc788f8fb4500a130",
+  "status": "draft",
+  "published": false
+}

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Pacing the frontier with pretraining loss (folder output/2026-12-09-pacing-frontier/)
+Status: draft (image rendered locally)
+Key findings: OpenAI (Pachocki, 2026-11-22) log-perplexity on internal-codebase held-out set: GPT-3.5 ~0.99, GPT-4 ~0.91, transformative cyber/math below 0.8, ~0.76 model notable math results, next band 0.68-0.70; proposes common limits (perplexity + other measures) until a monitoring milestone. Anthropic (Kaplan, 2026-12-04) shares loss curve, scales not comparable; loss misses RL gains (GPT-4o/o1 ~0.904 loss, AECI 127 vs 142.5), can be gamed, capping pretraining pushes to RL; proposes capability-after-training, monitor evasion, AI R&D speed-up metrics; both labs committed to embedded evaluators. Misalignment audit scores (suggestive only) and secondary regulatory threshold claims not used.
+Sources:
+- https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+- https://openai.com/index/perplexity-and-intelligence/
+- https://www.techtimes.com/articles/331307/20261123/openais-jakub-pachocki-proposes-ai-scaling-limits-scored-private-test-only-openai-can-run.htm
+- https://letsdatascience.com/news/anthropic-shares-pretraining-loss-curve-and-weighs-loss-as-p-2f525f45
+Output: output/2026-12-09-pacing-frontier/
+
 ## 2026-12-09: Microsoft governance for local coding agents (folder output/2026-12-09-local-agent-identity/)
 Status: draft (image rendered locally)
 Key findings: MS Security roundup 2026-12-03: Entra Agent ID (preview) assignable to local agents starting with GitHub Copilot CLI and Claude Code; Intune public preview discovers local agents (app inventory + Agent 365), compliance marks unapproved-agent devices noncompliant for Conditional Access; MXC containment GA on Windows 11 (folder/network ceilings, Copilot CLI + Codex CLI first); Defender local agent runtime protection GA on Windows, Audit/Block; Intune preview only Win32/Store host apps, not npm/extensions/executables; Entra Agent ID local agents as OAuth public clients with auth code + PKCE; agentSignIn/agentType log fields; MCP firewall preview: remote servers only, HTTP/SSE, TLS inspection, no stdio. Retention figures secondary-only, not used.
