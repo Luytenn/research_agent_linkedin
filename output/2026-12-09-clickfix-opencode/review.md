@@ -23,3 +23,6 @@ No numbers without a source. Takeaway bullets are labelled as the author's view.
 - Relevance: pass (AI agents, coding agents, engineering security)
 - Image quality: pass (1920x1080; first render left a one-word orphan in the subtitle, re-rendered with a shorter subtitle; all text readable)
 - Sources: pass (one primary research report, one independent secondary, official OpenCode docs, Microsoft background post)
+
+## Facebook publish
+Attempted once at 2026-12-09 10:18 (America/Lima): exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
