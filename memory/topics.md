@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | Hugging Face harness adapters: per-harness LoRAs trained with GRPO inside the agent loop; Pi 56.2%->70.8% Terminal-Bench 2.1, fewer tokens/tool calls; effort does not transfer | AI Agents | draft |
 | 2026-12-09 | Interoperable Context working group (OpenAI, Microsoft, NVIDIA, Notion): portable agent context via MCP, AGENTS.md, Agent Skills, Agent Plugins; memories stay private | AI Agents | draft |
 | 2026-12-09 | ClickFix campaign tasks the legitimate OpenCode agent (allow-all config, auto-approve, per-device prompts) to collect cookies; fake PDF Viewer extension; hourly persistence | AI Agents | draft |
 | 2026-12-09 | Spring AI Agent 0.8.0 (Spring + JetBrains) and the Koog feature freeze: typed agent graphs, checkpoints, migration paths for Spring, Android and KMP | Kotlin/Compose | draft |

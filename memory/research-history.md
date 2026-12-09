@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Hugging Face harness adapters (folder output/2026-12-09-harness-adapters/)
+Status: draft (image rendered locally)
+Key findings: HF blog 2026-12-07 "Harness Adapters for All, Now!": LoRA per model+harness, base frozen, TRL async GRPO, sandboxed rollouts + verifier, reward bonus for fewer tool calls; six Inkling 2 Mini adapters (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness); Pi TB 2.1 70.8% vs 56.2% (89 tasks, 3 attempts, 1 h); at 4 h similar pass rate, -38% output tokens, -22% tool calls; Hermes SWE-bench Pro hard 42 vs 36 of 50, TB 2.1 unchanged; xhigh adapters lose 10.6 pts at high; LFM3-1.7B ~$10 on HF Jobs; Qwen4 adapters not released. Nov 6 first release with safeagents proxy; InfoQ Dec 1 covered Qwen3.8-27B round and Pi creator's auto-compaction correction. UltraCyber and Qwen4 per-adapter numbers not used.
+Sources:
+- https://huggingface.co/blog/harness-adapters-for-all
+- https://huggingface.co/blog/harness-hub/harness-adapters
+- https://trl-lib-trl-recipes.static.hf.space/recipes/harness-adapters/index.html
+- https://www.infoq.com/news/2026/12/huggingface-harness-adapters/
+Output: output/2026-12-09-harness-adapters/
+
 ## 2026-12-09: Interoperable Context working group (folder output/2026-12-09-interoperable-context/)
 Status: draft (image rendered locally)
 Key findings: open letter 2026-12-07, collaborators OpenAI, Notion, Microsoft, NVIDIA (Notion says it started it); goal: share knowledge base, reusable skills/instructions, artifacts across agents; commitments: adopt/extend existing standards, co-develop new, invite partners; names MCP, AGENTS.md, Agent Skills, Agent Plugins; conversation histories, memories, personalization, internal state may stay in platform; no product or date; join@interoperable-context.org; Reuters cites MCP (Anthropic) and A2A (Google) as existing bridges; Anthropic and Google not signatories; Agent Skills = SKILL.md folder, progressive disclosure, originated by Anthropic. tbreak claims on an August plugins agreement and Sierra protocol unverified, dropped.
