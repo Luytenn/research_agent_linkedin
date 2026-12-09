@@ -33,4 +33,4 @@
 post_sha256: 9f7a396fb7889824606c9053196468f67e496afee26f22cfd43ecb0d04435ff5
 
 ## Facebook publish
-Pending at commit time; result recorded below after the run.
+Attempted once on 2026-12-09 (02:18 America/Lima): exit 1, Graph API HTTP 400 OAuthException code 190 subcode 463, Page access token expired on 2026-12-08 16:00 PST. Not retried. Status stays draft.
