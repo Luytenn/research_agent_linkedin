@@ -3,14 +3,56 @@
   "topic": "ML Kit GenAI Decisions API (alpha): calibrated on-device yes/no, choice and score decisions on Gemini Nano 4",
   "category": "Android",
   "sources": [
-    {"title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API", "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api", "publisher": "Android Developers Blog", "published": "2026-12-08"},
-    {"title": "ML Kit GenAI Decisions API for Android", "url": "https://developers.google.com/ml-kit/genai/decision/android", "publisher": "Google for Developers", "published": ""},
-    {"title": "On-device structured decisions in Google AI Edge Gallery", "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/", "publisher": "Google Developers Blog", "published": "2026-12-08"},
-    {"title": "Gemini Decisions API", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/", "publisher": "Google Blog", "published": "2026-11-11"}
+    {
+      "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+      "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "ML Kit GenAI Decisions API for Android",
+      "url": "https://developers.google.com/ml-kit/genai/decision/android",
+      "publisher": "Google for Developers",
+      "published": ""
+    },
+    {
+      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "publisher": "Google Developers Blog",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Gemini Decisions API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "publisher": "Google Blog",
+      "published": "2026-11-11"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "path": "output/2026-12-09-mlkit-decisions/generated_image.png", "title": "Calibrated yes/no, on device", "subtitle": "ML Kit Decisions API scores answers in one pass on Gemini Nano 4", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-mlkit-decisions/generated_image.png",
+    "title": "Calibrated yes/no, on device",
+    "subtitle": "ML Kit Decisions API scores answers in one pass on Gemini Nano 4",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "post_sha256": "c8a89cab40142b53742651da4e5acba8956ee45ff4fde77b2256d6b5b35af8d2",
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-09T05:18:12Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token expired on 2026-12-08 16:00 PST"
+    }
+  ]
 }

@@ -29,3 +29,8 @@
 | Hilt-injected domain interface | n/a | Opinion | labelled "My take" |
 
 post_sha256: c8a89cab40142b53742651da4e5acba8956ee45ff4fde77b2256d6b5b35af8d2
+
+## Facebook publish
+Attempted once under the standing policy on 2026-12-09 00:18 (America/Lima). Exit code 1:
+Graph API HTTP 400, OAuthException code 190, subcode 463, Page access token expired on 2026-12-08 16:00 PST.
+Not retried. Status stays draft until a new FB_PAGE_ACCESS_TOKEN is set.
