@@ -24,3 +24,6 @@ No numbers without a source. GitHub repo could not be checked directly (outside 
 - Relevance: pass (Kotlin, AI agents, Android/KMP impact)
 - Image quality: pass (1920x1080; first render had a one-word orphan in the subtitle, re-rendered with a shorter subtitle; headline, subtitle, chips and footer readable)
 - Sources: pass (three primary, one independent secondary; JetBrains posts read via a mirror because the original returned a client error)
+
+## Facebook publish
+Attempted once at 2026-12-09 08:19 (America/Lima): exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
