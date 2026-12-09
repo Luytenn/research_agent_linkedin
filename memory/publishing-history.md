@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-08 | Android 17 QPR2: app memory budgets and the self-broadcast change | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | Porter + ProfilingManager: field profiling cut user-perceived ANRs 56% | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | FBI PSA: attackers automate intrusions with AI agents (ARTEX) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-08 | GitHub Copilot Fusion tops the Coding Agent Index | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

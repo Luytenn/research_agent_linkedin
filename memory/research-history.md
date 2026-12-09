@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-08: Android 17 QPR2 memory budgets and self-broadcasts (ninth draft, folder output/2026-12-08-android17-qpr2/)
+Status: draft (image rendered locally)
+Key findings: QPR2 (SDK 37.2) in AOSP 2026-12-03, no target-SDK behavior changes; App Memory Budgets via <memory-budget> (maxMb per foreground/perceptible/background, density scaling, release builds only) and MemoryBudgetManager + OnOverBudgetListener; over budget = cold-page reclaim/zRAM, not a kill; REASON_MEMORY_LIMITER replaces REASON_OTHER "MemoryLimiter:AnonSwap"; self-broadcasts no longer raise importance, wait while frozen, lost on kill, all apps; USSD call-forwarding blocked for CALL_PHONE-only; guard SDK_INT >= BAKLAVA before SDK_INT_FULL.
+Sources:
+- https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp
+- https://developer.android.com/about/versions/17/qpr2/release-notes
+- https://developer.android.com/blog/posts/preparing-your-app-for-broader-memory-limits
+- https://androidauthority.com/android-17-qpr2-aosp-source-code-3742851
+Output: output/2026-12-08-android17-qpr2/
+
 ## 2026-12-08: Porter + ProfilingManager production profiling (eighth draft, folder output/2026-12-08-profilingmanager/)
 Status: draft (image rendered locally)
 Key findings: Android Developers Blog case study 2026-12-07; Android vitals end of June vs early Sept: user-perceived ANR -56%, fatal OOM/week -71.5%, P99 memory -35.5% (Porter internal); root causes: uncancelled getCurrentLocation token kept 25 MainActivity instances, third-party SDK WorkManager REPLACE/0 s re-enqueue loop (625k+ objects, ~65% heap), 4.5 MB looping GIF in WebView (~80% median jank, ~850 ms stall); ANR system trigger insufficient on low-end CPU starvation, app-driven heap dumps and UI-journey traces added value; ProfilingManager app-driven API 35, triggers API 36, rate limited, triggers persist.
