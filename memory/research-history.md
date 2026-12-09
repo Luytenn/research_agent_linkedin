@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Claude Code randomized trial in social science (folder output/2026-12-09-claude-code-rct/)
+Status: draft (image rendered locally)
+Key findings: Anthropic economics team + Anthropic Institute WP 2026-03 (2026-12-07; Lyttelton, Massenkoff, Wilmers); 960 non-adopters randomized, 400 offered two months Claude Max + tutorial, 560 control, six months, preregistered; regular use 46% vs 27% at six months; gains in data cleaning, analysis, robustness, revision, none in ideation/design; ~14% more projects started; finished papers +3.5% (95% CI -6.4% to +14.5%); quality +0.02 SD, effort +0.05 SD; early adopters (non-causal) +24% projects, +27% papers, +0.28/+0.24 SD; barriers data availability and writing, 6% got more time to think/write; MIT Sloan funded, Anthropic gave seats/tokens, two authors with Anthropic roles. Blog-only 31% vs 14% paid figure not in PDF, dropped.
+Sources:
+- https://www.anthropic.com/research/social-science-rct
+- https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf
+- https://www.anthropic.com/research/coding-agents-social-sciences
+- https://groundtruth.day/news/anthropic-coding-agent-study-starts-more-social-science-projects.html
+Output: output/2026-12-09-claude-code-rct/
+
 ## 2026-12-09: Hugging Face harness adapters (folder output/2026-12-09-harness-adapters/)
 Status: draft (image rendered locally)
 Key findings: HF blog 2026-12-07 "Harness Adapters for All, Now!": LoRA per model+harness, base frozen, TRL async GRPO, sandboxed rollouts + verifier, reward bonus for fewer tool calls; six Inkling 2 Mini adapters (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness); Pi TB 2.1 70.8% vs 56.2% (89 tasks, 3 attempts, 1 h); at 4 h similar pass rate, -38% output tokens, -22% tool calls; Hermes SWE-bench Pro hard 42 vs 36 of 50, TB 2.1 unchanged; xhigh adapters lose 10.6 pts at high; LFM3-1.7B ~$10 on HF Jobs; Qwen4 adapters not released. Nov 6 first release with safeagents proxy; InfoQ Dec 1 covered Qwen3.8-27B round and Pi creator's auto-compaction correction. UltraCyber and Qwen4 per-adapter numbers not used.

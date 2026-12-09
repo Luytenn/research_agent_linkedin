@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "topic": "Anthropic randomized trial: Claude Code made social scientists start 14% more projects, but not finish more papers",
+  "category": "Claude",
+  "sources": [
+    {"title": "Can coding agents accelerate social science?", "url": "https://www.anthropic.com/research/social-science-rct", "publisher": "Anthropic", "published": "2026-12-07"},
+    {"title": "Coding Agents in the Social Sciences (Working Paper 2026-03)", "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf", "publisher": "Anthropic Institute", "published": "2026-12-07"},
+    {"title": "Coding agents in the social sciences (baseline survey)", "url": "https://www.anthropic.com/research/coding-agents-social-sciences", "publisher": "Anthropic", "published": "2026-05-27"},
+    {"title": "Anthropic study finds coding agents led social scientists to start more projects", "url": "https://groundtruth.day/news/anthropic-coding-agent-study-starts-more-social-science-projects.html", "publisher": "Ground Truth", "published": "2026-12-08"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-claude-code-rct/generated_image.png",
+    "title": "More projects, not more papers",
+    "subtitle": "A randomized trial of Claude Code shows where the real bottleneck is",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "45790184b0dd9282626b27cfbdfee68b671e7c7f5cfce3119085120339c90d89",
+  "status": "draft",
+  "published": false
+}

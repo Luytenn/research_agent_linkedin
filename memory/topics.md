@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | Anthropic randomized trial of Claude Code in social science: 46% vs 27% adoption, 14% more projects, finished papers +3.5% (CI crosses zero); bottlenecks are data and writing | Claude | draft |
 | 2026-12-09 | Hugging Face harness adapters: per-harness LoRAs trained with GRPO inside the agent loop; Pi 56.2%->70.8% Terminal-Bench 2.1, fewer tokens/tool calls; effort does not transfer | AI Agents | draft |
 | 2026-12-09 | Interoperable Context working group (OpenAI, Microsoft, NVIDIA, Notion): portable agent context via MCP, AGENTS.md, Agent Skills, Agent Plugins; memories stay private | AI Agents | draft |
 | 2026-12-09 | ClickFix campaign tasks the legitimate OpenCode agent (allow-all config, auto-approve, per-device prompts) to collect cookies; fake PDF Viewer extension; hourly persistence | AI Agents | draft |
