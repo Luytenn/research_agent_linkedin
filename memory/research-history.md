@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-09: Interoperable Context working group (folder output/2026-12-09-interoperable-context/)
+Status: draft (image rendered locally)
+Key findings: open letter 2026-12-07, collaborators OpenAI, Notion, Microsoft, NVIDIA (Notion says it started it); goal: share knowledge base, reusable skills/instructions, artifacts across agents; commitments: adopt/extend existing standards, co-develop new, invite partners; names MCP, AGENTS.md, Agent Skills, Agent Plugins; conversation histories, memories, personalization, internal state may stay in platform; no product or date; join@interoperable-context.org; Reuters cites MCP (Anthropic) and A2A (Google) as existing bridges; Anthropic and Google not signatories; Agent Skills = SKILL.md folder, progressive disclosure, originated by Anthropic. tbreak claims on an August plugins agreement and Sierra protocol unverified, dropped.
+Sources:
+- https://interoperable-context.org/letter
+- https://www.thestar.com.my/tech/tech-news/2026/12/08/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports
+- https://tbreak.com/openai-microsoft-nvidia-notion-ai-agents-interoperable-context/
+- https://agentskills.io/
+- https://openai.com/index/agentic-ai-foundation/
+Output: output/2026-12-09-interoperable-context/
+
 ## 2026-12-09: Spring AI Agent 0.8.0 and the Koog feature freeze (folder output/2026-12-09-spring-ai-agent-koog/)
 Status: draft (image rendered locally)
 Key findings: Spring blog 2026-12-03 (Deleuze): Spring AI Agent 0.8.0, experimental, built on Spring AI 2.1 with JetBrains; Agent<I,O>, ChatClientAgent, ModelGraphAgent (model/tool calls, deterministic checks, human interrupts, subgraphs), GraphAgent (subagents, parallel + SelectionPolicy); SessionFeature, CheckpointFeature (after every node and tool round); A2A; Source<T> streaming on virtual threads; incubating in spring-projects-experimental, merge into Spring AI 3.0 May 2027 (no mandatory Reactor, Java 17/21, 25+ recommended). JetBrains 2026-12-03: Koog no new features, Apache 2.0, existing apps work, one-year no-breaking-change promise holds, migrate after stable, agent skills Q1 2027, not drop-in; KMP/Android: server Spring AI Agent via HTTP/MCP, ADK for Kotlin, Llamatik. JetBrains originals unreachable (client error), read via DevFeed mirror; Tproger feature list (present or planned) not used.

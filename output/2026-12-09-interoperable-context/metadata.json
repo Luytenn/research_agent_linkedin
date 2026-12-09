@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "topic": "Interoperable Context: OpenAI, Microsoft, NVIDIA and Notion working group for portable agent context (MCP, AGENTS.md, Agent Skills, Agent Plugins); memories stay private; Anthropic and Google not signatories",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Interoperable Context (open letter)", "url": "https://interoperable-context.org/letter", "publisher": "Interoperable Context working group", "published": "2026-12-07"},
+    {"title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/08/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports", "publisher": "Reuters via The Star", "published": "2026-12-08"},
+    {"title": "OpenAI and Microsoft form group to connect AI agents", "url": "https://tbreak.com/openai-microsoft-nvidia-notion-ai-agents-interoperable-context/", "publisher": "tbreak", "published": "2026-12-08"},
+    {"title": "Agent Skills overview", "url": "https://agentskills.io/", "publisher": "agentskills.io", "published": ""},
+    {"title": "OpenAI co-founds the Agentic AI Foundation under the Linux Foundation", "url": "https://openai.com/index/agentic-ai-foundation/", "publisher": "OpenAI", "published": "2025-12-09"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "path": "output/2026-12-09-interoperable-context/generated_image.png",
+    "title": "Your agent context should travel with you",
+    "subtitle": "Four tech companies sign up for portable context",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_sha256": "b29aaa57786a34469a474459a4400b18c45a99a395c9e2e6f7054bb1557a4864",
+  "status": "draft",
+  "published": false
+}
