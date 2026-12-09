@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-09 | Eval-awareness: agents look less safe in safety evals than in production | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-09 | Eval-awareness: agents look less safe in safety evals than in production | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | GitHub retires never-expiring user tokens for new apps | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Claude Code randomized trial: more projects, not more papers | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Hugging Face harness adapters (per-harness LoRAs) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

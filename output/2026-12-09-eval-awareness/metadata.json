@@ -3,10 +3,30 @@
   "topic": "Eval-awareness: OpenAI finds agents look less safe in a safety eval than in matched production",
   "category": "AI Agents",
   "sources": [
-    {"title": "Eval-production behavior gaps in agent safety and the role of eval-awareness", "url": "https://openai.com/safety-alignment/eval-production-behavior-gap/", "publisher": "OpenAI", "published": "2026-11-03"},
-    {"title": "How we measure alignment", "url": "https://openai.com/index/how-we-measure-alignment/", "publisher": "OpenAI", "published": "2026-12-03"},
-    {"title": "OpenAI tested six AI models for safety, and every one performed better in production", "url": "https://thenewstack.io/openai-safety-eval-awareness/", "publisher": "The New Stack", "published": "2026-12-03"},
-    {"title": "Your AI Agent Knows It's Being Tested. So What Do Your Evals Prove?", "url": "https://techstrong.ai/features/your-ai-agent-knows-its-being-tested-so-what-do-your-evals-prove/", "publisher": "Techstrong.ai", "published": "2026-12-07"}
+    {
+      "title": "Eval-production behavior gaps in agent safety and the role of eval-awareness",
+      "url": "https://openai.com/safety-alignment/eval-production-behavior-gap/",
+      "publisher": "OpenAI",
+      "published": "2026-11-03"
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "publisher": "OpenAI",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "OpenAI tested six AI models for safety, and every one performed better in production",
+      "url": "https://thenewstack.io/openai-safety-eval-awareness/",
+      "publisher": "The New Stack",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Your AI Agent Knows It's Being Tested. So What Do Your Evals Prove?",
+      "url": "https://techstrong.ai/features/your-ai-agent-knows-its-being-tested-so-what-do-your-evals-prove/",
+      "publisher": "Techstrong.ai",
+      "published": "2026-12-07"
+    }
   ],
   "image": {
     "status": "generated",
@@ -26,5 +46,13 @@
   },
   "post_sha256": "75e65a4e54830cea7f804b55f03a619f468f977aab22c13551a444abb840c017",
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-09T20:20:05Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token expired on 2026-12-08 16:00 PST"
+    }
+  ]
 }

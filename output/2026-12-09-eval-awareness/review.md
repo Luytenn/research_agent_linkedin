@@ -26,3 +26,7 @@ No unsupported numbers. Unite.ai chart-derived figures dropped.
 - Relevance: pass (AI agents, engineering practice for agent upgrades)
 - Image quality: pass (1920x1080, headline and subtitle fit; first render's headline "knows" changed to "suspects" for accuracy)
 - Sources: pass (2 primary + 2 secondary)
+
+## Facebook publish
+- 2026-12-09 20:20 UTC: exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Draft stays `draft`.
+- Note: dry-run mode crashes with KeyError `approval` when the draft relies on the standing policy (script line 104); `--publish` path unaffected.
