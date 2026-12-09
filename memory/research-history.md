@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: ML Kit GenAI Decisions API alpha (folder output/2026-12-09-mlkit-decisions/)
+Status: draft (image rendered locally)
+Key findings: alpha 2026-12-08, genai-decision:1.0.0-alpha1, minSdk 26; Gemini Nano 4 via AICore, no weights in APK; Boolean/Choice (2-26)/Score (2-10) with probabilities + confidence; single pass 3.8x-5.5x faster, ~50% less energy vs decoding; warm decisions under several hundred ms; foreground only; UNAVAILABLE on non-Nano-4 devices, fall back to rules/cloud; no SLA in alpha.
+Sources:
+- https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api
+- https://developers.google.com/ml-kit/genai/decision/android
+- https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/
+- https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
+Output: output/2026-12-09-mlkit-decisions/
+
 ## 2026-12-08: Google Play adaptive quality requirements (tenth draft, folder output/2026-12-08-play-adaptive/)
 Status: draft (image rendered locally)
 Key findings: announced 2026-11-18; April 2027 new apps/updates must meet Tier 3 Adaptive ready and include 3 foldable + 2 phone screenshots, else no publish/update and reduced visibility, un-updated apps stay downloadable; Tier 3 = no letterboxing/compat mode, state kept (scroll, text, playback) across rotate/fold/resize, multi-window, multi-resume, camera/mic release, keyboard/mouse/stylus basics; August 2027 target API 37 removes orientation/resizability opt-outs on large screens; games: screenshots April 2027, Tier 3 August 2027; Tier 2/1 can apply for Large Screen Badge now; 580M+ large-screen devices.
