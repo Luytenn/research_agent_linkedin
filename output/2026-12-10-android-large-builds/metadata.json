@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-10",
+  "topic": "Google's best practices for very large Android builds: avoid product flavors, disable debug in libraries, minimal app module, JVM modules, no allprojects/subprojects",
+  "category": "Android",
+  "sources": [
+    {"title": "Opinionated Build Guidance for Large Projects", "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects", "publisher": "Android Developers Blog", "published": "2026-12-09"},
+    {"title": "Best practices for very large projects", "url": "https://developer.android.com/build/large-projects", "publisher": "Android Developers", "published": "2026-12-02"},
+    {"title": "Isolated Projects (Gradle 9.9.3 user manual)", "url": "https://docs.gradle.org/current/userguide/isolated_projects.html", "publisher": "Gradle", "published": ""},
+    {"title": "Modularize Your Builds (Gradle 9.9.3 user manual)", "url": "https://docs.gradle.org/current/userguide/best_practices_structuring_builds.html", "publisher": "Gradle", "published": ""}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Large Android builds: habits to unlearn", "subtitle": "Google's new guidance: no flavors, no debug libraries, a tiny app module", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

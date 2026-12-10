@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Google best practices for very large Android builds: avoid product flavors, disable debug in libraries, minimal app module, JVM modules (15 vs 93 tasks), no allprojects/subprojects, GC <5%, Isolated Projects incubating | Android | draft |
 | 2026-12-10 | Android Studio Rabbit 3 Views to Compose migration on your chosen agent: plan approval, screenshot parity + visual audit report, optional feature flag; Views in maintenance mode; review state hoisting | Kotlin/Compose | draft |
 | 2026-12-10 | Claude async tools GA on Messages API (beta in Managed Agents): running tool_result + wait_20261101, API keeps no timeout or call tracking, app owns job state, failed results, approvals in own code | Claude | draft |
 | 2026-12-10 | Claude Platform Terraform provider beta (anthropics/anthropic): agents, environments, vaults, skills, workspaces as code; prompts/memory in plaintext state, write-only secrets, deletion protection, lock file | Claude | draft |
