@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "topic": "Spec2Repo (arXiv: SpecBench): coding agents build 73.2% of capabilities but finish 8.7% of repositories; failures at component hand-offs; self-written tests pass and confirm the agent's own reading of the spec",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation", "url": "https://arxiv.org/abs/2612.13254", "publisher": "arXiv", "published": "2026-12-08"},
+    {"title": "Spec2Repo project page", "url": "https://openenvision.org/Spec2Repo/", "publisher": "OpenEnvision", "published": "2026-12-08"},
+    {"title": "Spec2Repo (Hugging Face Papers listing)", "url": "https://huggingface.co/papers/2612.13254", "publisher": "Hugging Face", "published": "2026-12-09"},
+    {"title": "Harness design for long-running application development", "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps", "publisher": "Anthropic Engineering", "published": "2026-03-24"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Agents grade their own homework",
+    "subtitle": "Best results: 73.2% of capabilities, 8.7% of repos finished",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
