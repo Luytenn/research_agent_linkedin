@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: Claude Platform Terraform provider beta (folder output/2026-12-10-claude-terraform/)
+Status: draft (image rendered locally)
+Key findings: release notes 2026-12-03: beta, source anthropics/anthropic; org resources (workspaces, service accounts, WIF issuers, federation rules), Managed Agents (agents, environments, vaults, skills), Bedrock (agents, memory stores, memories); Terraform 1.11+, ant CLI login (API key/auth token env vars override); only official source address, others could read credentials; state + plan hold system prompts, tool schemas, memory content, skill content in plain text, sensitive hides plan only; write-only: vault credential secrets, deployment GitHub token, rotate via _wo_version, ephemeral vars; deletion_protection default true; destroy archives agents (+deployments), workspaces (+Developer API keys), service accounts, federation rules; deletes environments, skills, memories; agent version per change, sessions can pin; some breaking changes in minor releases, commit lock file; scheduled plan + plan -refresh-only for drift. i10x counts (33 resources etc.) author's own, not used; X post and Registry unreadable.
+Sources:
+- https://platform.claude.com/docs/en/release-notes/overview
+- https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform
+- https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior
+- https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/operations
+- https://alphasignal.ai/news/anthropic-drops-a-terraform-provider-to-manage-claude-agents-like-infrastructure
+Output: output/2026-12-10-claude-terraform/
+
 ## 2026-12-09: Amazon Ergo open-weights model for agentic coding (folder output/2026-12-09-amazon-ergo/)
 Status: draft (image rendered locally)
 Key findings: released 2026-12-01 at re:Invent by Amazon FMR; MoE 1.1T total/55B active (256 routed experts, 8 active + 1 shared), 1,048,576 context, 128K output, text only, always-on reasoning, cutoff June 2026; HF weights MXFP4 626 GB / MXFP8 1.17 TB / BF16 2.22 TB, SGLang + vLLM; Amazon Ergo Open-Weights License (commercial OK under AUP, MaaS > US$20M revenue needs agreement); Bedrock $1/$3/$0.03 per M, 400+ tok/s Trainium3, Turbo 2,200 tok/s Trainium3SR limited preview; internal AI SWE 14.3 min / $1.41 per task, ~50% faster and ~10% cheaper than Kimi K3.1 Pro; TNS (per AWS): Opus 5.5 better but 3.5x time, 10x cost, Kimi beats Ergo on 8 of 12 benchmarks; model card: AI SWE 65.4 vs Kimi 58.6, DeepSWE 74.2 vs 77.9, TB 4.0 46.2 vs 63.3; limitations: trails strongest closed models on first-attempt accuracy, code that looks right and fails, let agent test and verify. Closed-model internal scores (secondary only) and overall ranking claims (contradictory) not used.

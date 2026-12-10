@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Claude Platform Terraform provider beta (anthropics/anthropic): agents, environments, vaults, skills, workspaces as code; prompts/memory in plaintext state, write-only secrets, deletion protection, lock file | Claude | draft |
 | 2026-12-09 | Amazon Ergo open-weights coding model (1.1T MoE, 55B active, $1/$3 per M on Bedrock, $1.41/task): model card says trails closed models on first attempt, let the agent verify its changes | AI Agents | draft |
 | 2026-12-09 | Kong Konnect MCP CVE-2026-13341: User-Agent stored in analytics becomes an indirect prompt injection, credential exfiltrated via markdown image; fixed 1.0.0 (neutralize fields, raw plugin config off), repo archived | AI Agents | draft |
 | 2026-12-09 | REVIEW.md for Claude Code reviews: review-only rules read from the protected base branch, never the PR; local /code-review support (2.1.333/2.1.334), cloud fix 2.1.341 | Claude | draft |

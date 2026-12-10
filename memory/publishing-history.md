@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-10 | Claude Platform Terraform provider beta: agents as code, plaintext state | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Amazon Ergo open-weights coding model: cheap tokens need a verify loop | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Kong Konnect MCP flaw: when a log line becomes a prompt | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | REVIEW.md: repo-committed rules for Claude Code reviews | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
