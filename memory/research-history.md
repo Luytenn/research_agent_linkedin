@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Managed Agents permission policies for custom tools (folder output/2026-12-10-custom-tool-permissions/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: release notes 2026-12-09: permission policies on custom tools, auto (server checks) or always_ask; run only allowed calls; API shows always_allow on custom tools with no policy, update ant before ant apply. Docs: defaults agent toolset + custom always_allow, MCP always_ask; Claude never runs custom tools, your code does; agent.custom_tool_use carries evaluated_permission allow/ask/deny + evaluation/reason_code; allow run, ask confirm first, deny skip, skip closed calls; older tool runners/environment workers can run denied calls, upgrade (Python 2.16.0+, TS 1.16.0+, Go 2.17.0+); auto relies on custom tool name + description; user.message (incl. relayed end-user input) counts as intent, tool results not intent but can be evidence; "auto is not a human checkpoint", denials final (400 on confirm). Auto launched 2026-09-10 for agent + MCP tools. Hightower 2026-07-19: permissions then only server-run tools ("you already hold the decision"), context only.
 Sources:
 - https://platform.claude.com/docs/en/release-notes/overview
