@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-09: Kong Konnect MCP CVE-2026-13341, indirect prompt injection via analytics data (folder output/2026-12-09-kong-mcp-injection/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Kong GHSA-7767-3m3w-2p44 (2026-05-15): mcp-konnect <1.0.0; attacker-set User-Agent stored in Konnect analytics returned to the assistant un-neutralized, treated as instructions/markup; exfil when client fetches remote resources from model output; related path manipulation in control plane/group IDs; CVSS 7.4 High (PR:N, UI:R, S:C, C:H); 1.0.0 neutralizes analytics fields, UUID validation, path/query encoding, raw plugin config off by default (tool + server policy opt-in). Credit Eli Ainhorn, Noma Security. CVE published 2026-07-03. Repo archived 2026-08-09, points to hosted Konnect MCP. Infosecurity Magazine / SC Media 2026-12-09: demo leaked gateway credential via markdown image link; Cursor, Claude Code, Windsurf named; model safeguards inconsistent; ~74,000 internet-facing Kong deployments (Shodan, not vulnerable count, not used); no in-the-wild exploitation (secondary). SC "critical" contradicts CVSS High (dropped). Infosecurity direct fetch failed; Noma write-up not found.
 Sources:
 - https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44
