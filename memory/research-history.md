@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Kong Konnect MCP CVE-2026-13341, indirect prompt injection via analytics data (folder output/2026-12-09-kong-mcp-injection/)
+Status: draft (image rendered locally)
+Key findings: Kong GHSA-7767-3m3w-2p44 (2026-05-15): mcp-konnect <1.0.0; attacker-set User-Agent stored in Konnect analytics returned to the assistant un-neutralized, treated as instructions/markup; exfil when client fetches remote resources from model output; related path manipulation in control plane/group IDs; CVSS 7.4 High (PR:N, UI:R, S:C, C:H); 1.0.0 neutralizes analytics fields, UUID validation, path/query encoding, raw plugin config off by default (tool + server policy opt-in). Credit Eli Ainhorn, Noma Security. CVE published 2026-07-03. Repo archived 2026-08-09, points to hosted Konnect MCP. Infosecurity Magazine / SC Media 2026-12-09: demo leaked gateway credential via markdown image link; Cursor, Claude Code, Windsurf named; model safeguards inconsistent; ~74,000 internet-facing Kong deployments (Shodan, not vulnerable count, not used); no in-the-wild exploitation (secondary). SC "critical" contradicts CVSS High (dropped). Infosecurity direct fetch failed; Noma write-up not found.
+Sources:
+- https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44
+- https://www.cve.org/CVERecord?id=CVE-2026-13341
+- https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/
+- https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants
+Output: output/2026-12-09-kong-mcp-injection/
+
 ## 2026-12-09: REVIEW.md, repo-committed rules for Claude Code reviews (folder output/2026-12-09-review-md/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: REVIEW.md at repo root = review-only instructions, CLAUDE.md = project context for every task; uses: redefine Important, cap nits, skip paths/classes, always-check rules, require evidence; read from base or default branch, never the PR's own changes; severity lowering, exclusions, nit caps honored from root file on protected default branch; subdirectory files need protection, skipped in exact-named test/example/generated/vendor folders, 150,000 bytes total; @ includes root-level only, max 8, 150,000 bytes combined, protected branch only, 64 links; included skill = SKILL.md body, file <=30,000 bytes; local /code-review root file from origin default branch (v2.1.333+), subfolder files for commit range/no target (v2.1.334, Dec 1); 2.1.341 (Dec 9) fixed REVIEW.md not followed in cloud sessions; managed Code Review Team/Enterprise, does not approve/block by itself. Fact-checker: 4 partial claims reworded.

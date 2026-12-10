@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "topic": "Kong Konnect MCP server CVE-2026-13341: User-Agent prompt injection via analytics data leads to credential exfiltration through markdown image links",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Stored Prompt Injection and Credential Exposure via Untrusted Analytics Data in Kong Konnect MCP (GHSA-7767-3m3w-2p44)",
+      "url": "https://github.com/Kong/mcp-konnect/security/advisories/GHSA-7767-3m3w-2p44",
+      "publisher": "Kong",
+      "published": "2026-05-15"
+    },
+    {
+      "title": "CVE-2026-13341",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-13341",
+      "publisher": "CVE Program",
+      "published": "2026-07-03"
+    },
+    {
+      "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+      "url": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/",
+      "publisher": "Infosecurity Magazine",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Security flaw in Kong Model Context Protocol server exposes AI coding assistants",
+      "url": "https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants",
+      "publisher": "SC Media",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "When a log line becomes a prompt",
+    "subtitle": "A planted User-Agent turned Kong's MCP analytics into a credential leak",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
