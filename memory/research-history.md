@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Proton Lumo Code privacy features (folder output/2026-12-10-lumo-code-privacy/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Proton blog 2026-12-10 (Maguire): open-source coding agent (licence not named), macOS/Windows/Linux, OpenAI-compatible Lumo API; read/write only inside the start folder; Plan mode read-only, rules can block pushing; signed session log checked by lumo verify; reads AGENTS.md/CLAUDE.md, Skills, hooks, MCP, ACP; Hunting watches trackers/CI/tickets, patch in separate checkout, tests, draft GitLab MR, never merges; default Lumo 2.0 Max, Anthropic/OpenAI/Ollama/LM Studio, third-party policies apply; device-side request encryption to EU no-log servers; privacy mode placeholders (emails, phones, cards, API keys, custom terms, optional on-device names/places). No benchmarks. Lumo security model (2026-12-05, Dupont): U2L not end-to-end, LLM server holds private key and decrypts for inference. Emergent: trust depends on independent code review. Leaked memo / ZDNET (blocked) not used.
 Sources:
 - https://proton.me/blog/lumo-code-api
