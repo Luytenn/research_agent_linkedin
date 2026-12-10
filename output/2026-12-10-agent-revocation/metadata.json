@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "topic": "How fast can you stop a compromised AI agent? RSA ID IQ Report (80% need over an hour, 70% vs 22% incidents by revocation speed) and RFC 8693 revocation gap for delegated tokens",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "RSA Research: Nearly 80% of Organizations Need More than an Hour to Stop a Compromised Agent", "url": "https://via.tt.se/pressmeddelande/4676673/rsa-research-nearly-80percent-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent?publisherId=259167", "publisher": "RSA (Business Wire)", "published": "2026-12-07"},
+    {"title": "Companies struggle to safely disable AI agents", "url": "https://www.techzine.eu/news/security/146285/companies-struggle-to-safely-disable-ai-agents/", "publisher": "Techzine", "published": "2026-12-07"},
+    {"title": "RFC 8693: OAuth 2.0 Token Exchange", "url": "https://www.rfc-editor.org/rfc/rfc8693", "publisher": "IETF / RFC Editor", "published": "2020-01"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Can you switch your agent off?", "subtitle": "8 in 10 surveyed orgs need over an hour, or can't", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

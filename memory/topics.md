@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | How fast can you stop a compromised AI agent: RSA ID IQ Report (2,551 leaders; ~80% need >1 hour or can't; 70% vs 22% incidents by revocation speed; 33% owner coverage), vendor-survey caveats, RFC 8693 revocation not propagated to exchanged tokens; revocation drill | AI Agents | draft |
 | 2026-12-10 | Audit agent harness code when the model changes: Claude Code /claude-api harness-audit (2.1.335) flags loop limits, subagents, context management; Anthropic dropped resets/sprints, narrowed evaluator; one component per eval run; hidden tunings (Arize cap 15) | Claude | draft |
 | 2026-12-10 | ADK for Kotlin 2.0 (Dec 9): graph workflows on a Kotlin DSL, typed nodes, NodeConfig timeouts/retries, requestInput checkpoints, OTel spans; policy in code (30-day refund sample); Android via ML Kit GenAI agentic APIs, setup page still 0.1.0 | Kotlin/Compose | draft |
 | 2026-12-10 | Workload authorization grants for Claude Managed Agents (beta Dec 8, self-hosted Dec 9): per-agent OAuth tokens for MCP servers via 45-second JWT grant (RFC 7523, IETF draft), no stored secret; check issuer plus subject, revoked tokens live until expiry | Claude | draft |

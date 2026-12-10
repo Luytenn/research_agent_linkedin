@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-10: How fast can you stop a compromised AI agent? (folder output/2026-12-10-agent-revocation/)
+Status: draft (image rendered locally)
+Key findings: RSA ID IQ Report release 2026-12-07 (2,551 IT/security/AI/identity/compliance leaders, nine countries): nearly 80% need >1 hour to stop a compromised agent or cannot; 40.7% had an agent incident; 53.3% deploy faster than they secure; 70% incidents (>1 week to revoke) vs 22% (<1 hour); 33% have >half of agents tied to a human owner; incidents 19% (<100 agents) to 64% (>10,000). Techzine 2026-12-07: correlation not causation, no definitions given, RSA sells Agent ID; per-action gateway checks; test what breaks on revocation. RFC 8693 Sec. 2.1: revocation propagation is implementation-specific; exchange does not affect subject token validity. Fact-check: 11 claims supported.
+Sources:
+- https://via.tt.se/pressmeddelande/4676673/rsa-research-nearly-80percent-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent?publisherId=259167
+- https://www.techzine.eu/news/security/146285/companies-struggle-to-safely-disable-ai-agents/
+- https://www.rfc-editor.org/rfc/rfc8693
+
 ## 2026-12-10: Audit agent harness code when the model changes (folder output/2026-12-10-harness-audit/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Anthropic Engineering 2026-03-24 (Rajasekaran): "every component in a harness encodes an assumption about what the model can't do on its own"; resets essential on Sonnet 4.5 (context anxiety), dropped on Opus 4.5; Opus 4.6 sprint construct removed, evaluator single pass at end; radical simplification failed, then one component at a time. Claude Code docs: /claude-api harness-audit (v2.1.335+, changelog 2026-12-03) flags loop limits, subagents, context management, proposes diff; no criteria documented. OpenAI 2026-09-11 GPT-6 Astra: old test instructions "can lead to unnecessary testing", "needs a little push to keep going". Arize 2026-05-07: hidden tunings are bets on model behavior, iteration cap 15 vs 10-15 subtasks (benchmark table inconsistent, numbers not used). AgentPatterns (reviewed 12-04): delete/narrow/add, keep sandboxing and permission gates. Fact-checker: 17 supported, 3 partial, wording fixed.
