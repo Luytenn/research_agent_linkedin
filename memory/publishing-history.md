@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-10 | Your AI teammate now has an inbox: Gemini team minis | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-10 | Your AI teammate now has an inbox: Gemini team minis | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Claude Usage Policy bans cryptanalysis research | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Can you switch your agent off? Revocation speed (RSA ID IQ Report) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Audit agent harness code when the model changes (harness-audit) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

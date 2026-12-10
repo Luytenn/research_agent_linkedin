@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Gemini agent team minis get their own identity and inbox (folder output/2026-12-10-gemini-team-minis/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google Cloud (Kurian) 2026-12-09: phased global rollout of Gemini agent to orgs of every size; minis in preview, rolling out over 10 days. Personal minis act for one user, only granted data. Team minis: own Workspace account, verified identity in Cloud Identity (Entra ID soon), name@agents.yourcompany.com, zero default access, see only explicitly shared folders/threads/Chat spaces. Both: agent badge, designated human owner, agent registry, least privilege, approval checkpoints; Model Armor screens for prompt injection; tool calls attributed to agent identity; micro-VM sandbox per task. Claude Opus/Sonnet 5.5 opt-in; OpenAI preview next week. Tech Times 12-10: posts don't say whether external mail reaches team minis or whether forwarded mail is screened; rollout order conflicts; EchoLeak precedent. Dropped: Kotlin Ecosystem Security Digest #1 (blog.jetbrains.com unreachable, could not verify), Anthropic pretraining-misalignment post (alignment blog unreachable).
 Sources:
 - https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
