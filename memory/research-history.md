@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Claude Code 2.1.341 sandbox hides saved credentials (folder output/2026-12-10-claude-sandbox-credentials/)
+Status: draft (image rendered locally)
+Key findings: changelog 2.1.341 (Dec 9): sandboxed commands no longer read saved SSH, cloud and similar logins by default; allow one via sandbox.filesystem.allowRead, all via sandbox.credentials.preset "none"; Desktop hiding paused except telemetry off or third-party providers. Docs: hidden on macOS/Linux/WSL2 ~/.ssh (except known_hosts, allowed_signers, up to 100 *.pub), ~/.aws, ~/.config/gcloud, ~/.azure, ~/.okta, ~/.vault-token, Terraform creds, ~/.gnupg, Claude sign-in tokens; npm, gh, Git HTTPS, Docker, Kubernetes stay readable; env vars, Keychain, ~/.claude.json keys not covered; credentials.files/envVars deny or mask; native Windows unsandboxed; Read/hooks/MCP outside sandbox. Anthropic engineering (2025-10-20): need filesystem + network isolation, SSH key exfiltration example, 84% fewer prompts (not used). Classmethod (2026-09-18): before-state, no credential deny list.
+Sources:
+- https://code.claude.com/docs/en/changelog
+- https://code.claude.com/docs/en/sandboxing
+- https://anthropic.com/engineering/claude-code-sandboxing
+- https://dev.classmethod.jp/en/articles/claude-code-bash-sandbox-secure-config/
+Output: output/2026-12-10-claude-sandbox-credentials/
+
 ## 2026-12-10: Workload authorization grants for Claude Managed Agents (folder output/2026-12-10-claude-agent-oauth-grants/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: release notes 2026-12-08 beta on Claude API (request access), 2026-12-09 self-hosted; agent calls OAuth-protected MCP server as itself, no token/secret to create, store, rotate; wag credential in vault -> issuer URL, register at the MCP server's authorization server with agent IDs or workspace ID; Anthropic signs JWT grant (max 45 s, ES256, typ oauth-wag+jwt, sub wimse:// agent URI) and trades it via RFC 7523 jwt-bearer without client auth; no refresh tokens; per-agent token per credential even with shared vault; for agents acting for no single user (ticket triage), per-user agents use user tokens in vaults; "If you check only the issuer, every agent in the customer's organization can get access", iss+sub, no none/HMAC, jti replay, audience = resource; self-hosted: token reuse max 1 h, revoked tokens work until expiry, whoever can start/message sessions uses its access, MCP server can write a token into a tool result, leaked signing key signs as any agent; not ZDR/HIPAA eligible. IETF draft rev 02 (2026-11-02), editor Paul Carleton (Anthropic) + OpenAI, Okta, Defakto, Ping Identity co-authors, individual/Informational. Fact-checker: removed "antipattern", fixed draft date, credited co-authors.

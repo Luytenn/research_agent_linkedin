@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "topic": "Claude Code 2.1.341: sandboxed commands no longer read saved SSH, cloud and GPG logins by default",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Claude Code changelog (2.1.341)",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Sandboxing",
+      "url": "https://code.claude.com/docs/en/sandboxing",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
+      "url": "https://anthropic.com/engineering/claude-code-sandboxing",
+      "publisher": "Anthropic",
+      "published": "2025-10-20"
+    },
+    {
+      "title": "Claude Code's Bash sandbox: enabling it alone still lets credentials be read",
+      "url": "https://dev.classmethod.jp/en/articles/claude-code-bash-sandbox-secure-config/",
+      "publisher": "Classmethod",
+      "published": "2026-09-18"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your agent's sandbox stops reading your keys",
+    "subtitle": "Claude Code 2.1.341 hides SSH, cloud and GPG logins from sandboxed commands",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
