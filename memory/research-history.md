@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: How fast can you stop a compromised AI agent? (folder output/2026-12-10-agent-revocation/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: RSA ID IQ Report release 2026-12-07 (2,551 IT/security/AI/identity/compliance leaders, nine countries): nearly 80% need >1 hour to stop a compromised agent or cannot; 40.7% had an agent incident; 53.3% deploy faster than they secure; 70% incidents (>1 week to revoke) vs 22% (<1 hour); 33% have >half of agents tied to a human owner; incidents 19% (<100 agents) to 64% (>10,000). Techzine 2026-12-07: correlation not causation, no definitions given, RSA sells Agent ID; per-action gateway checks; test what breaks on revocation. RFC 8693 Sec. 2.1: revocation propagation is implementation-specific; exchange does not affect subject token validity. Fact-check: 11 claims supported.
 Sources:
 - https://via.tt.se/pressmeddelande/4676673/rsa-research-nearly-80percent-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent?publisherId=259167
