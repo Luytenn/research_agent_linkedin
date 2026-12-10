@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-09 | Claude finds a dwarf planet candidate in public telescope data (shift-and-stack, up to 25,000 paths per patch, under five hours); verification via planted fakes, repeat detections, MIT TESS confirmation | Claude | draft |
 | 2026-12-09 | Coding agent patch quality: over-engineering (median 0.67x-8.20x reference, minimal-change prompt -40%) and swallowed documented errors that green CI accepts (85.8%) | AI Agents | draft |
 | 2026-12-09 | How Uber evaluates agent skills: blind with/without ablations (87% win, 6x tool errors without), trajectory grading, per-skill cost, 70-90% pass-rate evals | AI Agents | draft |
 | 2026-12-09 | Anthropic 13-step agent playbook: check whether plain code will do, day-one access/security reviews, production-data evals, shadow mode, named owner and regression evals on model upgrades | AI Agents | draft |

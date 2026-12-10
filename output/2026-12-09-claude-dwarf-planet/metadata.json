@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-09",
+  "topic": "Claude finds a dwarf planet candidate in public telescope data: how the agent's results were verified",
+  "category": "Claude",
+  "sources": [
+    {"title": "Using Claude to find a new dwarf planet candidate in public telescope data", "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data", "publisher": "Anthropic (Nolan Koblischke)", "published": "2026-12-08"},
+    {"title": "Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS", "url": "https://arxiv.org/abs/2611.18452", "publisher": "arXiv (Han, Audenaert, Shporer, Muthukrishna, Ricker)", "published": "2026-11-16"},
+    {"title": "'Please find Planet 9': A PhD student just used Claude AI to find a hidden dwarf planet in 12-year-old space data", "url": "https://www.techradar.com/ai-platforms-assistants/please-find-planet-9-a-phd-student-just-used-claude-ai-to-find-a-hidden-dwarf-planet-in-12-year-old-space-data-and-it-made-the-astronomical-discovery-in-under-five-hours", "publisher": "TechRadar", "published": "2026-12-09"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Claude found a dwarf planet candidate in public data",
+    "subtitle": "Planted fakes, repeat detections and a 100 GB budget kept the agent honest",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

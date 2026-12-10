@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-09: Claude finds a dwarf planet candidate in public telescope data (folder output/2026-12-09-claude-dwarf-planet/)
+Status: draft (image rendered locally)
+Key findings: Anthropic research blog 2026-12-08 (Nolan Koblischke, U of Toronto PhD, galaxies): prompt "Please find Planet 9" to Claude Fable 5.2, own directory, <=100 GB, shared server; Claude wrote shift-and-stack, tested star subtraction on planted fakes, up to 25,000 paths per sky patch, under five hours; candidate first in Dec 2019 TESS field, TESS 2022/2023, ZTF, Pan-STARRS 2010-2014, Subaru at predicted position; ~700-900 km by albedo, aphelion nearly 2x Pluto distance, not Planet 9; submitted to MPC, still candidate; MIT Te Han team found it independently (arXiv 2611.18452, 2026-11-16, eleven new TNOs + eight candidates, 120-910 km at albedo 0.08), combined data ~4x orbit precision, Koblischke co-author. TechRadar 2026-12-09 consistent ("tens of thousands" of trajectories). aiweekly "Rubin data" item inconsistent, not used; SciAm and TweakTown unreachable.
+Sources:
+- https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
+- https://arxiv.org/abs/2611.18452
+- https://www.techradar.com/ai-platforms-assistants/please-find-planet-9-a-phd-student-just-used-claude-ai-to-find-a-hidden-dwarf-planet-in-12-year-old-space-data-and-it-made-the-astronomical-discovery-in-under-five-hours
+Output: output/2026-12-09-claude-dwarf-planet/
+
 ## 2026-12-09: Coding agent patch quality, over-engineering and swallowed errors (folder output/2026-12-09-agent-patch-quality/)
 Status: draft (image rendered locally)
 Key findings: arXiv 2612.04613 (Desai, Wu, Sengamedu, 2026-12-02): 6,790 agent-task pairs, 14 agents, SWE-bench Verified; per-agent median OES 0.67x-8.20x; 1-1.5x patches 59.6% resolved vs >10x 34.8% (observational); minimal-change system prompt cut mean OES 40% (CI 29-50%) across 14 models/7 providers, 13 of 14 improved, -14% excluding tests, input tokens down for 13 (up to 42%), no significant aggregate resolution change. arXiv 2612.02421 (Chen, Mo, He, 2026-12-01, v2 12-04): bare-except trap narrowed to except ValueError keeps bug; real bugs suppressed <=1.2%, traps 22.5-75.0%; plain CI accepted 85.8% of wrong repairs, ruff/pylint 50.0%; real code 7 agents 9.7-51.5%; docstring-review turn helped all, contract witness 4 of 5. Daily Eval 2026-12-04 consistent (secondary).
