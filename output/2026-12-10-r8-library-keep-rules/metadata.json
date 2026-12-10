@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "topic": "Play DEX optimization threshold (25%, Feb 15 2027): library consumer keep rules decide your score",
+  "category": "Android",
+  "sources": [
+    {"title": "Ship smarter keep rules: How library providers can unblock app-level DEX code optimization", "url": "https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization", "publisher": "Android Developers Blog", "published": "2026-11-17"},
+    {"title": "DEX code optimization (Android vitals)", "url": "https://developer.android.com/google/play/vitals/code-optimization", "publisher": "Android Developers", "published": "2026-12-01"},
+    {"title": "Android vitals (bad behavior thresholds)", "url": "https://developer.android.com/google/play/vitals", "publisher": "Android Developers", "published": "2026-10-19"},
+    {"title": "Play Console technical quality requirements", "url": "https://support.google.com/googleplay/android-developer/answer/17492799", "publisher": "Play Console Help", "published": ""},
+    {"title": "Annotation Keep release notes", "url": "https://developer.android.com/jetpack/androidx/releases/annotation-keep", "publisher": "AndroidX", "published": "2026-10-12"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Your library's keep rule is your app's problem", "subtitle": "Play's 25% DEX optimization bar starts Feb 15, 2027", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "post_characters": 2991,
+  "status": "draft",
+  "published": false
+}

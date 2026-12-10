@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Play DEX code optimization threshold (25% optimization/obfuscation/shrinking, apps >10 MB DEX, Feb 15 2027): library consumer keep rules (package-wide -keep) cap R8; codegen, entry-point-only, conditional rules, no keepnames; android analyze matches vitals; Jetpack Keep annotations alpha | Android | draft |
 | 2026-12-10 | Proton Lumo Code (Dec 10): what coding-agent privacy features protect; device encryption still decrypted on the inference server, client-side placeholder redaction, project-folder boundary, signed session log (lumo verify), Hunting opens draft GitLab MRs only | AI Agents | draft |
 | 2026-12-10 | Claude Tag GA in Slack (Dec 8): channel connector credentials are shared by every member; first credential applies to all of Slack, anyone can tag by default, public-channel access reaches joiners, workspace notes cross channels; dedicated service identities, single-channel bundles | Claude | draft |
 | 2026-12-10 | Coding agents asked to harden TLS dropped post-quantum key exchange (OX via CSO, Dec 10): 17/56 hardening runs, 12/20 audit write-outs, 43/64 classical-only new crypto vs 18/20 PQ with a confidentiality requirement; runtime defaults hide it from the diff; ALB CLI/IaC default 2016-08 | AI Agents | draft |

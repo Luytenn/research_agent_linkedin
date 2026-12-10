@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: Library keep rules vs Play's DEX optimization threshold (folder output/2026-12-10-r8-library-keep-rules/)
+Status: draft (image rendered locally)
+Key findings: Play Console requirements: from Feb 15, 2027 eligible apps/games must meet DEX code optimization thresholds. Vitals table: 25% minimum for optimization, obfuscation and shrinking; apps >10 MB DEX, games >50 MB; visibility impact from Feb 2027. Vitals DEX page (2026-12-01): r8.json from AGP 8.10 latest patch; older R8 overflows stats, heuristics fallback for obfuscation; android analyze <aab> matches vitals; R8 Configuration Analyzer scores rules before optimization; android analyze <aar> per library. Blog 2026-11-17 (Tate): R8 limited by library consumer rules; -keep public class com.google.android.gms.** supersedes narrower rules; codegen (Hilt), entry-point only, JNI rules, conditional rules for ad mediation adapters, ship consumer rules not docs, avoid keepnames, mapping to SDK Console; Jetpack Keep annotations alpha (androidx.annotation.keep 1.0.0-alpha01, 2026-10-12). Fact-checker: 22 claims, 3 partial reworded.
+Sources:
+- https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization
+- https://developer.android.com/google/play/vitals/code-optimization
+- https://developer.android.com/google/play/vitals
+- https://support.google.com/googleplay/android-developer/answer/17492799
+- https://developer.android.com/jetpack/androidx/releases/annotation-keep
+Output: output/2026-12-10-r8-library-keep-rules/
+
 ## 2026-12-10: Proton Lumo Code privacy features (folder output/2026-12-10-lumo-code-privacy/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Proton blog 2026-12-10 (Maguire): open-source coding agent (licence not named), macOS/Windows/Linux, OpenAI-compatible Lumo API; read/write only inside the start folder; Plan mode read-only, rules can block pushing; signed session log checked by lumo verify; reads AGENTS.md/CLAUDE.md, Skills, hooks, MCP, ACP; Hunting watches trackers/CI/tickets, patch in separate checkout, tests, draft GitLab MR, never merges; default Lumo 2.0 Max, Anthropic/OpenAI/Ollama/LM Studio, third-party policies apply; device-side request encryption to EU no-log servers; privacy mode placeholders (emails, phones, cards, API keys, custom terms, optional on-device names/places). No benchmarks. Lumo security model (2026-12-05, Dupont): U2L not end-to-end, LLM server holds private key and decrypts for inference. Emergent: trust depends on independent code review. Leaked memo / ZDNET (blocked) not used.
