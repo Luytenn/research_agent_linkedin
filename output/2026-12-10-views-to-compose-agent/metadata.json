@@ -3,10 +3,30 @@
   "topic": "Android Studio Rabbit 3 agent-driven Views to Compose migration: plan approval, screenshot parity, feature-flag rollout; review where state lives",
   "category": "Kotlin/Compose",
   "sources": [
-    {"title": "Migrate your Views UI to Jetpack Compose with Android Studio", "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose", "publisher": "Android Developers Blog", "published": "2026-12-09"},
-    {"title": "Android UI development is Compose first", "url": "https://android-developers.googleblog.com/2026/05/android-ui-development-is-compose-first.html", "publisher": "Android Developers Blog", "published": "2026-05-19"},
-    {"title": "Compose first", "url": "https://developer.android.com/develop/ui/compose/first", "publisher": "Android Developers", "published": "2026-06-22"},
-    {"title": "Migrate XML Views to Jetpack Compose (agent skill)", "url": "https://developer.android.com/agents/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/skill", "publisher": "Android Developers", "published": "2026-12-04"}
+    {
+      "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Android UI development is Compose first",
+      "url": "https://android-developers.googleblog.com/2026/05/android-ui-development-is-compose-first.html",
+      "publisher": "Android Developers Blog",
+      "published": "2026-05-19"
+    },
+    {
+      "title": "Compose first",
+      "url": "https://developer.android.com/develop/ui/compose/first",
+      "publisher": "Android Developers",
+      "published": "2026-06-22"
+    },
+    {
+      "title": "Migrate XML Views to Jetpack Compose (agent skill)",
+      "url": "https://developer.android.com/agents/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/skill",
+      "publisher": "Android Developers",
+      "published": "2026-12-04"
+    }
   ],
   "image": {
     "status": "generated",
@@ -24,5 +44,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-10T07:19:19Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

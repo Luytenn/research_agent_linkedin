@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Android Studio Views to Compose migration agent (folder output/2026-12-10-views-to-compose-agent/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Android Developers Blog 2026-12-09 (Nehbit): Views to Compose migration in Android Studio Rabbit 3, runs on chosen agent (Antigravity, Claude, Codex, other); right-click Migrate to Compose or Code > Migrate Project to Compose (prioritized roadmap); analyzes state/interactions/custom drawing/animations, plan, waits for approval; themes mapped (can reuse Compose theme); wires into Activity/Fragment/RecyclerView adapter/custom View; keeps tests; before/after screenshots, visual audit report, reports differences instead of done; optional feature flag with XML fallback; start with 2-3 self-contained screens; 72% of top 1,000 apps use Compose (not used); Gemini removed from built-in agent model providers after 2026-12-17 (not used). Compose first (I/O, 2026-05-19 Butcher; docs page): View toolkit only highly critical fixes, RecyclerView/Fragment/ConstraintLayout/ViewPager2 no significant updates, editors no new features, no plans to deprecate/remove Views. Official migration skill page (2026-12-04): UI only, visual parity, required Preview and Compose UI test, no mention of state hoisting. Fact-checker: 3 partial claims reworded.
 Sources:
 - https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose

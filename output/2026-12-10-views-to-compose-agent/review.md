@@ -16,3 +16,6 @@ Fixes applied after the check:
 - Relevance: pass. Android, Jetpack Compose, AI coding agents.
 - Image quality: pass. 1920x1080 rendered locally, opened and checked: 2-line headline, 2-line subtitle, 4 of 5 chips shown (script drops overflow), footer legible, no overlap with motif.
 - Sources: pass. 4 primary sources cited, 1 primary + 1 secondary cross-check.
+
+## Facebook publish
+Attempted once on 2026-12-10 (07:19 UTC): exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
