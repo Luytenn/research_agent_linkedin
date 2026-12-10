@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Workload authorization grants for Claude Managed Agents (folder output/2026-12-10-claude-agent-oauth-grants/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: release notes 2026-12-08 beta on Claude API (request access), 2026-12-09 self-hosted; agent calls OAuth-protected MCP server as itself, no token/secret to create, store, rotate; wag credential in vault -> issuer URL, register at the MCP server's authorization server with agent IDs or workspace ID; Anthropic signs JWT grant (max 45 s, ES256, typ oauth-wag+jwt, sub wimse:// agent URI) and trades it via RFC 7523 jwt-bearer without client auth; no refresh tokens; per-agent token per credential even with shared vault; for agents acting for no single user (ticket triage), per-user agents use user tokens in vaults; "If you check only the issuer, every agent in the customer's organization can get access", iss+sub, no none/HMAC, jti replay, audience = resource; self-hosted: token reuse max 1 h, revoked tokens work until expiry, whoever can start/message sessions uses its access, MCP server can write a token into a tool result, leaked signing key signs as any agent; not ZDR/HIPAA eligible. IETF draft rev 02 (2026-11-02), editor Paul Carleton (Anthropic) + OpenAI, Okta, Defakto, Ping Identity co-authors, individual/Informational. Fact-checker: removed "antipattern", fixed draft date, credited co-authors.
 Sources:
 - https://platform.claude.com/docs/en/release-notes/overview
