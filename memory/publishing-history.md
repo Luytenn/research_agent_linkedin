@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-09 | QuickBooks in Claude: model proposes, the ledger decides | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Kong Konnect MCP flaw: when a log line becomes a prompt | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | REVIEW.md: repo-committed rules for Claude Code reviews | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-09 | Claude finds a dwarf planet candidate in public telescope data | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

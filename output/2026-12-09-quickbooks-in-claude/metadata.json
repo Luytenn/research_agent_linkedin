@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "topic": "QuickBooks in Claude: an agent that writes to the general ledger through validation, approval and a traceable audit ID",
+  "category": "Claude",
+  "sources": [
+    {"title": "Intuit and Anthropic Announce QuickBooks in Claude", "url": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses", "publisher": "Intuit", "published": "2026-12-08"},
+    {"title": "QuickBooks in Claude", "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/", "publisher": "Intuit QuickBooks", "published": "2026-12-08"},
+    {"title": "Intuit and Anthropic Enable Businesses to Use QuickBooks Within Claude", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/", "publisher": "PYMNTS", "published": "2026-12-08"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "The model proposes, the ledger decides", "subtitle": "QuickBooks in Claude: validation, approval and an audit ID on every write", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

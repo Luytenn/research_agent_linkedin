@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-09: QuickBooks in Claude, an agent that writes to the general ledger (folder output/2026-12-09-quickbooks-in-claude/)
+Status: draft (image rendered locally)
+Key findings: Intuit release 2026-12-08: QuickBooks in Claude GA for all US Claude users via Claude Marketplace plugin (MCP, 500+ capabilities), Intuit Accountant Suite beta; Claude prepares changes, Intuit Intelligence validates and commits, saved only after approval; traceable ID links proposal, validation change, approval; MCP file-backed extension sends receipts/statements/bills to QuickBooks not through the model; no training on retrieved data; beta since late Oct: 85,000+ businesses, 80% repeat, 120,000+ reconciliations (company-reported). Product page: US only, all Claude plans, QBO only; deletions, customer emails, closed-period edits need approval; bank feed changes and reconciliations undoable; change log; old connector "[Retiring]" sunset early 2027, disconnect to avoid duplicate tools. PYMNTS consistent. Marketplace page fetch failed; no Anthropic-authored post found. $1B payment run rate and 62% bank-connect not used.
+Sources:
+- https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses
+- https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/
+- https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/
+Output: output/2026-12-09-quickbooks-in-claude/
+
 ## 2026-12-09: Kong Konnect MCP CVE-2026-13341, indirect prompt injection via analytics data (folder output/2026-12-09-kong-mcp-injection/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Kong GHSA-7767-3m3w-2p44 (2026-05-15): mcp-konnect <1.0.0; attacker-set User-Agent stored in Konnect analytics returned to the assistant un-neutralized, treated as instructions/markup; exfil when client fetches remote resources from model output; related path manipulation in control plane/group IDs; CVSS 7.4 High (PR:N, UI:R, S:C, C:H); 1.0.0 neutralizes analytics fields, UUID validation, path/query encoding, raw plugin config off by default (tool + server policy opt-in). Credit Eli Ainhorn, Noma Security. CVE published 2026-07-03. Repo archived 2026-08-09, points to hosted Konnect MCP. Infosecurity Magazine / SC Media 2026-12-09: demo leaked gateway credential via markdown image link; Cursor, Claude Code, Windsurf named; model safeguards inconsistent; ~74,000 internet-facing Kong deployments (Shodan, not vulnerable count, not used); no in-the-wild exploitation (secondary). SC "critical" contradicts CVSS High (dropped). Infosecurity direct fetch failed; Noma write-up not found.
