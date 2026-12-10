@@ -6,3 +6,4 @@
 - **Relevance: pass.** AI coding agents, Claude Code, engineering automation.
 - **Image quality: pass.** 1920x1080 rendered locally (exit 0); headline, subtitle, 4 chips and footer fit and read well (fifth chip #DevSecOps not shown by the layout).
 - **Sources: pass.** 4 sources: CSO Online (secondary), Go source and AWS docs (primary), OX primary listed but unreadable.
+- **Facebook publish: failed.** exit 1, Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST. Not retried.
