@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Claude Usage Policy bans cryptanalysis research (Dec 8): no novel methods to break widely used crypto (incl. PQ replacements, protocol design), live on Opus 5.5/Fable 5.2/Mythos 5.2, <0.006% of Opus sessions; carve-outs for adding encryption, crypto bug fixes, cipher suites; false positives via /feedback | Claude | draft |
 | 2026-12-10 | How fast can you stop a compromised AI agent: RSA ID IQ Report (2,551 leaders; ~80% need >1 hour or can't; 70% vs 22% incidents by revocation speed; 33% owner coverage), vendor-survey caveats, RFC 8693 revocation not propagated to exchanged tokens; revocation drill | AI Agents | draft |
 | 2026-12-10 | Audit agent harness code when the model changes: Claude Code /claude-api harness-audit (2.1.335) flags loop limits, subagents, context management; Anthropic dropped resets/sprints, narrowed evaluator; one component per eval run; hidden tunings (Arize cap 15) | Claude | draft |
 | 2026-12-10 | ADK for Kotlin 2.0 (Dec 9): graph workflows on a Kotlin DSL, typed nodes, NodeConfig timeouts/retries, requestInput checkpoints, OTel spans; policy in code (30-day refund sample); Android via ML Kit GenAI agentic APIs, setup page still 0.1.0 | Kotlin/Compose | draft |

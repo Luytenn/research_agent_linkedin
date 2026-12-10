@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "topic": "Claude Usage Policy bans cryptanalysis research (Dec 8): no novel methods to break widely used cryptography; carve-outs for adding encryption, crypto bug fixes, cipher-suite upgrades; false positives; PQC migration context",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publisher": "Anthropic (Claude changelog)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Joint statement on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publisher": "Anthropic",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "NIST statement on implications of recent research for cryptographic security",
+      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "publisher": "NIST",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "publisher": "The Hacker News",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Claude won't hunt for the next crypto break",
+    "subtitle": "New Usage Policy line: fixing your cipher suites is still fine",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

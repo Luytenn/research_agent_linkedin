@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: Claude Usage Policy bans cryptanalysis research (folder output/2026-12-10-claude-cryptanalysis-policy/)
+Status: draft (image rendered locally)
+Key findings: Claude changelog 2026-12-08: Usage Policy prohibits developing novel or improved methods to break widely used cryptography or solving its underlying math; safeguards live on Opus 5.5, Fable 5.2, Mythos 5.2, <0.006% of Opus sessions; scope includes current standards, PQ replacements, secure protocol design; all customers incl. Cyber Verification Program; "cryptanalysis" category coming; carve-outs: adding encryption, non-crypto quantum algorithms, bugs in crypto code, outdated cipher suites/weak seeds; false positives (new crypto design, number theory, complexity theory) via /feedback. Joint statement 12-05: NIST PQC unaffected, no immediate threat, both labs PQC migration to H1 2027. NIST 12-03: "aggressively accelerate", more aggressive deprecation timeline coming. Dropped: reported NSA pause request (Anthropic told AFP no request), Euronews "two new standards" line (contradicts joint statement). WaPo/Blade unreadable.
+Sources:
+- https://claude.com/changelog/cyber-safeguards-cryptanalysis
+- https://www.anthropic.com/news/joint-statement-cryptography
+- https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security
+- https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html
+- https://www.euronews.com/2026/12/09/cybersecurity-concerns-anthropic-bans-the-use-of-claude-to-break-encryption (context)
+Output: output/2026-12-10-claude-cryptanalysis-policy/
+
 ## 2026-12-10: How fast can you stop a compromised AI agent? (folder output/2026-12-10-agent-revocation/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: RSA ID IQ Report release 2026-12-07 (2,551 IT/security/AI/identity/compliance leaders, nine countries): nearly 80% need >1 hour to stop a compromised agent or cannot; 40.7% had an agent incident; 53.3% deploy faster than they secure; 70% incidents (>1 week to revoke) vs 22% (<1 hour); 33% have >half of agents tied to a human owner; incidents 19% (<100 agents) to 64% (>10,000). Techzine 2026-12-07: correlation not causation, no definitions given, RSA sells Agent ID; per-action gateway checks; test what breaks on revocation. RFC 8693 Sec. 2.1: revocation propagation is implementation-specific; exchange does not affect subject token validity. Fact-check: 11 claims supported.
