@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "topic": "REVIEW.md: repo-committed rules for Claude Code reviews, read from the protected base branch",
+  "category": "Claude",
+  "sources": [
+    {"title": "Customize Code Review", "url": "https://code.claude.com/docs/en/code-review-customize", "publisher": "Anthropic (Claude Code docs)", "published": "2026-12-09"},
+    {"title": "Review locally with /code-review", "url": "https://code.claude.com/docs/en/code-review-local", "publisher": "Anthropic (Claude Code docs)", "published": "2026-12-09"},
+    {"title": "Code Review", "url": "https://code.claude.com/docs/en/code-review", "publisher": "Anthropic (Claude Code docs)", "published": "2026-12-09"},
+    {"title": "Claude Code changelog", "url": "https://code.claude.com/docs/en/changelog", "publisher": "Anthropic", "published": "2026-12-09"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Who edits the rules that review your code?",
+    "subtitle": "REVIEW.md is read from the protected base branch, never from the PR itself",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
