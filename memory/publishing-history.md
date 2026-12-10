@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-10 | Claude Tag GA in Slack: your agent's access belongs to the channel | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Coding agents drop post-quantum TLS key exchange when hardening | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Your AI teammate now has an inbox: Gemini team minis | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Claude Usage Policy bans cryptanalysis research | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

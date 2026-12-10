@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "topic": "Claude Tag GA in Slack (Dec 8): in channels the agent's connector credentials are shared by every channel member; first credential applies to all of Slack, anyone can tag by default, public channels reach anyone who joins",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Claude Tag is now generally available in Slack",
+      "url": "https://claude.com/blog/claude-tag-generally-available-in-slack",
+      "publisher": "Anthropic (Claude blog)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Claude Tag in Slack is now generally available",
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "publisher": "Anthropic (Claude changelog)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Security and data handling",
+      "url": "https://claude.com/docs/claude-tag/concepts/security-and-data",
+      "publisher": "Anthropic (Claude Tag docs)",
+      "published": ""
+    },
+    {
+      "title": "How agent identity works",
+      "url": "https://claude.com/docs/claude-tag/concepts/agent-identity",
+      "publisher": "Anthropic (Claude Tag docs)",
+      "published": ""
+    },
+    {
+      "title": "Anthropic takes Claude Tag out of beta with new Slack controls",
+      "url": "https://www.unite.ai/anthropic-takes-claude-tag-out-of-beta-with-new-slack-controls/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-08"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your agent's access belongs to the channel",
+    "subtitle": "Claude Tag is GA in Slack: scope connectors before rollout",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
