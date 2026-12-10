@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-10",
+  "topic": "Audit agent harness code when the model changes: Claude Code /claude-api harness-audit (v2.1.335), Anthropic harness-design lessons, OpenAI GPT-6 Astra guidance, hidden tunings",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Harness design for long-running application development",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+      "publisher": "Anthropic Engineering",
+      "published": "2026-03-24"
+    },
+    {
+      "title": "Extend Claude with skills: work on Claude API projects",
+      "url": "https://code.claude.com/docs/en/skills#work-on-claude-api-projects",
+      "publisher": "Claude Code docs (Anthropic)",
+      "published": ""
+    },
+    {
+      "title": "Claude Code changelog 2.1.335",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "publisher": "Claude Code docs (Anthropic)",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Rethinking skills and prompts for GPT-6 Astra",
+      "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "publisher": "OpenAI Developers Blog",
+      "published": "2026-09-11"
+    },
+    {
+      "title": "Agent harnesses have an expiration date",
+      "url": "https://arize.com/blog/harnesses-have-an-expiration-date/",
+      "publisher": "Arize AI",
+      "published": "2026-05-07"
+    },
+    {
+      "title": "Auditing agent harness code when the model changes",
+      "url": "https://agentpatterns.ai/patterns/agent-design/model-change-harness-code-audit/",
+      "publisher": "AgentPatterns.ai",
+      "published": "2026-12-04"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your harness has an expiry date",
+    "subtitle": "Audit agent scaffolding every time the model changes",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

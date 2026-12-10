@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Audit agent harness code when the model changes: Claude Code /claude-api harness-audit (2.1.335) flags loop limits, subagents, context management; Anthropic dropped resets/sprints, narrowed evaluator; one component per eval run; hidden tunings (Arize cap 15) | Claude | draft |
 | 2026-12-10 | ADK for Kotlin 2.0 (Dec 9): graph workflows on a Kotlin DSL, typed nodes, NodeConfig timeouts/retries, requestInput checkpoints, OTel spans; policy in code (30-day refund sample); Android via ML Kit GenAI agentic APIs, setup page still 0.1.0 | Kotlin/Compose | draft |
 | 2026-12-10 | Workload authorization grants for Claude Managed Agents (beta Dec 8, self-hosted Dec 9): per-agent OAuth tokens for MCP servers via 45-second JWT grant (RFC 7523, IETF draft), no stored secret; check issuer plus subject, revoked tokens live until expiry | Claude | draft |
 | 2026-12-10 | Android Studio Rabbit 3 Views to Compose migration on your chosen agent: plan approval, screenshot parity + visual audit report, optional feature flag; Views in maintenance mode; review state hoisting | Kotlin/Compose | draft |

@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-10: Audit agent harness code when the model changes (folder output/2026-12-10-harness-audit/)
+Status: draft (image rendered locally)
+Key findings: Anthropic Engineering 2026-03-24 (Rajasekaran): "every component in a harness encodes an assumption about what the model can't do on its own"; resets essential on Sonnet 4.5 (context anxiety), dropped on Opus 4.5; Opus 4.6 sprint construct removed, evaluator single pass at end; radical simplification failed, then one component at a time. Claude Code docs: /claude-api harness-audit (v2.1.335+, changelog 2026-12-03) flags loop limits, subagents, context management, proposes diff; no criteria documented. OpenAI 2026-09-11 GPT-6 Astra: old test instructions "can lead to unnecessary testing", "needs a little push to keep going". Arize 2026-05-07: hidden tunings are bets on model behavior, iteration cap 15 vs 10-15 subtasks (benchmark table inconsistent, numbers not used). AgentPatterns (reviewed 12-04): delete/narrow/add, keep sandboxing and permission gates. Fact-checker: 17 supported, 3 partial, wording fixed.
+Sources:
+- https://www.anthropic.com/engineering/harness-design-long-running-apps
+- https://code.claude.com/docs/en/skills#work-on-claude-api-projects
+- https://code.claude.com/docs/en/changelog
+- https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra
+- https://arize.com/blog/harnesses-have-an-expiration-date/
+- https://agentpatterns.ai/patterns/agent-design/model-change-harness-code-audit/
+Output: output/2026-12-10-harness-audit/
+
 ## 2026-12-10: ADK for Kotlin 2.0 graph workflows (folder output/2026-12-10-adk-kotlin-2/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google Developers Blog 2026-12-09 (Laforge): graph workflows on Kotlin DSL, same orchestration as ADK Python; everything is a Node (LlmAgent, functions, tools via BaseTool.asNode, sub-workflows); node<In, Out> passes output directly; coroutines, emit progress; NodeConfig per-node timeouts + exponential backoff; requestInput pauses, resumes from checkpoint; ClassifierNode Choice/Binary (threshold 0.7 example); OTel spans invoke_workflow/invoke_node/generate_content over OTLP; Spring Boot sample enforces 30-day refund window in code; models Gemini, Claude, OpenAI Chat Completions, Spring AI; 26 workflow samples with 1:1 Java interop; ADK Java 2.0 planned; ML Kit GenAI agentic APIs wrap ADK Kotlin. adk.dev: graphs v2.0.0 in Python/TS/Go/Kotlin. Why we built ADK 2.0 (2026-07-01): LLM orchestration "slow, expensive", variance. Android ADK page (updated 12-09) still 0.1.0 artifacts, minSdk 24. Fact-checker: 3 partial claims reworded. GitHub releases not reachable (repo out of scope).
