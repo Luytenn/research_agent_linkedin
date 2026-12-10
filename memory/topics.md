@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Android Studio Rabbit 3 Views to Compose migration on your chosen agent: plan approval, screenshot parity + visual audit report, optional feature flag; Views in maintenance mode; review state hoisting | Kotlin/Compose | draft |
 | 2026-12-10 | Claude async tools GA on Messages API (beta in Managed Agents): running tool_result + wait_20261101, API keeps no timeout or call tracking, app owns job state, failed results, approvals in own code | Claude | draft |
 | 2026-12-10 | Claude Platform Terraform provider beta (anthropics/anthropic): agents, environments, vaults, skills, workspaces as code; prompts/memory in plaintext state, write-only secrets, deletion protection, lock file | Claude | draft |
 | 2026-12-09 | Amazon Ergo open-weights coding model (1.1T MoE, 55B active, $1/$3 per M on Bedrock, $1.41/task): model card says trails closed models on first attempt, let the agent verify its changes | AI Agents | draft |

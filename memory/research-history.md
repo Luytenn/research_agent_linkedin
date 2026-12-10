@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Android Studio Views to Compose migration agent (folder output/2026-12-10-views-to-compose-agent/)
+Status: draft (image rendered locally)
+Key findings: Android Developers Blog 2026-12-09 (Nehbit): Views to Compose migration in Android Studio Rabbit 3, runs on chosen agent (Antigravity, Claude, Codex, other); right-click Migrate to Compose or Code > Migrate Project to Compose (prioritized roadmap); analyzes state/interactions/custom drawing/animations, plan, waits for approval; themes mapped (can reuse Compose theme); wires into Activity/Fragment/RecyclerView adapter/custom View; keeps tests; before/after screenshots, visual audit report, reports differences instead of done; optional feature flag with XML fallback; start with 2-3 self-contained screens; 72% of top 1,000 apps use Compose (not used); Gemini removed from built-in agent model providers after 2026-12-17 (not used). Compose first (I/O, 2026-05-19 Butcher; docs page): View toolkit only highly critical fixes, RecyclerView/Fragment/ConstraintLayout/ViewPager2 no significant updates, editors no new features, no plans to deprecate/remove Views. Official migration skill page (2026-12-04): UI only, visual parity, required Preview and Compose UI test, no mention of state hoisting. Fact-checker: 3 partial claims reworded.
+Sources:
+- https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose
+- https://android-developers.googleblog.com/2026/05/android-ui-development-is-compose-first.html
+- https://developer.android.com/develop/ui/compose/first
+- https://developer.android.com/agents/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose/skill
+Output: output/2026-12-10-views-to-compose-agent/
+
 ## 2026-12-10: Claude async tools (folder output/2026-12-10-claude-async-tools/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: changelog + release notes 2026-12-09: GA on Messages API, beta in Managed Agents (async_tools {"type":"enabled"} at session creation, header managed-agents-2026-04-01); tool_result status "running" with job ID, late result same tool_use_id; wait tool wait_20261101 (max_wait_seconds 1-86400, not enforced by API); API keeps no connection, no timeout, no tracking, state from conversation only; first running result short; one result per call per message, nothing after final; failed result ends call but does not stop work; custom tools only (not server/MCP connector/bash/editor/memory/computer use); not in batch; not HIPAA eligible; check capabilities.async_tools.supported; changelog says Opus 4.8 or newer, docs list limited support for other models; minutes-long tools only; late results raise prompt-injection risk, approvals in own code. Same day: Managed Agents custom-tool permission policies, self-hosted pause. Secondary "20-minute test suite" example and SDK version numbers not used.
