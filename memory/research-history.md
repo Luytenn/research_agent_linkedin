@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-09: REVIEW.md, repo-committed rules for Claude Code reviews (folder output/2026-12-09-review-md/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: REVIEW.md at repo root = review-only instructions, CLAUDE.md = project context for every task; uses: redefine Important, cap nits, skip paths/classes, always-check rules, require evidence; read from base or default branch, never the PR's own changes; severity lowering, exclusions, nit caps honored from root file on protected default branch; subdirectory files need protection, skipped in exact-named test/example/generated/vendor folders, 150,000 bytes total; @ includes root-level only, max 8, 150,000 bytes combined, protected branch only, 64 links; included skill = SKILL.md body, file <=30,000 bytes; local /code-review root file from origin default branch (v2.1.333+), subfolder files for commit range/no target (v2.1.334, Dec 1); 2.1.341 (Dec 9) fixed REVIEW.md not followed in cloud sessions; managed Code Review Team/Enterprise, does not approve/block by itself. Fact-checker: 4 partial claims reworded.
 Sources:
 - https://code.claude.com/docs/en/code-review-customize

@@ -3,10 +3,30 @@
   "topic": "REVIEW.md: repo-committed rules for Claude Code reviews, read from the protected base branch",
   "category": "Claude",
   "sources": [
-    {"title": "Customize Code Review", "url": "https://code.claude.com/docs/en/code-review-customize", "publisher": "Anthropic (Claude Code docs)", "published": "2026-12-09"},
-    {"title": "Review locally with /code-review", "url": "https://code.claude.com/docs/en/code-review-local", "publisher": "Anthropic (Claude Code docs)", "published": "2026-12-09"},
-    {"title": "Code Review", "url": "https://code.claude.com/docs/en/code-review", "publisher": "Anthropic (Claude Code docs)", "published": "2026-12-09"},
-    {"title": "Claude Code changelog", "url": "https://code.claude.com/docs/en/changelog", "publisher": "Anthropic", "published": "2026-12-09"}
+    {
+      "title": "Customize Code Review",
+      "url": "https://code.claude.com/docs/en/code-review-customize",
+      "publisher": "Anthropic (Claude Code docs)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Review locally with /code-review",
+      "url": "https://code.claude.com/docs/en/code-review-local",
+      "publisher": "Anthropic (Claude Code docs)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Code Review",
+      "url": "https://code.claude.com/docs/en/code-review",
+      "publisher": "Anthropic (Claude Code docs)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Claude Code changelog",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    }
   ],
   "image": {
     "status": "generated",
@@ -24,5 +44,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-10T01:20:04Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
