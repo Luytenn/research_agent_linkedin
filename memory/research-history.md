@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Claude Usage Policy bans cryptanalysis research (folder output/2026-12-10-claude-cryptanalysis-policy/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Claude changelog 2026-12-08: Usage Policy prohibits developing novel or improved methods to break widely used cryptography or solving its underlying math; safeguards live on Opus 5.5, Fable 5.2, Mythos 5.2, <0.006% of Opus sessions; scope includes current standards, PQ replacements, secure protocol design; all customers incl. Cyber Verification Program; "cryptanalysis" category coming; carve-outs: adding encryption, non-crypto quantum algorithms, bugs in crypto code, outdated cipher suites/weak seeds; false positives (new crypto design, number theory, complexity theory) via /feedback. Joint statement 12-05: NIST PQC unaffected, no immediate threat, both labs PQC migration to H1 2027. NIST 12-03: "aggressively accelerate", more aggressive deprecation timeline coming. Dropped: reported NSA pause request (Anthropic told AFP no request), Euronews "two new standards" line (contradicts joint statement). WaPo/Blade unreadable.
 Sources:
 - https://claude.com/changelog/cyber-safeguards-cryptanalysis
