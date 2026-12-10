@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "topic": "Workload authorization grants for Claude Managed Agents: per-agent OAuth tokens for MCP servers, no stored secret; validate issuer plus subject",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Release notes (2026-12-08, 2026-12-09)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publisher": "Claude Platform docs (Anthropic)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Workload authorization grants",
+      "url": "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+      "publisher": "Claude Platform docs (Anthropic)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Accept workload authorization grants",
+      "url": "https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants",
+      "publisher": "Claude Platform docs (Anthropic)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Workload authorization grants (self-hosted)",
+      "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants",
+      "publisher": "Claude Platform docs (Anthropic)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Workload Authorization Grant (draft-carleton-workload-authz-grant-02)",
+      "url": "https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/",
+      "publisher": "IETF Datatracker",
+      "published": "2026-11-02"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Every agent gets its own OAuth token",
+    "subtitle": "Workload authorization grants: no shared keys, no secrets to rotate",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

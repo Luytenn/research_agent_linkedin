@@ -1,0 +1,20 @@
+# Research: Workload authorization grants for Claude Managed Agents (2026-12-10)
+
+## Why this topic
+Not covered in the last 30 days (memory/topics.md). Shipped Dec 8 (Claude API, by request) and Dec 9 (self-hosted). Agent identity was touched on 2026-12-09 (Microsoft Entra Agent ID for local coding agents) and the Terraform/async-tools posts covered other Managed Agents features; this is a different mechanism: per-agent OAuth tokens for MCP servers via an IETF-draft JWT grant.
+
+## Facts (primary sources)
+- Release notes, 2026-12-08: workload authorization grants in beta for Claude Managed Agents on the Claude API, part of agent identity; "An agent can call an OAuth-protected MCP server as itself, with no secret for you to store." Request access via form.
+- Release notes, 2026-12-09: added in beta to self-hosted Managed Agents; your server gets an OAuth access token for each agent instead of a token you supply.
+- WAG doc: "There's no token or secret for you to create, store, or rotate." Flow: add a `wag` credential to a vault, response has an issuer URL identifying your organization; register it with the MCP server's authorization server and give agents (agent IDs or a workspace ID) access; Anthropic signs a short-lived JWT identifying the agent and organization, trades it for an access token, calls the MCP server. Agents sharing a vault don't share an identity; each gets its own access token per credential. Use when an agent doesn't act for any one user (e.g., triaging all new support tickets); for a specific user, store that user's token in a vault. Beta header managed-agents-2026-04-01. Admin API keys not supported for setup. auth fields immutable. Not ZDR (except self-hosted Legacy ZDR) or HIPAA eligible. Grant signing rate-limited per org per minute; refusals cause backoff.
+- Accept doc: grant expires at most 45 seconds after issue; RFC 7523 JWT bearer grant, sent without client ID/secret; claims iss, sub (wimse:// URI from tenant + agent_id), aud, exp/iat/nbf/jti, agent_id, workspace; typ oauth-wag+jwt, alg ES256; "Never accept `none` or an HMAC algorithm"; check jti replay; "If you check only the issuer, every agent in the customer's organization can get access."; identify agent by iss + sub, not nickname; "Don't issue a refresh token. To renew a token, Anthropic signs a new grant."; restrict token audience to `resource`; always include expires_in.
+- Self-hosted doc: server signs grants with its own issuer/key; token reuse "for an hour at most"; "An issued token can work until it expires, even if it's revoked."; "An authorization server rule that's wider than one agent admits other agents. Whoever can start or message an agent's sessions uses its access."; "An MCP server can use or pass on each token that it receives. It can write one into a tool result, which joins the session history."; leaked signing key can sign as any agent until every AS drops it; Keycloak notes; beta header self-hosted-2026-12-01 for the credential request.
+- IETF draft-carleton-workload-authz-grant (rev 02, 2026-11-02; -00 dated 2026-08-03): editor Paul Carleton (Anthropic), co-authors Nick Steele (OpenAI), Aaron Parecki (Okta), Arndt Schwenkschuster (Defakto Security), Brian Campbell (Ping Identity). Individual draft, Informational, no formal standing. "In practice every agent of an installation ends up sharing one credential, at the cost of any attribution". Platform-signed JWT (RFC 7523), stable opaque agent identifier, one-time trust setup per issuer, no per-agent step at AS/RS, no refresh tokens.
+
+## Opinions / interpretation (ours)
+- Takeaways (per-agent audit attribution, short token lifetimes, treating "who can message this agent" as part of its permissions) are our reading of the docs.
+- Hook ("five agents share one API key") is illustrative, not a sourced number.
+
+## Not used
+- Secondary coverage (WorkOS, Speakeasy, The New Stack) relates to Enterprise-Managed Auth / Claude Tag, a different feature; not used.
+- Supported identity providers are not listed in the docs; not claimed.

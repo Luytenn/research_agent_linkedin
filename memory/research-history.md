@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: Workload authorization grants for Claude Managed Agents (folder output/2026-12-10-claude-agent-oauth-grants/)
+Status: draft (image rendered locally)
+Key findings: release notes 2026-12-08 beta on Claude API (request access), 2026-12-09 self-hosted; agent calls OAuth-protected MCP server as itself, no token/secret to create, store, rotate; wag credential in vault -> issuer URL, register at the MCP server's authorization server with agent IDs or workspace ID; Anthropic signs JWT grant (max 45 s, ES256, typ oauth-wag+jwt, sub wimse:// agent URI) and trades it via RFC 7523 jwt-bearer without client auth; no refresh tokens; per-agent token per credential even with shared vault; for agents acting for no single user (ticket triage), per-user agents use user tokens in vaults; "If you check only the issuer, every agent in the customer's organization can get access", iss+sub, no none/HMAC, jti replay, audience = resource; self-hosted: token reuse max 1 h, revoked tokens work until expiry, whoever can start/message sessions uses its access, MCP server can write a token into a tool result, leaked signing key signs as any agent; not ZDR/HIPAA eligible. IETF draft rev 02 (2026-11-02), editor Paul Carleton (Anthropic) + OpenAI, Okta, Defakto, Ping Identity co-authors, individual/Informational. Fact-checker: removed "antipattern", fixed draft date, credited co-authors.
+Sources:
+- https://platform.claude.com/docs/en/release-notes/overview
+- https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants
+- https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants
+- https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants
+- https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/
+Output: output/2026-12-10-claude-agent-oauth-grants/
+
 ## 2026-12-10: Android Studio Views to Compose migration agent (folder output/2026-12-10-views-to-compose-agent/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Android Developers Blog 2026-12-09 (Nehbit): Views to Compose migration in Android Studio Rabbit 3, runs on chosen agent (Antigravity, Claude, Codex, other); right-click Migrate to Compose or Code > Migrate Project to Compose (prioritized roadmap); analyzes state/interactions/custom drawing/animations, plan, waits for approval; themes mapped (can reuse Compose theme); wires into Activity/Fragment/RecyclerView adapter/custom View; keeps tests; before/after screenshots, visual audit report, reports differences instead of done; optional feature flag with XML fallback; start with 2-3 self-contained screens; 72% of top 1,000 apps use Compose (not used); Gemini removed from built-in agent model providers after 2026-12-17 (not used). Compose first (I/O, 2026-05-19 Butcher; docs page): View toolkit only highly critical fixes, RecyclerView/Fragment/ConstraintLayout/ViewPager2 no significant updates, editors no new features, no plans to deprecate/remove Views. Official migration skill page (2026-12-04): UI only, visual parity, required Preview and Compose UI test, no mention of state hoisting. Fact-checker: 3 partial claims reworded.
