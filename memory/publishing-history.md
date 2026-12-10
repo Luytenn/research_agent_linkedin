@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-10 | Spec2Repo: agents grade their own homework (73.2% capabilities, 8.7% repos) | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-10 | Spec2Repo: agents grade their own homework (73.2% capabilities, 8.7% repos) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Can you switch your agent off? Revocation speed (RSA ID IQ Report) | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Audit agent harness code when the model changes (harness-audit) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | ADK for Kotlin 2.0: graph workflows put agent policy in code | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

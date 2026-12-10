@@ -6,3 +6,6 @@
 - Relevance: pass. AI agents and software engineering automation.
 - Image quality: pass. 1920x1080 rendered locally (exit 0); opened and checked: headline, subtitle, chips and footer fit and read well.
 - Sources: pass. Primary paper + project page, HF listing, Anthropic Engineering. Name discrepancy (SpecBench on arXiv vs Spec2Repo elsewhere) disclosed in the post.
+
+## Facebook publish
+Ran once with --publish at 2026-12-10 10:20 (Lima): exit 1, Graph API OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.

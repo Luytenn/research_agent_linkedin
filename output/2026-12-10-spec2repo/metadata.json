@@ -3,10 +3,30 @@
   "topic": "Spec2Repo (arXiv: SpecBench): coding agents build 73.2% of capabilities but finish 8.7% of repositories; failures at component hand-offs; self-written tests pass and confirm the agent's own reading of the spec",
   "category": "AI Agents",
   "sources": [
-    {"title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation", "url": "https://arxiv.org/abs/2612.13254", "publisher": "arXiv", "published": "2026-12-08"},
-    {"title": "Spec2Repo project page", "url": "https://openenvision.org/Spec2Repo/", "publisher": "OpenEnvision", "published": "2026-12-08"},
-    {"title": "Spec2Repo (Hugging Face Papers listing)", "url": "https://huggingface.co/papers/2612.13254", "publisher": "Hugging Face", "published": "2026-12-09"},
-    {"title": "Harness design for long-running application development", "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps", "publisher": "Anthropic Engineering", "published": "2026-03-24"}
+    {
+      "title": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
+      "url": "https://arxiv.org/abs/2612.13254",
+      "publisher": "arXiv",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Spec2Repo project page",
+      "url": "https://openenvision.org/Spec2Repo/",
+      "publisher": "OpenEnvision",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Spec2Repo (Hugging Face Papers listing)",
+      "url": "https://huggingface.co/papers/2612.13254",
+      "publisher": "Hugging Face",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Harness design for long-running application development",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+      "publisher": "Anthropic Engineering",
+      "published": "2026-03-24"
+    }
   ],
   "image": {
     "status": "generated",
@@ -24,5 +44,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-10T15:20:12Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

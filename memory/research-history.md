@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Spec2Repo / SpecBench, coding agents building repositories from behavioral specs (folder output/2026-12-10-spec2repo/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: arXiv 2612.13254 v1 2026-12-08 (title SpecBench; project page and HF call it Spec2Repo, 47 authors): 150 tasks, Python/TypeScript/Rust/Java/Go, spec + empty workspace, 16,597 hidden interface-only tests in 1,962 capabilities, FCR metric; six models x two scaffolds (mini-swe-agent bash-only, production CLI agent); best FCR 73.2% Claude Opus 5 mini-swe-agent; best resolved 8.7% (13/150), 118 tasks unresolved by any config; FCR trails test pass rate 19-32 pts; ~half of lost capabilities miss exactly one behavior; 71.5% of sampled integration failures had all chained atomic tests passing; most failures code exists but wrong (22.7% no code, 5.8% no interface); 79.2% of 1,800 runs ended on a passing self-test, FCR 60% vs 59% average; self-tests rarely combine capabilities, assertions follow implementation. Anthropic Engineering 2026-03-24: agents "reliably skew positive when grading their own work", separate evaluator "a strong lever". Fact-checker: 16 supported, 2 partial fixed. arXiv HTML rate-limited; six figures rest on project page only.
 Sources:
 - https://arxiv.org/abs/2612.13254
