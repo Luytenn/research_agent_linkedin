@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Claude Code 2.1.341 sandbox hides saved credentials (folder output/2026-12-10-claude-sandbox-credentials/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: changelog 2.1.341 (Dec 9): sandboxed commands no longer read saved SSH, cloud and similar logins by default; allow one via sandbox.filesystem.allowRead, all via sandbox.credentials.preset "none"; Desktop hiding paused except telemetry off or third-party providers. Docs: hidden on macOS/Linux/WSL2 ~/.ssh (except known_hosts, allowed_signers, up to 100 *.pub), ~/.aws, ~/.config/gcloud, ~/.azure, ~/.okta, ~/.vault-token, Terraform creds, ~/.gnupg, Claude sign-in tokens; npm, gh, Git HTTPS, Docker, Kubernetes stay readable; env vars, Keychain, ~/.claude.json keys not covered; credentials.files/envVars deny or mask; native Windows unsandboxed; Read/hooks/MCP outside sandbox. Anthropic engineering (2025-10-20): need filesystem + network isolation, SSH key exfiltration example, 84% fewer prompts (not used). Classmethod (2026-09-18): before-state, no credential deny list.
 Sources:
 - https://code.claude.com/docs/en/changelog

@@ -23,3 +23,6 @@ Rewording: Desktop line first said "most setups" (inference), changed to the cha
 - Relevance: pass. Claude Code / AI agent security.
 - Image quality: pass. 1920x1080 rendered locally, opened and checked: headline 2 lines, subtitle fits, 4 of 5 chips shown, footer legible, no overlap.
 - Sources: pass. 3 primary (Anthropic), 1 reputable secondary.
+
+## Publishing
+- Facebook: `publish_facebook.py --publish` ran once, exit 1: Graph API HTTP 400 OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
