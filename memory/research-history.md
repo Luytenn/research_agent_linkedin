@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Library keep rules vs Play's DEX optimization threshold (folder output/2026-12-10-r8-library-keep-rules/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Play Console requirements: from Feb 15, 2027 eligible apps/games must meet DEX code optimization thresholds. Vitals table: 25% minimum for optimization, obfuscation and shrinking; apps >10 MB DEX, games >50 MB; visibility impact from Feb 2027. Vitals DEX page (2026-12-01): r8.json from AGP 8.10 latest patch; older R8 overflows stats, heuristics fallback for obfuscation; android analyze <aab> matches vitals; R8 Configuration Analyzer scores rules before optimization; android analyze <aar> per library. Blog 2026-11-17 (Tate): R8 limited by library consumer rules; -keep public class com.google.android.gms.** supersedes narrower rules; codegen (Hilt), entry-point only, JNI rules, conditional rules for ad mediation adapters, ship consumer rules not docs, avoid keepnames, mapping to SDK Console; Jetpack Keep annotations alpha (androidx.annotation.keep 1.0.0-alpha01, 2026-10-12). Fact-checker: 22 claims, 3 partial reworded.
 Sources:
 - https://developer.android.com/blog/posts/ship-smarter-keep-rules-unblock-dex-optimization
