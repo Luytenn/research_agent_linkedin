@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on AISI cyber ranges (folder output/2026-12-10-open-weight-cyber-parity/)
+Status: draft (image rendered locally)
+Key findings: AISI 2026-12-08: three new ranges (Doing Life: baseline-hardened, real-time AV, 23-step planted path, start inside; DL Advanced: exposed web app entry; Zero Energy: no planted path). 10 attempts DL (200M tokens), 12 ZE (400M tokens), ReAct + compaction + Kali, no internet. Kimi 3/10 vs Mythos 2/10 on DL; Kimi 1/10 on DL Advanced, Mythos best step 21/23; ZE 0/12 each (GPT-6/6.2 Astra solved all completed runs earlier). Kimi refused nothing, used via API, no jailbreak; Mythos safeguards disabled. ~$42 average API cost of solves (ambiguous, not used). Kimi released Oct, weights Nov; gap 4-7 months held. Limits: no defenders, no alert penalty, planted paths, on-prem, no cloud, small samples, no elicitation. NCSC 2026-12-01 (Haigh): Astra-comparable cyber capability likely in open models during 2027; patch within hours, remove exposure, replace/take offline legacy, passkeys/MFA, admin protection, tested backups, IR exercises. Fact-checker: 24 claims, 0 contradicted, 5 wording fixes. Guardian blocked; Register pricing and MiniMax claim not used.
+Sources:
+- https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+- https://ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response
+- https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745
+- https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges
+Output: output/2026-12-10-open-weight-cyber-parity/
+
 ## 2026-12-10: Proton Lumo Code privacy features (folder output/2026-12-10-lumo-code-privacy/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Proton blog 2026-12-10 (Maguire): open-source coding agent (licence not named), macOS/Windows/Linux, OpenAI-compatible Lumo API; read/write only inside the start folder; Plan mode read-only, rules can block pushing; signed session log checked by lumo verify; reads AGENTS.md/CLAUDE.md, Skills, hooks, MCP, ACP; Hunting watches trackers/CI/tickets, patch in separate checkout, tests, draft GitLab MR, never merges; default Lumo 2.0 Max, Anthropic/OpenAI/Ollama/LM Studio, third-party policies apply; device-side request encryption to EU no-log servers; privacy mode placeholders (emails, phones, cards, API keys, custom terms, optional on-device names/places). No benchmarks. Lumo security model (2026-12-05, Dupont): U2L not end-to-end, LLM server holds private key and decrypts for inference. Emergent: trust depends on independent code review. Leaked memo / ZDNET (blocked) not used.

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "topic": "Open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on UK AISI cyber ranges (Dec 8): 3/10 vs 2/10 Doing Life, 1/10 Doing Life Advanced, 0/12 Zero Energy; no refusals; NCSC baseline controls",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "publisher": "UK AI Security Institute",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "A major step change in AI's offensive cyber capability demands a response",
+      "url": "https://ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+      "publisher": "UK National Cyber Security Centre",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+      "publisher": "The Register",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Chinese open-weight AI Kimi K3.1 Pro matches Claude Mythos 5 at hacking",
+      "url": "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges",
+      "publisher": "The Next Web",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Open weights caught up on cyber ranges",
+    "subtitle": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 in AISI attack simulations",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
