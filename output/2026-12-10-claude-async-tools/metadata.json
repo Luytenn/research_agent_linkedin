@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-10",
+  "topic": "Claude async tools GA on the Messages API: Claude keeps working while slow tools run, your app owns the waiting",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Async tools now keep Claude working",
+      "url": "https://claude.com/changelog/async-tools-keep-claude-working",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Claude Platform release notes (December 9, 2026)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Async tools",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Make tool calls async",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Manage async tool calls",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-async-tool-calls",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Handle async tool output safely",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Async tools are live and your app owns the agent loop",
+      "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/async-tools-are-live-and-your-app-owns-the-agent-loop",
+      "publisher": "StartupHub.ai",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Async tools: Claude keeps working while your tools run",
+    "subtitle": "Your app now owns the wait: job IDs, timeouts, late results, approvals",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

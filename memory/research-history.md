@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-10: Claude async tools (folder output/2026-12-10-claude-async-tools/)
+Status: draft (image rendered locally)
+Key findings: changelog + release notes 2026-12-09: GA on Messages API, beta in Managed Agents (async_tools {"type":"enabled"} at session creation, header managed-agents-2026-04-01); tool_result status "running" with job ID, late result same tool_use_id; wait tool wait_20261101 (max_wait_seconds 1-86400, not enforced by API); API keeps no connection, no timeout, no tracking, state from conversation only; first running result short; one result per call per message, nothing after final; failed result ends call but does not stop work; custom tools only (not server/MCP connector/bash/editor/memory/computer use); not in batch; not HIPAA eligible; check capabilities.async_tools.supported; changelog says Opus 4.8 or newer, docs list limited support for other models; minutes-long tools only; late results raise prompt-injection risk, approvals in own code. Same day: Managed Agents custom-tool permission policies, self-hosted pause. Secondary "20-minute test suite" example and SDK version numbers not used.
+Sources:
+- https://claude.com/changelog/async-tools-keep-claude-working
+- https://platform.claude.com/docs/en/release-notes/overview
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/make-tool-calls-async
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/manage-async-tool-calls
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-async-tool-output-safely
+- https://www.startuphub.ai/ai-news/artificial-intelligence/2026/async-tools-are-live-and-your-app-owns-the-agent-loop
+Output: output/2026-12-10-claude-async-tools/
+
 ## 2026-12-10: Claude Platform Terraform provider beta (folder output/2026-12-10-claude-terraform/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: release notes 2026-12-03: beta, source anthropics/anthropic; org resources (workspaces, service accounts, WIF issuers, federation rules), Managed Agents (agents, environments, vaults, skills), Bedrock (agents, memory stores, memories); Terraform 1.11+, ant CLI login (API key/auth token env vars override); only official source address, others could read credentials; state + plan hold system prompts, tool schemas, memory content, skill content in plain text, sensitive hides plan only; write-only: vault credential secrets, deployment GitHub token, rotate via _wo_version, ephemeral vars; deletion_protection default true; destroy archives agents (+deployments), workspaces (+Developer API keys), service accounts, federation rules; deletes environments, skills, memories; agent version per change, sessions can pin; some breaking changes in minor releases, commit lock file; scheduled plan + plan -refresh-only for drift. i10x counts (33 resources etc.) author's own, not used; X post and Registry unreadable.
