@@ -3,11 +3,36 @@
   "topic": "Claude Platform Terraform provider beta: agents as code, but system prompts and memory land in plaintext state",
   "category": "Claude",
   "sources": [
-    {"title": "Claude Platform release notes (December 3, 2026)", "url": "https://platform.claude.com/docs/en/release-notes/overview", "publisher": "Anthropic", "published": "2026-12-03"},
-    {"title": "Terraform provider overview", "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform", "publisher": "Anthropic", "published": "2026-12-03"},
-    {"title": "How the provider behaves", "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior", "publisher": "Anthropic", "published": "2026-12-03"},
-    {"title": "Terraform provider operations", "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/operations", "publisher": "Anthropic", "published": "2026-12-03"},
-    {"title": "Anthropic Drops a Terraform Provider to Manage Claude Agents Like Infrastructure", "url": "https://alphasignal.ai/news/anthropic-drops-a-terraform-provider-to-manage-claude-agents-like-infrastructure", "publisher": "AlphaSignal", "published": "2026-12-03"}
+    {
+      "title": "Claude Platform release notes (December 3, 2026)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publisher": "Anthropic",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Terraform provider overview",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+      "publisher": "Anthropic",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "How the provider behaves",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/behavior",
+      "publisher": "Anthropic",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Terraform provider operations",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform/operations",
+      "publisher": "Anthropic",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "Anthropic Drops a Terraform Provider to Manage Claude Agents Like Infrastructure",
+      "url": "https://alphasignal.ai/news/anthropic-drops-a-terraform-provider-to-manage-claude-agents-like-infrastructure",
+      "publisher": "AlphaSignal",
+      "published": "2026-12-03"
+    }
   ],
   "image": {
     "status": "generated",
@@ -25,5 +50,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-10T05:19:16Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
