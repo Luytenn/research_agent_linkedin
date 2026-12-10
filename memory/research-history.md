@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: ADK for Kotlin 2.0 graph workflows (folder output/2026-12-10-adk-kotlin-2/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google Developers Blog 2026-12-09 (Laforge): graph workflows on Kotlin DSL, same orchestration as ADK Python; everything is a Node (LlmAgent, functions, tools via BaseTool.asNode, sub-workflows); node<In, Out> passes output directly; coroutines, emit progress; NodeConfig per-node timeouts + exponential backoff; requestInput pauses, resumes from checkpoint; ClassifierNode Choice/Binary (threshold 0.7 example); OTel spans invoke_workflow/invoke_node/generate_content over OTLP; Spring Boot sample enforces 30-day refund window in code; models Gemini, Claude, OpenAI Chat Completions, Spring AI; 26 workflow samples with 1:1 Java interop; ADK Java 2.0 planned; ML Kit GenAI agentic APIs wrap ADK Kotlin. adk.dev: graphs v2.0.0 in Python/TS/Go/Kotlin. Why we built ADK 2.0 (2026-07-01): LLM orchestration "slow, expensive", variance. Android ADK page (updated 12-09) still 0.1.0 artifacts, minSdk 24. Fact-checker: 3 partial claims reworded. GitHub releases not reachable (repo out of scope).
 Sources:
 - https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/
