@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-09: Claude finds a dwarf planet candidate in public telescope data (folder output/2026-12-09-claude-dwarf-planet/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Anthropic research blog 2026-12-08 (Nolan Koblischke, U of Toronto PhD, galaxies): prompt "Please find Planet 9" to Claude Fable 5.2, own directory, <=100 GB, shared server; Claude wrote shift-and-stack, tested star subtraction on planted fakes, up to 25,000 paths per sky patch, under five hours; candidate first in Dec 2019 TESS field, TESS 2022/2023, ZTF, Pan-STARRS 2010-2014, Subaru at predicted position; ~700-900 km by albedo, aphelion nearly 2x Pluto distance, not Planet 9; submitted to MPC, still candidate; MIT Te Han team found it independently (arXiv 2611.18452, 2026-11-16, eleven new TNOs + eight candidates, 120-910 km at albedo 0.08), combined data ~4x orbit precision, Koblischke co-author. TechRadar 2026-12-09 consistent ("tens of thousands" of trajectories). aiweekly "Rubin data" item inconsistent, not used; SciAm and TweakTown unreachable.
 Sources:
 - https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
