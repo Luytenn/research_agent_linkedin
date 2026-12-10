@@ -27,3 +27,7 @@ Dropped: "20-minute test suite" example (secondary only, replaced with "long tes
 - Relevance: pass. Claude / AI agents.
 - Image quality: pass. 1920x1080, rendered locally, opened and checked: headline (3 lines) and subtitle fit, 4 of 5 chips shown (script drops overflow), footer legible, no overlap with motif.
 - Sources: pass. 6 primary in post, 1 primary + 2 secondary cross-checks.
+
+## Publishing
+- Facebook: `publish_facebook.py --publish` ran once at 2026-12-10T06:19:27Z, exit 1: Graph API HTTP 400 OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays draft.
+- Dry run (no `--publish`) crashes with KeyError 'approval' when the standing policy is used and metadata has no approval block (script bug, publish path unaffected). Not changed in this run.
