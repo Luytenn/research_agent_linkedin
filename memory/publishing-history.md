@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-10 | ADK for Kotlin 2.0: graph workflows put agent policy in code | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Workload authorization grants: every agent gets its own OAuth token | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Android Studio agent-driven Views to Compose migration | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Claude async tools GA: your app owns the waiting | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

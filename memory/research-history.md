@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: ADK for Kotlin 2.0 graph workflows (folder output/2026-12-10-adk-kotlin-2/)
+Status: draft (image rendered locally)
+Key findings: Google Developers Blog 2026-12-09 (Laforge): graph workflows on Kotlin DSL, same orchestration as ADK Python; everything is a Node (LlmAgent, functions, tools via BaseTool.asNode, sub-workflows); node<In, Out> passes output directly; coroutines, emit progress; NodeConfig per-node timeouts + exponential backoff; requestInput pauses, resumes from checkpoint; ClassifierNode Choice/Binary (threshold 0.7 example); OTel spans invoke_workflow/invoke_node/generate_content over OTLP; Spring Boot sample enforces 30-day refund window in code; models Gemini, Claude, OpenAI Chat Completions, Spring AI; 26 workflow samples with 1:1 Java interop; ADK Java 2.0 planned; ML Kit GenAI agentic APIs wrap ADK Kotlin. adk.dev: graphs v2.0.0 in Python/TS/Go/Kotlin. Why we built ADK 2.0 (2026-07-01): LLM orchestration "slow, expensive", variance. Android ADK page (updated 12-09) still 0.1.0 artifacts, minSdk 24. Fact-checker: 3 partial claims reworded. GitHub releases not reachable (repo out of scope).
+Sources:
+- https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/
+- https://adk.dev/graphs/
+- https://developers.googleblog.com/en/why-we-built-adk-20/
+- https://developer.android.com/ai/adk
+- https://developers.googleblog.com/en/announcing-adk-for-kotlin-10-building-production-ready-ai-agents-in-kotlin-android-and-beyond/ (context)
+Output: output/2026-12-10-adk-kotlin-2/
+
 ## 2026-12-10: Workload authorization grants for Claude Managed Agents (folder output/2026-12-10-claude-agent-oauth-grants/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: release notes 2026-12-08 beta on Claude API (request access), 2026-12-09 self-hosted; agent calls OAuth-protected MCP server as itself, no token/secret to create, store, rotate; wag credential in vault -> issuer URL, register at the MCP server's authorization server with agent IDs or workspace ID; Anthropic signs JWT grant (max 45 s, ES256, typ oauth-wag+jwt, sub wimse:// agent URI) and trades it via RFC 7523 jwt-bearer without client auth; no refresh tokens; per-agent token per credential even with shared vault; for agents acting for no single user (ticket triage), per-user agents use user tokens in vaults; "If you check only the issuer, every agent in the customer's organization can get access", iss+sub, no none/HMAC, jti replay, audience = resource; self-hosted: token reuse max 1 h, revoked tokens work until expiry, whoever can start/message sessions uses its access, MCP server can write a token into a tool result, leaked signing key signs as any agent; not ZDR/HIPAA eligible. IETF draft rev 02 (2026-11-02), editor Paul Carleton (Anthropic) + OpenAI, Okta, Defakto, Ping Identity co-authors, individual/Informational. Fact-checker: removed "antipattern", fixed draft date, credited co-authors.
