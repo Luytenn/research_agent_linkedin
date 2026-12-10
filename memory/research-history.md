@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: NemesIIS, AI-assisted discovery vs. the patch window (folder output/2026-12-10-nemesiis-patch-window/)
+Status: draft (image rendered locally)
+Key findings: OpenAI 2026-12-08: Kues (Searchlight) found logic-flaw chain in .NET on Windows with Codex + Daybreak; Codex analyzed Exchange/SharePoint binaries, lab-verified; Exchange (tested) unauth RCE, SharePoint needs content-edit account; reported to Microsoft + CISA; Codex-designed temporary protections; Daybreak access expanded. Searchlight 12-08: pre-auth single-request RCE in IIS/ASP.NET Framework, logic-based, default config, ~1 month review, reported Dec 2, mitigations to Cloudflare/Akamai, writeup withheld, says Server 2012-2025. Tenable 12-09: CVSS 9.8, Microsoft lists Win 10/11/Server 2016-2025, .NET Core/5+ unaffected, KEV Dec 9 due Dec 12, Huntress 1,579+ servers/~1,437 orgs mostly probed, machine keys not invalidated (Blackpoint, Field Effect). Dark Reading/SecurityWeek 12-09: GreyNoise, Shadowserver, VulnCheck, watchTowr attempts within hours; restart + interim Azure WAF rules; default IIS site and WSUS exposed to VulnCheck method. Exposure estimates (3.7M vs 2M) conflict, not used. BleepingComputer fetch failed.
+Sources:
+- https://openai.com/index/vulnerability-response-with-ai
+- https://www.slcyber.io/research/nemesiis
+- https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework
+- https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
+- https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+Output: output/2026-12-10-nemesiis-patch-window/
+
 ## 2026-12-10: Proton Lumo Code privacy features (folder output/2026-12-10-lumo-code-privacy/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Proton blog 2026-12-10 (Maguire): open-source coding agent (licence not named), macOS/Windows/Linux, OpenAI-compatible Lumo API; read/write only inside the start folder; Plan mode read-only, rules can block pushing; signed session log checked by lumo verify; reads AGENTS.md/CLAUDE.md, Skills, hooks, MCP, ACP; Hunting watches trackers/CI/tickets, patch in separate checkout, tests, draft GitLab MR, never merges; default Lumo 2.0 Max, Anthropic/OpenAI/Ollama/LM Studio, third-party policies apply; device-side request encryption to EU no-log servers; privacy mode placeholders (emails, phones, cards, API keys, custom terms, optional on-device names/places). No benchmarks. Lumo security model (2026-12-05, Dupont): U2L not end-to-end, LLM server holds private key and decrypts for inference. Emergent: trust depends on independent code review. Leaked memo / ZDNET (blocked) not used.

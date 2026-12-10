@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | NemesIIS CVE-2026-142748 (found with OpenAI Daybreak/Codex, reported Dec 2, patched Dec 8, exploitation attempts within a day, CISA KEV): same code not same risk (Exchange vs SharePoint), same-day patch path, machine keys survive patch, inventory .NET Framework | AI Agents | draft |
 | 2026-12-10 | Proton Lumo Code (Dec 10): what coding-agent privacy features protect; device encryption still decrypted on the inference server, client-side placeholder redaction, project-folder boundary, signed session log (lumo verify), Hunting opens draft GitLab MRs only | AI Agents | draft |
 | 2026-12-10 | Claude Tag GA in Slack (Dec 8): channel connector credentials are shared by every member; first credential applies to all of Slack, anyone can tag by default, public-channel access reaches joiners, workspace notes cross channels; dedicated service identities, single-channel bundles | Claude | draft |
 | 2026-12-10 | Coding agents asked to harden TLS dropped post-quantum key exchange (OX via CSO, Dec 10): 17/56 hardening runs, 12/20 audit write-outs, 43/64 classical-only new crypto vs 18/20 PQ with a confidentiality requirement; runtime defaults hide it from the diff; ALB CLI/IaC default 2016-08 | AI Agents | draft |

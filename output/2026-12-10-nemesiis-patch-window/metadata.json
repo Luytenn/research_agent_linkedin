@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "topic": "NemesIIS (CVE-2026-142748): found with OpenAI Daybreak/Codex, patched Dec 8, exploited within a day; same code not same risk, same-day patching, machine-key rotation",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "publisher": "OpenAI",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework",
+      "url": "https://www.slcyber.io/research/nemesiis",
+      "publisher": "Searchlight Cyber",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "CVE-2026-142748 (NemesIIS) FAQ",
+      "url": "https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework",
+      "publisher": "Tenable",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "publisher": "Dark Reading",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Microsoft 'NemesIIS' Vulnerability Exploited in the Wild",
+      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "publisher": "SecurityWeek",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Found by AI. Exploited in hours.",
+    "subtitle": "NemesIIS shows the patch window is now the weak link",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
