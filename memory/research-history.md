@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-09: QuickBooks in Claude, an agent that writes to the general ledger (folder output/2026-12-09-quickbooks-in-claude/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Intuit release 2026-12-08: QuickBooks in Claude GA for all US Claude users via Claude Marketplace plugin (MCP, 500+ capabilities), Intuit Accountant Suite beta; Claude prepares changes, Intuit Intelligence validates and commits, saved only after approval; traceable ID links proposal, validation change, approval; MCP file-backed extension sends receipts/statements/bills to QuickBooks not through the model; no training on retrieved data; beta since late Oct: 85,000+ businesses, 80% repeat, 120,000+ reconciliations (company-reported). Product page: US only, all Claude plans, QBO only; deletions, customer emails, closed-period edits need approval; bank feed changes and reconciliations undoable; change log; old connector "[Retiring]" sunset early 2027, disconnect to avoid duplicate tools. PYMNTS consistent. Marketplace page fetch failed; no Anthropic-authored post found. $1B payment run rate and 62% bank-connect not used.
 Sources:
 - https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses
