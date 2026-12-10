@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Gemini agent team minis get their own identity and inbox (folder output/2026-12-10-gemini-team-minis/)
+Status: draft (image rendered locally)
+Key findings: Google Cloud (Kurian) 2026-12-09: phased global rollout of Gemini agent to orgs of every size; minis in preview, rolling out over 10 days. Personal minis act for one user, only granted data. Team minis: own Workspace account, verified identity in Cloud Identity (Entra ID soon), name@agents.yourcompany.com, zero default access, see only explicitly shared folders/threads/Chat spaces. Both: agent badge, designated human owner, agent registry, least privilege, approval checkpoints; Model Armor screens for prompt injection; tool calls attributed to agent identity; micro-VM sandbox per task. Claude Opus/Sonnet 5.5 opt-in; OpenAI preview next week. Tech Times 12-10: posts don't say whether external mail reaches team minis or whether forwarded mail is screened; rollout order conflicts; EchoLeak precedent. Dropped: Kotlin Ecosystem Security Digest #1 (blog.jetbrains.com unreachable, could not verify), Anthropic pretraining-misalignment post (alignment blog unreachable).
+Sources:
+- https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+- https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+- https://www.techtimes.com/articles/332442/20261210/gemini-agent-rollout-gives-ai-team-minis-work-email-googles-posts-dont-say-who-can-email-them.htm
+- https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers
+Output: output/2026-12-10-gemini-team-minis/
+
 ## 2026-12-10: Claude Usage Policy bans cryptanalysis research (folder output/2026-12-10-claude-cryptanalysis-policy/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Claude changelog 2026-12-08: Usage Policy prohibits developing novel or improved methods to break widely used cryptography or solving its underlying math; safeguards live on Opus 5.5, Fable 5.2, Mythos 5.2, <0.006% of Opus sessions; scope includes current standards, PQ replacements, secure protocol design; all customers incl. Cyber Verification Program; "cryptanalysis" category coming; carve-outs: adding encryption, non-crypto quantum algorithms, bugs in crypto code, outdated cipher suites/weak seeds; false positives (new crypto design, number theory, complexity theory) via /feedback. Joint statement 12-05: NIST PQC unaffected, no immediate threat, both labs PQC migration to H1 2027. NIST 12-03: "aggressively accelerate", more aggressive deprecation timeline coming. Dropped: reported NSA pause request (Anthropic told AFP no request), Euronews "two new standards" line (contradicts joint statement). WaPo/Blade unreadable.

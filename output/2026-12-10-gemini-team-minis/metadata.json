@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "topic": "Gemini agent minis (Dec 9): team minis get their own Workspace account, verified identity and email address, zero default access; every share is a grant and the inbox is an input channel",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Scaling the Gemini agent for every business", "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent", "publisher": "Google Cloud Blog", "published": "2026-12-09"},
+    {"title": "Bringing the Gemini agent to businesses everywhere", "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/", "publisher": "Google (The Keyword)", "published": "2026-12-09"},
+    {"title": "Gemini Agent Rollout Gives AI Team Minis Work Email; Google's Posts Don't Say Who Can Email Them", "url": "https://www.techtimes.com/articles/332442/20261210/gemini-agent-rollout-gives-ai-team-minis-work-email-googles-posts-dont-say-who-can-email-them.htm", "publisher": "Tech Times", "published": "2026-12-10"},
+    {"title": "Google adds 'minis' to its Gemini agent to take on recurring work tasks", "url": "https://thenextweb.com/news/google-gemini-agent-minis-workspace-ai-coworkers", "publisher": "The Next Web", "published": "2026-12-09"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your AI teammate now has an inbox",
+    "subtitle": "Gemini team minis get their own identity and address",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
