@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: Managed Agents permission policies for custom tools (folder output/2026-12-10-custom-tool-permissions/)
+Status: draft (image rendered locally)
+Key findings: release notes 2026-12-09: permission policies on custom tools, auto (server checks) or always_ask; run only allowed calls; API shows always_allow on custom tools with no policy, update ant before ant apply. Docs: defaults agent toolset + custom always_allow, MCP always_ask; Claude never runs custom tools, your code does; agent.custom_tool_use carries evaluated_permission allow/ask/deny + evaluation/reason_code; allow run, ask confirm first, deny skip, skip closed calls; older tool runners/environment workers can run denied calls, upgrade (Python 2.16.0+, TS 1.16.0+, Go 2.17.0+); auto relies on custom tool name + description; user.message (incl. relayed end-user input) counts as intent, tool results not intent but can be evidence; "auto is not a human checkpoint", denials final (400 on confirm). Auto launched 2026-09-10 for agent + MCP tools. Hightower 2026-07-19: permissions then only server-run tools ("you already hold the decision"), context only.
+Sources:
+- https://platform.claude.com/docs/en/release-notes/overview
+- https://platform.claude.com/docs/en/managed-agents/permission-policies
+- https://platform.claude.com/docs/en/managed-agents/tools
+- https://claude.com/changelog/managed-agents-auto-permission-policy
+- https://rickhigh.substack.com/p/claude-managed-agents-two-words-stand
+Output: output/2026-12-10-custom-tool-permissions/
+
 ## 2026-12-10: Workload authorization grants for Claude Managed Agents (folder output/2026-12-10-claude-agent-oauth-grants/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: release notes 2026-12-08 beta on Claude API (request access), 2026-12-09 self-hosted; agent calls OAuth-protected MCP server as itself, no token/secret to create, store, rotate; wag credential in vault -> issuer URL, register at the MCP server's authorization server with agent IDs or workspace ID; Anthropic signs JWT grant (max 45 s, ES256, typ oauth-wag+jwt, sub wimse:// agent URI) and trades it via RFC 7523 jwt-bearer without client auth; no refresh tokens; per-agent token per credential even with shared vault; for agents acting for no single user (ticket triage), per-user agents use user tokens in vaults; "If you check only the issuer, every agent in the customer's organization can get access", iss+sub, no none/HMAC, jti replay, audience = resource; self-hosted: token reuse max 1 h, revoked tokens work until expiry, whoever can start/message sessions uses its access, MCP server can write a token into a tool result, leaked signing key signs as any agent; not ZDR/HIPAA eligible. IETF draft rev 02 (2026-11-02), editor Paul Carleton (Anthropic) + OpenAI, Okta, Defakto, Ping Identity co-authors, individual/Informational. Fact-checker: removed "antipattern", fixed draft date, credited co-authors.

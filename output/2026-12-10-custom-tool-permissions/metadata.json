@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "topic": "Claude Managed Agents permission policies for custom tools: the server judges, your client must enforce",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Claude Platform release notes (December 9, 2026)",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Permission policies",
+      "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Tools (Claude Managed Agents)",
+      "url": "https://platform.claude.com/docs/en/managed-agents/tools",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Auto permission policy for Claude Managed Agents",
+      "url": "https://claude.com/changelog/managed-agents-auto-permission-policy",
+      "publisher": "Anthropic",
+      "published": "2026-09-10"
+    },
+    {
+      "title": "Claude Managed Agents: Two Words Stand Between Your Agent and a Deleted Ledger",
+      "url": "https://rickhigh.substack.com/p/claude-managed-agents-two-words-stand",
+      "publisher": "Rick Hightower (Substack)",
+      "published": "2026-07-19"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Custom tool permissions: the verdict is yours to enforce",
+    "subtitle": "Managed Agents can now judge custom tool calls. Your code still runs them.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
