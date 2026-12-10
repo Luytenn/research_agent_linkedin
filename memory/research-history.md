@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Proton Lumo Code privacy features (folder output/2026-12-10-lumo-code-privacy/)
+Status: draft (image rendered locally)
+Key findings: Proton blog 2026-12-10 (Maguire): open-source coding agent (licence not named), macOS/Windows/Linux, OpenAI-compatible Lumo API; read/write only inside the start folder; Plan mode read-only, rules can block pushing; signed session log checked by lumo verify; reads AGENTS.md/CLAUDE.md, Skills, hooks, MCP, ACP; Hunting watches trackers/CI/tickets, patch in separate checkout, tests, draft GitLab MR, never merges; default Lumo 2.0 Max, Anthropic/OpenAI/Ollama/LM Studio, third-party policies apply; device-side request encryption to EU no-log servers; privacy mode placeholders (emails, phones, cards, API keys, custom terms, optional on-device names/places). No benchmarks. Lumo security model (2026-12-05, Dupont): U2L not end-to-end, LLM server holds private key and decrypts for inference. Emergent: trust depends on independent code review. Leaked memo / ZDNET (blocked) not used.
+Sources:
+- https://proton.me/blog/lumo-code-api
+- https://proton.me/zh/blog/lumo-security-model
+- https://cyberinsider.com/proton-lumo-code-private-ai-coding-agent
+- https://emergent.sh/news/proton-lumo-code-private-open-source-terminal
+Output: output/2026-12-10-lumo-code-privacy/
+
 ## 2026-12-10: Claude Tag GA in Slack, shared channel access (folder output/2026-12-10-claude-tag-shared-access/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GA 2026-12-08 on Team/Enterprise (beta since June); 20,000+ orgs in 100+ countries weekly (vendor); not with ZDR/CMEK/HIPAA config, no data residency, no BAA. Channels: own service accounts (Claude app, Claude GitHub App, service account per tool); anyone in a channel can ask Claude to act with a connector credential; default anyone in paired workspace can tag (Owner restricts); first Connectors-tab credential applies to all of Slack on save; public-channel access reaches joiners; workspace notes from public channels read in every channel, keyword search of public channels; credentials injected at Agent Proxy, egress default-deny beyond Limited access allowlist, GitHub via separate proxy; personal connectors only for owner's tasks with approval; Slack Connect gets channel-attached bundles. Fact-checker: 18 claims, 0 unsupported, 5 wording fixes. Docs copies were beta-era (2026-10-26); defaults confirmed by GA blog.

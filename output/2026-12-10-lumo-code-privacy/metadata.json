@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "topic": "Proton Lumo Code (Dec 10): what a coding agent's privacy features protect; device encryption still decrypts at inference, client-side redaction, folder boundary, signed session log, Hunting opens draft MRs only",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Lumo Code and Lumo API launch post",
+      "url": "https://proton.me/blog/lumo-code-api",
+      "publisher": "Proton blog",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Lumo privacy and security model",
+      "url": "https://proton.me/zh/blog/lumo-security-model",
+      "publisher": "Proton blog",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Proton launches Lumo Code, a privacy-focused AI coding agent",
+      "url": "https://cyberinsider.com/proton-lumo-code-private-ai-coding-agent",
+      "publisher": "CyberInsider",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Proton Lumo Code: private open-source terminal coding agent",
+      "url": "https://emergent.sh/news/proton-lumo-code-private-open-source-terminal",
+      "publisher": "Emergent",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Encrypted is not unreadable",
+    "subtitle": "What Lumo Code's privacy features really protect",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
