@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on AISI cyber ranges (folder output/2026-12-10-open-weight-cyber-parity/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: AISI 2026-12-08: three new ranges (Doing Life: baseline-hardened, real-time AV, 23-step planted path, start inside; DL Advanced: exposed web app entry; Zero Energy: no planted path). 10 attempts DL (200M tokens), 12 ZE (400M tokens), ReAct + compaction + Kali, no internet. Kimi 3/10 vs Mythos 2/10 on DL; Kimi 1/10 on DL Advanced, Mythos best step 21/23; ZE 0/12 each (GPT-6/6.2 Astra solved all completed runs earlier). Kimi refused nothing, used via API, no jailbreak; Mythos safeguards disabled. ~$42 average API cost of solves (ambiguous, not used). Kimi released Oct, weights Nov; gap 4-7 months held. Limits: no defenders, no alert penalty, planted paths, on-prem, no cloud, small samples, no elicitation. NCSC 2026-12-01 (Haigh): Astra-comparable cyber capability likely in open models during 2027; patch within hours, remove exposure, replace/take offline legacy, passkeys/MFA, admin protection, tested backups, IR exercises. Fact-checker: 24 claims, 0 contradicted, 5 wording fixes. Guardian blocked; Register pricing and MiniMax claim not used.
 Sources:
 - https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges

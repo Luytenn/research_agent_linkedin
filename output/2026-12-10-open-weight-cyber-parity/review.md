@@ -18,3 +18,6 @@ Opinion framing kept as the author's view: "plan as if June's frontier cyber cap
 | Relevance | pass | AI capability and security engineering practice. |
 | Image quality | pass | 1920x1080 local Pillow render, opened and checked; text fits; 4 of 5 tag chips shown (script limit). |
 | Sources | pass | 2 primary (AISI, NCSC) + 2 secondary. |
+
+## Facebook publish
+`scripts/publish_facebook.py --publish` exited 1: Graph API HTTP 400, OAuthException 190/463, Page access token expired 2026-12-08 16:00 PST. Not retried. Status stays `draft`.
