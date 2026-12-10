@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: NemesIIS, AI-assisted discovery vs. the patch window (folder output/2026-12-10-nemesiis-patch-window/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenAI 2026-12-08: Kues (Searchlight) found logic-flaw chain in .NET on Windows with Codex + Daybreak; Codex analyzed Exchange/SharePoint binaries, lab-verified; Exchange (tested) unauth RCE, SharePoint needs content-edit account; reported to Microsoft + CISA; Codex-designed temporary protections; Daybreak access expanded. Searchlight 12-08: pre-auth single-request RCE in IIS/ASP.NET Framework, logic-based, default config, ~1 month review, reported Dec 2, mitigations to Cloudflare/Akamai, writeup withheld, says Server 2012-2025. Tenable 12-09: CVSS 9.8, Microsoft lists Win 10/11/Server 2016-2025, .NET Core/5+ unaffected, KEV Dec 9 due Dec 12, Huntress 1,579+ servers/~1,437 orgs mostly probed, machine keys not invalidated (Blackpoint, Field Effect). Dark Reading/SecurityWeek 12-09: GreyNoise, Shadowserver, VulnCheck, watchTowr attempts within hours; restart + interim Azure WAF rules; default IIS site and WSUS exposed to VulnCheck method. Exposure estimates (3.7M vs 2M) conflict, not used. BleepingComputer fetch failed.
 Sources:
 - https://openai.com/index/vulnerability-response-with-ai
