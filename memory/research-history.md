@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Best practices for very large Android builds (folder output/2026-12-10-android-large-builds/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Android Developers Blog 2026-12-09 (Aurimas Liutikas, AndroidX; thanks Tony Robalik): opinionated guidance from real large projects, build-snippets repo. Guide (updated 2026-12-02): gradle.properties (caching, parallel, configuration cache + parallel, read-only CC on ephemeral CI, isolated projects renamed 9.7); smallest -Xmx with GC <5% of build, set MaxMetaspaceSize since jvmargs replaces defaults; typed binary convention plugins over precompiled, configuration inversion, no allprojects/subprojects; settings convention plugin; functional tests; JVM modules ~15 tasks vs ~93 Android library; minimal app module (Application + DI); avoid product flavors (IDE indexes active variant) -> separate app modules; disable debug in libraries, testBuildType release; avoid type-safe project accessors; Renovate; Gradle Profiler scenarios; JFR via jcmd. Gradle 9.9.3 docs: Isolated Projects incubating (promoted from experimental 9.7.0); build-logic included build over buildSrc; precompiled plugins quicker to create. build-snippets repo not read (fetch rate limit).
 Sources:
 - https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects
