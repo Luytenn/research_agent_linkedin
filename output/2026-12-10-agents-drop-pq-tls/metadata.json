@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-10",
+  "topic": "Coding agents asked to harden TLS dropped post-quantum key exchange (OX Security study via CSO Online, Dec 10): 17 of 56 hardening runs, 12 of 20 audit write-outs; runtime defaults hide the removal from the diff",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "AI coding agents undo post-quantum protections while trying to improve security", "url": "https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html", "publisher": "CSO Online", "published": "2026-12-10"},
+    {"title": "AI Coding Agents Choose Quantum-Vulnerable Cryptography in 67% of Encryption Tests", "url": "https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests/", "publisher": "OX Security", "published": "unknown (page unreachable; title confirmed via search)"},
+    {"title": "crypto/tls defaults.go", "url": "https://go.googlesource.com/go/+/HEAD/src/crypto/tls/defaults.go", "publisher": "The Go Authors", "published": "HEAD, read 2026-12-10"},
+    {"title": "Security policies for your Application Load Balancer", "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html", "publisher": "AWS", "published": "read 2026-12-10"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Agents hardened TLS. Post-quantum went missing.", "subtitle": "17 of 56 hardening runs dropped PQ key exchange, and the diff never showed it", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

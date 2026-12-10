@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Coding agents drop post-quantum TLS key exchange (folder output/2026-12-10-agents-drop-pq-tls/)
+Status: draft (image rendered locally)
+Key findings: CSO Online 2026-12-10 (Swain) reporting OX Security (Siman Tov Bustan, Naamnih): 30 tasks, Claude Code 2.1.337, four Anthropic models, one run each; hardening replaced runtime key-exchange list, 17/56 (30%) dropped PQ, audit write-outs 12/20; removals 14 Node.js 24.23, 3 Go 1.27.5; new crypto 43/64 classical-only, 18/20 PQ with long-confidentiality requirement, 41/44 classical without; AWS 9,742/10,216 policies classical-only; VibeSec rerun 60/120 -> 5 (vendor, not used); Karne quote "no deleted line ... runtime defaults". Go defaults.go: X25519MLKEM768 first, default since Go 1.24. AWS ALB: console default ...Res-PQ-2025-09, CLI/CFN/CDK default 2016-08. OX blog unreachable (client error); NSA Dec 2 guidance not verified, not used. Fact-checker: 1 partial fixed, 1 opinion relabelled.
+Sources:
+- https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html
+- https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests/ (unreachable)
+- https://go.googlesource.com/go/+/HEAD/src/crypto/tls/defaults.go
+- https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html
+Output: output/2026-12-10-agents-drop-pq-tls/
+
 ## 2026-12-10: Gemini agent team minis get their own identity and inbox (folder output/2026-12-10-gemini-team-minis/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google Cloud (Kurian) 2026-12-09: phased global rollout of Gemini agent to orgs of every size; minis in preview, rolling out over 10 days. Personal minis act for one user, only granted data. Team minis: own Workspace account, verified identity in Cloud Identity (Entra ID soon), name@agents.yourcompany.com, zero default access, see only explicitly shared folders/threads/Chat spaces. Both: agent badge, designated human owner, agent registry, least privilege, approval checkpoints; Model Armor screens for prompt injection; tool calls attributed to agent identity; micro-VM sandbox per task. Claude Opus/Sonnet 5.5 opt-in; OpenAI preview next week. Tech Times 12-10: posts don't say whether external mail reaches team minis or whether forwarded mail is screened; rollout order conflicts; EchoLeak precedent. Dropped: Kotlin Ecosystem Security Digest #1 (blog.jetbrains.com unreachable, could not verify), Anthropic pretraining-misalignment post (alignment blog unreachable).
