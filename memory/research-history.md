@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-09: Amazon Ergo open-weights model for agentic coding (folder output/2026-12-09-amazon-ergo/)
+Status: draft (image rendered locally)
+Key findings: released 2026-12-01 at re:Invent by Amazon FMR; MoE 1.1T total/55B active (256 routed experts, 8 active + 1 shared), 1,048,576 context, 128K output, text only, always-on reasoning, cutoff June 2026; HF weights MXFP4 626 GB / MXFP8 1.17 TB / BF16 2.22 TB, SGLang + vLLM; Amazon Ergo Open-Weights License (commercial OK under AUP, MaaS > US$20M revenue needs agreement); Bedrock $1/$3/$0.03 per M, 400+ tok/s Trainium3, Turbo 2,200 tok/s Trainium3SR limited preview; internal AI SWE 14.3 min / $1.41 per task, ~50% faster and ~10% cheaper than Kimi K3.1 Pro; TNS (per AWS): Opus 5.5 better but 3.5x time, 10x cost, Kimi beats Ergo on 8 of 12 benchmarks; model card: AI SWE 65.4 vs Kimi 58.6, DeepSWE 74.2 vs 77.9, TB 4.0 46.2 vs 63.3; limitations: trails strongest closed models on first-attempt accuracy, code that looks right and fails, let agent test and verify. Closed-model internal scores (secondary only) and overall ranking claims (contradictory) not used.
+Sources:
+- https://huggingface.co/Amazon-FMR/Ergo
+- https://aws.amazon.com/ergo
+- https://www.aboutamazon.com/md/amazon-ergo
+- https://thenewstack.io/?p=22845134
+Output: output/2026-12-09-amazon-ergo/
+
 ## 2026-12-09: Kong Konnect MCP CVE-2026-13341, indirect prompt injection via analytics data (folder output/2026-12-09-kong-mcp-injection/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Kong GHSA-7767-3m3w-2p44 (2026-05-15): mcp-konnect <1.0.0; attacker-set User-Agent stored in Konnect analytics returned to the assistant un-neutralized, treated as instructions/markup; exfil when client fetches remote resources from model output; related path manipulation in control plane/group IDs; CVSS 7.4 High (PR:N, UI:R, S:C, C:H); 1.0.0 neutralizes analytics fields, UUID validation, path/query encoding, raw plugin config off by default (tool + server policy opt-in). Credit Eli Ainhorn, Noma Security. CVE published 2026-07-03. Repo archived 2026-08-09, points to hosted Konnect MCP. Infosecurity Magazine / SC Media 2026-12-09: demo leaked gateway credential via markdown image link; Cursor, Claude Code, Windsurf named; model safeguards inconsistent; ~74,000 internet-facing Kong deployments (Shodan, not vulnerable count, not used); no in-the-wild exploitation (secondary). SC "critical" contradicts CVSS High (dropped). Infosecurity direct fetch failed; Noma write-up not found.
