@@ -8,3 +8,5 @@ Fact-check (fact-checker agent, against all four sources): 20 claims; 0 contradi
 - Relevance: pass (AI, voice agents, developer tooling)
 - Image quality: pass (1920x1080, checked visually after one re-render to clarify subtitle, text fits)
 - Sources: pass (Google blog, two Google docs pages, one independent test; The Verge blocked, Cloud docs body unreadable)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
