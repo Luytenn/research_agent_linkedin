@@ -12,3 +12,5 @@ The prompt-injection inference is labelled as the author's reading. All numbers 
 - Relevance: pass (AI agents, agent security, engineering automation)
 - Image quality: pass (1920x1080, checked visually, text fits)
 - Sources: pass (primary Google blog, official GKE docs, official repo; README/roadmap copies were cached, noted)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
