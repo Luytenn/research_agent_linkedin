@@ -8,3 +8,5 @@ Fact-check (fact-checker agent, against Google Keyword blog, 9to5Google, Testing
 - Relevance: pass (AI agents, coding agents, developer tooling)
 - Image quality: pass (1920x1080, checked visually, text fits)
 - Sources: pass (primary Google post plus two outlets; AI Studio guide could not be read, noted)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

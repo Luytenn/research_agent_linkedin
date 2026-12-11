@@ -3,12 +3,49 @@
   "topic": "Google AI Ultra plan in seven third-party coding agents (30-day pilot Dec 9 to Jan 9, 2027): separate monthly allowance, Gemini 4 Neon/Carbon/Hydrogen and 3.5 Flash-Lite, inference-only grant, personal Gmail only (no Workspace/Education/Business), paid API key for work code, unpaid-services data terms per TestingCatalog, allowance size unpublished, Antigravity login reuse against ToS",
   "category": "AI Agents",
   "sources": [
-    {"title": "Try your Google AI Ultra plan in eligible coding agents", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "publisher": "Google", "published": "2026-12-09"},
-    {"title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents", "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/", "publisher": "9to5Google", "published": "2026-12-09"},
-    {"title": "Google brings AI Ultra plans to third-party coding agents", "url": "https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/", "publisher": "TestingCatalog", "published": "2026-12-10"}
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publisher": "Google",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
+      "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+      "publisher": "9to5Google",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Google brings AI Ultra plans to third-party coding agents",
+      "url": "https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/",
+      "publisher": "TestingCatalog",
+      "published": "2026-12-10"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "title": "Your plan, their agent", "subtitle": "Google AI Ultra in seven coding agents: inference-only access, personal accounts only", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your plan, their agent",
+    "subtitle": "Google AI Ultra in seven coding agents: inference-only access, personal accounts only",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-11T21:19:41Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
