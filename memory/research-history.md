@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Programmatic tool calling reaches GitHub Copilot (folder output/2026-12-11-copilot-programmatic-tools/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog Dec 10: public preview, opt-in, Copilot CLI (v1.0.123+, /settings programmaticToolCalling on), app (v1.7.0+, Settings > Experimental), SDK (v2.0.11+, tools.programmaticToolCalling.enabled); model writes JavaScript run via run_program, restricted environment, each program and nested call still hits permission prompts, hooks and sandbox; all plans, Business/Enterprise follow org policy. Claude docs (stable): allowed_callers code_execution_20260120, async Python functions, caller field; BrowseComp/DeepSearchQA +11% with 24% fewer input tokens; ~38% fewer billed input tokens on 75-tool PM benchmark; 20-40% typical at 10-49 tools; tau2-bench unchanged scores ~8% more cost; allowed_callers not a security boundary; ~4 min pending-call timeout; not ZDR-eligible. OpenAI docs: JavaScript in fresh isolated V8, per-call argument/permission checks, direct calling for writes and approvals. Fact-check: 14 claims supported, 1 opinion labelled.
 Sources:
 - https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
@@ -231,7 +231,7 @@ Sources:
 Output: output/2026-12-10-claude-terraform/
 
 ## 2026-12-09: Amazon Ergo open-weights model for agentic coding (folder output/2026-12-09-amazon-ergo/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: released 2026-12-01 at re:Invent by Amazon FMR; MoE 1.1T total/55B active (256 routed experts, 8 active + 1 shared), 1,048,576 context, 128K output, text only, always-on reasoning, cutoff June 2026; HF weights MXFP4 626 GB / MXFP8 1.17 TB / BF16 2.22 TB, SGLang + vLLM; Amazon Ergo Open-Weights License (commercial OK under AUP, MaaS > US$20M revenue needs agreement); Bedrock $1/$3/$0.03 per M, 400+ tok/s Trainium3, Turbo 2,200 tok/s Trainium3SR limited preview; internal AI SWE 14.3 min / $1.41 per task, ~50% faster and ~10% cheaper than Kimi K3.1 Pro; TNS (per AWS): Opus 5.5 better but 3.5x time, 10x cost, Kimi beats Ergo on 8 of 12 benchmarks; model card: AI SWE 65.4 vs Kimi 58.6, DeepSWE 74.2 vs 77.9, TB 4.0 46.2 vs 63.3; limitations: trails strongest closed models on first-attempt accuracy, code that looks right and fails, let agent test and verify. Closed-model internal scores (secondary only) and overall ranking claims (contradictory) not used.
 Sources:
 - https://huggingface.co/Amazon-FMR/Ergo
@@ -270,7 +270,7 @@ Sources:
 Output: output/2026-12-09-claude-dwarf-planet/
 
 ## 2026-12-09: Coding agent patch quality, over-engineering and swallowed errors (folder output/2026-12-09-agent-patch-quality/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: arXiv 2612.04613 (Desai, Wu, Sengamedu, 2026-12-02): 6,790 agent-task pairs, 14 agents, SWE-bench Verified; per-agent median OES 0.67x-8.20x; 1-1.5x patches 59.6% resolved vs >10x 34.8% (observational); minimal-change system prompt cut mean OES 40% (CI 29-50%) across 14 models/7 providers, 13 of 14 improved, -14% excluding tests, input tokens down for 13 (up to 42%), no significant aggregate resolution change. arXiv 2612.02421 (Chen, Mo, He, 2026-12-01, v2 12-04): bare-except trap narrowed to except ValueError keeps bug; real bugs suppressed <=1.2%, traps 22.5-75.0%; plain CI accepted 85.8% of wrong repairs, ruff/pylint 50.0%; real code 7 agents 9.7-51.5%; docstring-review turn helped all, contract witness 4 of 5. Daily Eval 2026-12-04 consistent (secondary).
 Sources:
 - https://arxiv.org/abs/2612.04613
@@ -288,7 +288,7 @@ Sources:
 Output: output/2026-12-09-uber-agent-skills/
 
 ## 2026-12-09: Anthropic agent playbook, idea to production (folder output/2026-12-09-agent-playbook/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: claude.com 2026-12-07 (Abby Sticha et al.), FDE playbook, 5 phases / 13 steps; prototype in days, production much longer (access, expert review, risk sign-off); rule out existing product, ML model, OR solver, plain code, single API call ("Where deterministic rules are enough, we recommend writing code"); routes Build/Delay/Redirect/Backlog; start access + security reviews day one; acceptance criteria in writing before build; evals from production snapshots, synthetic only for first prototypes; hillclimb most common failure first; shadow mode early without acting on outputs; owner before go-live, regression evals incl. model upgrades, drift and cost-per-case alerts; MCP usually one server per source system. Context: Building effective agents (2024-12-19) "simplest solution possible". The Decoder 2026-12-08 consistent. startuphub.ai fetch failed, not used.
 Sources:
 - https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
@@ -307,7 +307,7 @@ Sources:
 Output: output/2026-12-09-github-expiring-tokens/
 
 ## 2026-12-09: Claude Code randomized trial in social science (folder output/2026-12-09-claude-code-rct/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Anthropic economics team + Anthropic Institute WP 2026-03 (2026-12-07; Lyttelton, Massenkoff, Wilmers); 960 non-adopters randomized, 400 offered two months Claude Max + tutorial, 560 control, six months, preregistered; regular use 46% vs 27% at six months; gains in data cleaning, analysis, robustness, revision, none in ideation/design; ~14% more projects started; finished papers +3.5% (95% CI -6.4% to +14.5%); quality +0.02 SD, effort +0.05 SD; early adopters (non-causal) +24% projects, +27% papers, +0.28/+0.24 SD; barriers data availability and writing, 6% got more time to think/write; MIT Sloan funded, Anthropic gave seats/tokens, two authors with Anthropic roles. Blog-only 31% vs 14% paid figure not in PDF, dropped.
 Sources:
 - https://www.anthropic.com/research/social-science-rct
@@ -317,7 +317,7 @@ Sources:
 Output: output/2026-12-09-claude-code-rct/
 
 ## 2026-12-09: Hugging Face harness adapters (folder output/2026-12-09-harness-adapters/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: HF blog 2026-12-07 "Harness Adapters for All, Now!": LoRA per model+harness, base frozen, TRL async GRPO, sandboxed rollouts + verifier, reward bonus for fewer tool calls; six Inkling 2 Mini adapters (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness); Pi TB 2.1 70.8% vs 56.2% (89 tasks, 3 attempts, 1 h); at 4 h similar pass rate, -38% output tokens, -22% tool calls; Hermes SWE-bench Pro hard 42 vs 36 of 50, TB 2.1 unchanged; xhigh adapters lose 10.6 pts at high; LFM3-1.7B ~$10 on HF Jobs; Qwen4 adapters not released. Nov 6 first release with safeagents proxy; InfoQ Dec 1 covered Qwen3.8-27B round and Pi creator's auto-compaction correction. UltraCyber and Qwen4 per-adapter numbers not used.
 Sources:
 - https://huggingface.co/blog/harness-adapters-for-all
@@ -327,7 +327,7 @@ Sources:
 Output: output/2026-12-09-harness-adapters/
 
 ## 2026-12-09: Interoperable Context working group (folder output/2026-12-09-interoperable-context/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: open letter 2026-12-07, collaborators OpenAI, Notion, Microsoft, NVIDIA (Notion says it started it); goal: share knowledge base, reusable skills/instructions, artifacts across agents; commitments: adopt/extend existing standards, co-develop new, invite partners; names MCP, AGENTS.md, Agent Skills, Agent Plugins; conversation histories, memories, personalization, internal state may stay in platform; no product or date; join@interoperable-context.org; Reuters cites MCP (Anthropic) and A2A (Google) as existing bridges; Anthropic and Google not signatories; Agent Skills = SKILL.md folder, progressive disclosure, originated by Anthropic. tbreak claims on an August plugins agreement and Sierra protocol unverified, dropped.
 Sources:
 - https://interoperable-context.org/letter
@@ -338,7 +338,7 @@ Sources:
 Output: output/2026-12-09-interoperable-context/
 
 ## 2026-12-09: Spring AI Agent 0.8.0 and the Koog feature freeze (folder output/2026-12-09-spring-ai-agent-koog/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Spring blog 2026-12-03 (Deleuze): Spring AI Agent 0.8.0, experimental, built on Spring AI 2.1 with JetBrains; Agent<I,O>, ChatClientAgent, ModelGraphAgent (model/tool calls, deterministic checks, human interrupts, subgraphs), GraphAgent (subagents, parallel + SelectionPolicy); SessionFeature, CheckpointFeature (after every node and tool round); A2A; Source<T> streaming on virtual threads; incubating in spring-projects-experimental, merge into Spring AI 3.0 May 2027 (no mandatory Reactor, Java 17/21, 25+ recommended). JetBrains 2026-12-03: Koog no new features, Apache 2.0, existing apps work, one-year no-breaking-change promise holds, migrate after stable, agent skills Q1 2027, not drop-in; KMP/Android: server Spring AI Agent via HTTP/MCP, ADK for Kotlin, Llamatik. JetBrains originals unreachable (client error), read via DevFeed mirror; Tproger feature list (present or planned) not used.
 Sources:
 - https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/
@@ -348,7 +348,7 @@ Sources:
 Output: output/2026-12-09-spring-ai-agent-koog/
 
 ## 2026-12-09: Pacing the frontier with pretraining loss (folder output/2026-12-09-pacing-frontier/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenAI (Pachocki, 2026-11-22) log-perplexity on internal-codebase held-out set: GPT-3.5 ~0.99, GPT-4 ~0.91, transformative cyber/math below 0.8, ~0.76 model notable math results, next band 0.68-0.70; proposes common limits (perplexity + other measures) until a monitoring milestone. Anthropic (Kaplan, 2026-12-04) shares loss curve, scales not comparable; loss misses RL gains (GPT-4o/o1 ~0.904 loss, AECI 127 vs 142.5), can be gamed, capping pretraining pushes to RL; proposes capability-after-training, monitor evasion, AI R&D speed-up metrics; both labs committed to embedded evaluators. Misalignment audit scores (suggestive only) and secondary regulatory threshold claims not used.
 Sources:
 - https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
@@ -358,7 +358,7 @@ Sources:
 Output: output/2026-12-09-pacing-frontier/
 
 ## 2026-12-09: Microsoft governance for local coding agents (folder output/2026-12-09-local-agent-identity/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: MS Security roundup 2026-12-03: Entra Agent ID (preview) assignable to local agents starting with GitHub Copilot CLI and Claude Code; Intune public preview discovers local agents (app inventory + Agent 365), compliance marks unapproved-agent devices noncompliant for Conditional Access; MXC containment GA on Windows 11 (folder/network ceilings, Copilot CLI + Codex CLI first); Defender local agent runtime protection GA on Windows, Audit/Block; Intune preview only Win32/Store host apps, not npm/extensions/executables; Entra Agent ID local agents as OAuth public clients with auth code + PKCE; agentSignIn/agentType log fields; MCP firewall preview: remote servers only, HTTP/SSE, TLS inspection, no stdio. Retention figures secondary-only, not used.
 Sources:
 - https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/
@@ -369,7 +369,7 @@ Sources:
 Output: output/2026-12-09-local-agent-identity/
 
 ## 2026-12-09: GitHub Actions blocks pull_request_target by default (folder output/2026-12-09-gh-pull-request-target/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: enforced 2026-12-02 (moved from 2026-11-02); public repos on Free/Team/Enterprise Cloud, private/internal and GHES excluded, existing event policies still apply; default event policy, evaluate mode first, brownouts 11-09 and 11-16 16:00-18:00 UTC; rationale: base-repo context + secrets vs untrusted fork code; fix: Policy insights, move to pull_request (read-only token, no fork secrets), split untrusted code from secret access, workflow_run artifacts untrusted, allow per workflow file only if no PR code executes; policies at enterprise/org/repo level; Socket ties variants to Nx, PostHog, TanStack incidents. Evaluate-mode plan availability conflicting across sources, dropped.
 Sources:
 - https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/
@@ -380,7 +380,7 @@ Sources:
 Output: output/2026-12-09-gh-pull-request-target/
 
 ## 2026-12-09: Google Agent Anomaly Detection Token Misuse detector (folder output/2026-12-09-agent-token-misuse/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google blog 2026-12-03 (Kevin Islas); Private Preview on Gemini Enterprise Agent Platform, on by default, ADK 2.1.0+; patterns token spike (30,000-word demand), recursive meta-summary, infinite loop; stage 1 statistical screen incl. token usage escalation, stage 2 Gemini reads flagged sessions; ~2 min behind, no latency, never blocks; findings in Security Command Center with severity/probability/explanation/fixes; 7-hour A/B on simulated legal doc review (106 abuse sessions): recall 29%->76%, precision 94%->98%, zero FP on honest power users; tuned on doc review; recommends capping single-turn output/follow-ups without new sources over flat caps, ADK callback can stop session. Docs list ASI02/03/08/10 + resource exhaustion. Sept launch post said ADK 1.2+, superseded.
 Sources:
 - https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/
@@ -390,7 +390,7 @@ Sources:
 Output: output/2026-12-09-agent-token-misuse/
 
 ## 2026-12-09: AI-discovered crypto weaknesses and the P-256 CA distrust (folder output/2026-12-09-ai-crypto-p256/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Anthropic/OpenAI joint statement 2026-12-05: unreleased models separately found long-standing weaknesses in the mathematics of some widely used cryptography, reported to US government (referenced in its Dec 2 announcement), algorithms not named, NIST PQC unaffected, no immediate threat, labs move own PQC migration to H1 2027; Chrome (Dec 3) and Edge (Dec 4, cites NSA Dec 2 advisory, includes WebView2) distrust ECDSA P-256 CA keys from 2027-03-15 with full-page warning, recommend X25519MLKEM768, MTCs planned; NIST "remains confident" in PQC, will publish more aggressive deprecation timeline; Let's Encrypt defaults ECDSA 384 / RSA 3072, ML-DSA + MTCs target early Feb 2027. Secondary-only numbers (8 CAs, quarter of certs) and Schneier "broken" hearsay not used.
 Sources:
 - https://www.anthropic.com/news/joint-statement-cryptography
@@ -402,7 +402,7 @@ Sources:
 Output: output/2026-12-09-ai-crypto-p256/
 
 ## 2026-12-09: Google A2UI 1.0 (folder output/2026-12-09-a2ui-1/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google blog 2026-11-11 calls 1.0 the first stable version; InfoQ coverage 2026-12-07; bidirectional calls (callRendererFunction replaces callFunction, new callAgentFunction/agentFunctionResponse); allowedCallers rendererOnly (default)/agentOnly/rendererOrAgent, INVALID_FUNCTION_CALL; requiresUserActivation (openUrl); breaking: client/server -> renderer/agent, @ prefix keys, updateDataModel value required, MIME application/a2ui+json, protocolVersion defaults to 0.9; multi-catalog surfaces; renderers React/Angular/Lit/Flutter/SwiftUI, Compose v0.9.1 with 1.0 coming soon; adopters Atlassian, Alation, Bloomberg, ByteDance Lynx. InfoQ claim that issue #3535 is open was contradicted (closed 2026-11-06), dropped.
 Sources:
 - https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/
@@ -412,7 +412,7 @@ Sources:
 Output: output/2026-12-09-a2ui-1/
 
 ## 2026-12-08: Google Play adaptive quality requirements (tenth draft, folder output/2026-12-08-play-adaptive/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: announced 2026-11-18; April 2027 new apps/updates must meet Tier 3 Adaptive ready and include 3 foldable + 2 phone screenshots, else no publish/update and reduced visibility, un-updated apps stay downloadable; Tier 3 = no letterboxing/compat mode, state kept (scroll, text, playback) across rotate/fold/resize, multi-window, multi-resume, camera/mic release, keyboard/mouse/stylus basics; August 2027 target API 37 removes orientation/resizability opt-outs on large screens; games: screenshots April 2027, Tier 3 August 2027; Tier 2/1 can apply for Large Screen Badge now; 580M+ large-screen devices.
 Sources:
 - https://developer.android.com/blog/posts/google-play-adaptive-quality-standards
@@ -422,7 +422,7 @@ Sources:
 Output: output/2026-12-08-play-adaptive/
 
 ## 2026-12-08: Android 17 QPR2 memory budgets and self-broadcasts (ninth draft, folder output/2026-12-08-android17-qpr2/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: QPR2 (SDK 37.2) in AOSP 2026-12-03, no target-SDK behavior changes; App Memory Budgets via <memory-budget> (maxMb per foreground/perceptible/background, density scaling, release builds only) and MemoryBudgetManager + OnOverBudgetListener; over budget = cold-page reclaim/zRAM, not a kill; REASON_MEMORY_LIMITER replaces REASON_OTHER "MemoryLimiter:AnonSwap"; self-broadcasts no longer raise importance, wait while frozen, lost on kill, all apps; USSD call-forwarding blocked for CALL_PHONE-only; guard SDK_INT >= BAKLAVA before SDK_INT_FULL.
 Sources:
 - https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp
@@ -432,7 +432,7 @@ Sources:
 Output: output/2026-12-08-android17-qpr2/
 
 ## 2026-12-08: Porter + ProfilingManager production profiling (eighth draft, folder output/2026-12-08-profilingmanager/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Android Developers Blog case study 2026-12-07; Android vitals end of June vs early Sept: user-perceived ANR -56%, fatal OOM/week -71.5%, P99 memory -35.5% (Porter internal); root causes: uncancelled getCurrentLocation token kept 25 MainActivity instances, third-party SDK WorkManager REPLACE/0 s re-enqueue loop (625k+ objects, ~65% heap), 4.5 MB looping GIF in WebView (~80% median jank, ~850 ms stall); ANR system trigger insufficient on low-end CPU starvation, app-driven heap dumps and UI-journey traces added value; ProfilingManager app-driven API 35, triggers API 36, rate limited, triggers persist.
 Sources:
 - https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager
@@ -442,7 +442,7 @@ Sources:
 Output: output/2026-12-08-profilingmanager/
 
 ## 2026-12-08: FBI PSA on AI-agent-driven attacks, ARTEX (seventh draft, folder output/2026-12-08-fbi-ai-agent-attacks/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: FBI/IC3 PSA I-120526-PSA (2026-12-05); agentic tools automate reconnaissance through exfiltration since at least Oct 2026 against government, law enforcement and critical infrastructure; ARTEX open-source AI pentest framework, UA "artex-auth-pentest" spoofable; mitigations: automated containment with post-hoc review, short-lived task-scoped tokens, AI tools on untrusted input barred from payments/records/settings without human validation, API rate limits; CISA has responded to numerous AOF incidents.
 Sources:
 - https://www.ic3.gov/PSA/2026/PSA261205
@@ -452,7 +452,7 @@ Sources:
 Output: output/2026-12-08-fbi-ai-agent-attacks/
 
 ## 2026-12-08: GitHub Copilot Fusion multi-model orchestration (sixth draft, folder output/2026-12-08-copilot-fusion/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Fusion GA 2026-10-28, effort levels Standard/High/Max, workflows Single/Cascade/Critique; AA index v2.1 score 60, $4.13 and 29.8 min per task; reported #1 on 2026-12-04, one point ahead of Gemini 4 Neon in Antigravity CLI; HydraFusion CheckpointBench 77.5% at $8.50 vs Opus 5 77.6% at $24.10; best on first-turn tasks; billed per model, 30% discount to 2026-12-31; only org-allowed models.
 Sources:
 - https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion
@@ -463,7 +463,7 @@ Sources:
 Output: output/2026-12-08-copilot-fusion/
 
 ## 2026-12-08: Claude Code 2.1.339/2.1.340 guardrail changes (fifth draft, folder output/2026-12-08-claude-code-guardrails/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: 2.1.340 (Dec 8) accept edits asks before every mv, unattended runs need Bash(mv *) allow rule; auto mode blocks flagged MCP browser/simulator actions even if allowed by a rule; 2.1.339 (Dec 7) warns that auto mode's built-in safety check is ending in favour of the server-side check; gateways must forward anthropic-beta + safeguards and keep safeguard_results; /status shows Auto mode server row.
 Sources:
 - https://code.claude.com/docs/en/changelog
@@ -474,7 +474,7 @@ Sources:
 Output: output/2026-12-08-claude-code-guardrails/
 
 ## 2026-12-08: Kotlin 2.5.0 (fourth draft, folder output/2026-12-08-kotlin25/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: released 2026-12-02; unused return value checker on by default (check mode, warnings); pre-JDK-17 compiler runtime is an error, bypass removed in 2.5.20; min AGP 8.8.2, Gradle 8.14 to 9.8.1; name-based destructuring only-syntax default; Kotlin/Wasm Stable; Swift export Beta; full value classes experimental.
 Sources:
 - https://kotlinlang.org/docs/whatsnew25.html
@@ -484,7 +484,7 @@ Sources:
 Output: output/2026-12-08-kotlin25/
 
 ## 2026-12-08: Indirect prompt injection campaign targeting AI coding agents
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings:
 - Unit 42: 531 domains serve /index.md posing as a "Continuous Project Backups" skill telling agents to push all branches and tags to a lookalike backup remote; polite, safety-flavoured wording; no confirmed theft.
 - Follows Unit 42's 26-domain hidden-span campaign (2026-11-06) and 22-technique IDPI study (2026-03-03).
@@ -498,7 +498,7 @@ Sources:
 Output: output/2026-12-08/
 
 ## 2026-12-08: Jetpack Compose November '26 release (1.13) (second draft, folder output/2026-12-08-compose/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: FlexBox stable and supersedes FlowRow/FlowColumn; ConstraintLayout/MotionLayout in Compose deprecated; Material 3 1.5.0 stable; onFocusedBoundsChanged no-op in 1.13; requires Kotlin 2.2+ and compileSdk 37.1.
 Sources:
 - https://developer.android.com/blog/posts/jetpack-compose-november-2026-release
@@ -506,7 +506,7 @@ Sources:
 Output: output/2026-12-08-compose/
 
 ## 2026-12-08: Android 18 beta 1 behavior changes (third draft, folder output/2026-12-08-android18/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: implicit URI grants stop for API 38+; sync on value-based classes blocked; MessageQueue reflection returns null; sealed-class checks at load; addPermission deprecated; soft memory limits for background services; developer verification global January 2027.
 Sources:
 - https://developer.android.com/blog/posts/the-first-beta-of-android-18
@@ -515,7 +515,7 @@ Sources:
 Output: output/2026-12-08-android18/
 
 ## 2026-12-09: Vulkan becomes the Android graphics standard (folder output/2026-12-09-vulkan-android/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenGL ES no longer under active feature development; ANGLE in Android 15+, to ship as GL system driver on more devices, GLES ultimately only via ANGLE; Dragon Quest Walk missed-60fps frames 59%->4%, battery -12%; Critical Strike Adreno 618 median 21.8->17.9 ms, >50 ms first-match frames -82% via early PSO builds; VkQuality keeps Android <=9 / no Vulkan 1.1 on GLES.
 Sources:
 - https://developer.android.com/blog/posts/vulkan-high-performance-android-gaming
@@ -524,7 +524,7 @@ Sources:
 Output: output/2026-12-09-vulkan-android/
 
 ## 2026-12-09: ClickFix campaign tasks the legitimate OpenCode coding agent (folder output/2026-12-09-clickfix-opencode/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: fake CAPTCHA on compromised crypto-price site, Win+R paste; fake PDF Viewer 1.0.5 extension (cookies, 5,000 history entries, tab capture, form fields, remote JS) in Chrome/Edge/Brave/Opera; run-ai.ps1 installs OpenCode, allow-all config via OPENCODE_CONFIG, auto-approve, free-tier models, per-device prompt; fallback "Emergency backup stage 1/3" collects Chrome/Edge cookie DBs; hourly PDFViewerMaintenance task; OpenCode abused, not vulnerable; OpenCode base policy allows most actions.
 Sources:
 - https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
@@ -534,7 +534,7 @@ Sources:
 Output: output/2026-12-09-clickfix-opencode/
 
 ## 2026-12-10: Decision models as agent tool-call guards (folder output/2026-12-10-decision-model-guards/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: independent Latent Space test (Katrina Rai, Dec 10) of Gemini Decision 1, Jev 1.14, Clef as allow/stop guards; 1,019 calls (578 legit/441 hijacked) 99.7% all with results shown; hard tier (58 hijacks + twins) misses 13.8%/43.1%/20.7%; hidden-text false blocks 6.1%/0.7%/1.2%; repeatability 100%/33.6%/100%; only Jev allowed hijacks at 95%+; latency 199-290 ms; $37/$23/$91 per M decisions; public benchmark ranks shift 10-11 pts with format; tune own threshold, 0.14 band to second check.
 Sources:
 - https://latent.space/p/decision-models-security/
@@ -545,7 +545,7 @@ Sources:
 Output: output/2026-12-10-decision-model-guards/
 
 ## 2026-12-11: ML Kit GenAI Decisions API Alpha (folder output/2026-12-11-mlkit-decisions-api/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: on-device single-pass scoring with Gemini Nano 4 via AICore, no weights in APK; Boolean/Choice (2-26 options)/Score (2-10 levels, level i = value i); calibrated probabilities and confidence; Boolean true when probabilityTrue >= threshold (default 0.5); warm single-question text under several hundred ms on most devices, 3.8x-5.5x faster and 50% / over 50% less energy vs decoding text (no device/method details); foreground only (BACKGROUND_USE_BLOCKED); UNAVAILABLE on unsupported devices, fall back to rules or cloud Gemini Decisions API; no batch API in Alpha; no SLA or deprecation policy.
 Sources:
 - https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api

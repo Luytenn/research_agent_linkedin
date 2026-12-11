@@ -24,3 +24,5 @@ Fact-check table (fact-checker definition applied inline against fetched sources
 - Relevance: pass. AI agents, Claude, engineering automation.
 - Image quality: pass. 1920x1080, headline one line, subtitle two lines, chips and footer fit.
 - Sources: pass. Three official primary sources (GitHub, Anthropic, OpenAI).
+- Facebook publish: failed, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.
+- Note: dry run (no --publish) crashes with KeyError 'approval' when the standing policy is used, because the dry-run print reads meta['approval']; the --publish path is unaffected.
