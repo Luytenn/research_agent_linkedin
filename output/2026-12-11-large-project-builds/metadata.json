@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "topic": "Google's opinionated build guidance for very large Android projects (Dec 9): JVM modules (15 vs 93 tasks), no product flavors, no debug type in libraries, minimal app module, binary convention plugins, Isolated Projects, heap under 5% GC, Gradle Profiler and JFR",
+  "category": "Android",
+  "sources": [
+    {"title": "Opinionated Build Guidance for Large Projects", "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects", "publisher": "Android Developers Blog", "published": "2026-12-09"},
+    {"title": "Best practices for very large projects", "url": "https://developer.android.com/build/large-projects", "publisher": "Android Developers", "published": "2026-12-09"},
+    {"title": "Optimize your build speed", "url": "https://developer.android.com/build/optimize-your-build", "publisher": "Android Developers", "published": "2026-12-08"},
+    {"title": "Isolated Projects", "url": "https://docs.gradle.org/current/userguide/isolated_projects.html", "publisher": "Gradle", "published": ""},
+    {"title": "android/build-snippets", "url": "https://github.com/android/build-snippets", "publisher": "GitHub (Google)", "published": ""}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Large Android builds: fix the module graph first",
+    "subtitle": "JVM modules, no flavors, no debug type in libraries",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-11: Opinionated build guidance for very large Android projects (folder output/2026-12-11-large-project-builds/)
+Status: draft (image rendered locally)
+Key findings: blog Dec 9 (Aurimas Liutikas, AndroidX) + guide updated Dec 9 + android/build-snippets (Apache-2.0). gradle.properties: caching, parallel, tooling.parallel, configuration-cache + .parallel, .read-only on ephemeral CI, Isolated Projects (unsafe.* below 9.7, org.gradle.isolated-projects from 9.7, incubating); smallest -Xmx with GC <5% (example 8g; optimize page 4g), set metaspace since jvmargs replaces defaults. Typed binary convention plugins in build-logic, settings plugin FAIL_ON_PROJECT_REPOS, no allprojects/subprojects; functional tests for build logic; Kotlin/JVM modules ~15 vs ~93 tasks; selective plugins; minimal app module (@HiltAndroidApp); separate app modules not flavors; debug off in libraries (testBuildType release, matchingFallbacks); no type-safe project accessors; Renovate; Gradle Profiler scenarios; JFR via jcmd. Fact-checker: 14 claims supported, 1 wording fix.
+Sources:
+- https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects
+- https://developer.android.com/build/large-projects
+- https://developer.android.com/build/optimize-your-build
+- https://docs.gradle.org/current/userguide/isolated_projects.html
+- https://github.com/android/build-snippets
+Output: output/2026-12-11-large-project-builds/
+
 ## 2026-12-10: Hugging Face recall-eval, coding-agent memory benchmark (folder output/2026-12-10-recall-eval/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: blog Dec 9 (Corvoysier): 676 questions, six sets (funes-memory 240, pi sessions 100, swe-chat ZH 100 / PT 36, sharegpt EN/ZH 100 each); kinds decision/investigation/verdict (+opening, follow-up, correction on card); no shared 4-word run with answer. found@8 = gold message in first 8 hits; hit@1, hit@5, MRR, median reply size (anti transcript dumping); score.py stdlib only; Apache-2.0. ShareGPT BM25+rerank 96% vs 97% ceiling; coding sets BM25 top 30 misses 19-33%; coding sessions mostly tool calls/results. funes 1.14.0 82-92% coding, 98-99% sharegpt, tuned on dataset ("playing at home"); pi example hit@1 38, found@8 87, MRR 0.543, reply 15,656 chars; gte-reranker-modernbert-base best MRR 0.398. Fact-checker: 12 claims, 2 reworded (Claude Code source, "up to" 1 in 3).

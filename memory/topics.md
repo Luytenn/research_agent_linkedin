@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-11 | Google opinionated build guidance for very large Android projects (Dec 9): Kotlin/JVM modules (~15 vs ~93 tasks), separate app modules instead of flavors, debug type off in libraries, minimal app module, binary convention plugins (no allprojects), Isolated Projects (9.7 property), smallest heap with GC <5%, Gradle Profiler scenarios, JFR on one task | Android | draft |
 | 2026-12-10 | Hugging Face recall-eval (Dec 9): coding-agent memory benchmark, 676 questions in 6 sets (EN/ZH/PT); BM25 top 30 misses 19-33% on coding transcripts vs 96% found@8 (97% ceiling) on ShareGPT chat; recall reported with reply size; funes 1.14.0 82-92% but tuned on it; run on your own transcripts | AI Agents | draft |
 | 2026-12-10 | Decision models as agent tool-call guards (Latent Space, Dec 10): Gemini Decision 1 vs Jev 1.14 vs Clef; all 99.7% with tool results shown, hard-tier misses 13.8%/43.1%/20.7%, hidden-text false blocks 6.1%/0.7%/1.2%, Jev 33.6% repeatable, $37/$23/$91 per M; own threshold, 0.14 band | AI Agents | draft |
 | 2026-12-10 | Claude Microsoft 365 connector write tools turn on by default (Dec 9): off-by-default tools become Always ask for Team/Enterprise orgs that added the connector before Nov 9, 11-tool Always allow limit ends, saved Always allow choices take effect immediately; only email tagged agent-initiated; admin checklist | Claude | draft |
