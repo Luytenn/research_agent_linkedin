@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Secret scanning for GitHub Actions workflow logs GA (folder output/2026-12-11-actions-log-secret-scanning/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog 2026-12-08 GA (preview 2026-11-09): scans completed-run logs for provider patterns, location:actions-logs filter, GHEC with Secret Protection/GHAS, enterprise policy off by default, no backfill, no generic/custom/AI-detected secrets, private/internal capped at 10 alerts per secret type per workflow (closed count), alerts don't remove credentials, masked values don't alert. Wiz Research 2026-10-25 Gheist: >13,500 branches, >850 accounts, base32-encoded secrets printed to own log (masking only verbatim), log downloaded via API then run deleted, approval hold protected public repos only; rotate everything, harden environments/OIDC/tokens/runners. eWEEK 2026-12-08: GitHub doesn't say scanner catches encoded secrets; empty alert list is not proof. Fact-checker: 12 claims supported; hook and image subtitle softened to avoid inference.
 Sources:
 - https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/

@@ -25,3 +25,5 @@ Dropped/softened: image subtitle "Encoded leaks still slip by" replaced with "Kn
 - Relevance: pass (software engineering automation, CI security)
 - Image quality: pass (1920x1080, headline and subtitle fit, checked visually; re-rendered once with a more accurate subtitle)
 - Sources: pass (2 primary GitHub, 1 primary research, 1 reputable news)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
