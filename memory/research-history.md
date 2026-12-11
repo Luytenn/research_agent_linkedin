@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: gh secure baseline and Dependabot alerts on inactive repos (folder output/2026-12-11-gh-secure-baseline/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: The GitHub Blog 2026-12-08 (Xavier René-Corail, GitHub Security Lab): gh secure free CLI extension, `gh extension install GitHubSecurityLab/gh-secure`, `gh secure --yes [--dry-run]`, admin on public repo, five settings (branch protection, PVR, secret scanning + push protection, Dependabot alerts/security updates, CodeQL), settings only, warns before legacy branch protection when rulesets exist, "a starting point, not a full security program"; CodeQL doesn't block merges unless configured, Dependabot PRs need review/deploy, rotate leaked keys; no adoption stats. README: flags, MIT, private repos undocumented. GitHub Changelog 2026-12-08: Dependabot alerts turned off on most repos with no activity in past year, archived not deleted, push restores, enforced security configuration and enterprise policy exempt, not GHES. Help Net Security 2026-12-09 secondary. Fact-checker: 14 claims supported; unsourced hook statistic removed.
 Sources:
 - https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/

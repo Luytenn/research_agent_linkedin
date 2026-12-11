@@ -27,3 +27,5 @@ Dropped/softened: first hook draft claimed "most public repos are missing at lea
 - Relevance: pass (software engineering automation, supply chain security)
 - Image quality: pass (1920x1080, headline and subtitle fit, checked visually; re-rendered once for accuracy)
 - Sources: pass (3 primary GitHub, 1 reputable security news)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
