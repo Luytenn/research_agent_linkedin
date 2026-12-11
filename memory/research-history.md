@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-10: Claude Code 2.1.345 auto mode ignores skill hook approvals (folder output/2026-12-10-auto-mode-skill-hooks/)
+Status: draft (image rendered locally)
+Key findings: changelog 2.1.345 (Dec 10): auto mode ignores approvals from hooks of skills, commands and agents; settings and plugin hooks can still approve. Hooks docs: PreToolUse allow skips prompt; deny>defer>ask>allow; project skill frontmatter hooks follow settings-file trust rule, run under -p in untrusted folders; project subagent hooks need trust dialog; /hooks labels sources. Permissions docs: deny/ask rules evaluated regardless of hook; exit 2 blocks over allow rules. Skills docs: allowed-tools applies in -p untrusted folders, classifier can block listed Bash in auto mode. Reference pages not yet updated for 2.1.345. Fact-checker: 14 claims, 4 partial fixed (opening narrowed, project settings caveat, plugin hooks.json).
+Sources:
+- https://code.claude.com/docs/en/changelog
+- https://code.claude.com/docs/en/hooks
+- https://code.claude.com/docs/en/permissions
+- https://code.claude.com/docs/en/skills
+- https://anthropic.com/engineering/claude-code-auto-mode (background)
+Output: output/2026-12-10-auto-mode-skill-hooks/
+
 ## 2026-12-10: Library keep rules vs Play's DEX optimization threshold (folder output/2026-12-10-r8-library-keep-rules/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Play Console requirements: from Feb 15, 2027 eligible apps/games must meet DEX code optimization thresholds. Vitals table: 25% minimum for optimization, obfuscation and shrinking; apps >10 MB DEX, games >50 MB; visibility impact from Feb 2027. Vitals DEX page (2026-12-01): r8.json from AGP 8.10 latest patch; older R8 overflows stats, heuristics fallback for obfuscation; android analyze <aab> matches vitals; R8 Configuration Analyzer scores rules before optimization; android analyze <aar> per library. Blog 2026-11-17 (Tate): R8 limited by library consumer rules; -keep public class com.google.android.gms.** supersedes narrower rules; codegen (Hilt), entry-point only, JNI rules, conditional rules for ad mediation adapters, ship consumer rules not docs, avoid keepnames, mapping to SDK Console; Jetpack Keep annotations alpha (androidx.annotation.keep 1.0.0-alpha01, 2026-10-12). Fact-checker: 22 claims, 3 partial reworded.
