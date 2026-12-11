@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-11: Android audio glasses, spoken notifications and permissions (folder output/2026-12-11-glasses-audio-notifications/)
+Status: draft (image rendered locally)
+Key findings: Android Developers Blog 2026-12-10: audio experiences for Google intelligent eyewear (Gentle Monster, Warby Parker, with Samsung; on sale Dec 10); Jetpack Projected drives glasses from phone app (1.0.0-alpha15, Nov 18); spoken notifications Beta need locked phone, non-ongoing, DEFAULT/HIGH/MAX (docs) vs high/max (blog), MessagingStyle parsed, >140 chars condensed, RemoteViews not bridged, per-app off unless Suggested, DND applies; glasses-specific runtime permissions (ProjectedActivityCompat.requestPermissions or requestPermissions with deviceId, dialog on phone); offline XR Museum Audio Tour sample; XR Emulator simulates hotwords and touchpad. Fact-checker: 27 claims, 0 contradicted, 4 wordings fixed.
+Sources:
+- https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today
+- https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/notifications/behavior
+- https://developer.android.com/develop/xr/jetpack-xr-sdk/request-hardware-permissions
+- https://developer.android.com/jetpack/androidx/releases/xr-projected
+- https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/
+Output: output/2026-12-11-glasses-audio-notifications/
+
 ## 2026-12-11: Kotlin Swift export goes Beta (folder output/2026-12-11-swift-export-beta/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: JetBrains blog 2026-12-09 (Petrova): Beta with Kotlin 2.5.0, "ready for real projects, including production apps"; try await + Swift task cancellation, flows as typed AsyncSequence, sealedType() exhaustive switch, enums as Swift enums, module per Gradle project, Swift subclassing/interfaces, Foundation/UIKit types, Xcode direct or Swift package. Limits: erased generics (Flow + read-only List/Set/Map keep types), generic subclass/interface crash, List implementers not arrays, enum implementing sealed interface fails, nested `Type`, SwiftPM import + package gen in 2.5.20. Migration guide: Gradle 8.14, AGP 8.8.2, Xcode 16 + sandboxing off, iOS/tvOS 18, macOS 15, watchOS 11 (build fails lower), no CocoaPods, export { swift {} }, remove SKIE, KMP-NativeCoroutines compat mode, StateFlow .value, mutable collections unsupported, both interops OK per Gradle module but never one Xcode target. Blog page blocked; verified via RSS. Fact-checker: 18 claims, StateFlow flagged but supported by migration guide.
