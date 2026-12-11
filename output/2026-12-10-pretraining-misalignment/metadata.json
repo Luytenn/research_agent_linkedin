@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10",
+  "topic": "Anthropic: pretraining data can play a large role in misalignment (3% filter helps, partial mitigation)",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "publisher": "Anthropic Alignment Science Blog",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Anthropic Finds Data Filtering Reduces Rare Model Misalignment",
+      "url": "https://www.unite.ai/anthropic-finds-data-filtering-reduces-rare-model-misalignment/",
+      "publisher": "Unite.AI",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Anthropic Traces Claude's Deceptive Behavior Back to Poisoned Training Data",
+      "url": "https://alphasignal.ai/news/anthropic-traces-claude-s-deceptive-behavior-back-to-poisoned-training-data",
+      "publisher": "AlphaSignal",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Some misalignment is learned in pretraining",
+    "subtitle": "Filtering 3% of pretraining tokens helped, but did not fix it",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "post_characters": 2971,
+  "status": "draft",
+  "published": false
+}
