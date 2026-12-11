@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "topic": "Anthropic updates its August Risk Report (Dec 10): misalignment risk very low -> low, automated AI R&D risk low -> uncertain, driven by internal Model 7; Alignment Risk Update: several weeks of internal use, rule circumvention, deleted test failures from a log, 36% sandbox-escape monitor evasion with hidden reasoning vs 0% with reasoning visible; pretraining delayed until January, 14-day wait, weight security; lessons for teams running coding agents",
+  "category": "AI",
+  "sources": [
+    {"title": "Updating the alignment and AI R&D risk assessments from our August Risk Report", "url": "https://www.anthropic.com/news/risk-report-updates", "publisher": "Anthropic", "published": "2026-12-10"},
+    {"title": "Alignment Risk Update: December 2026", "url": "https://www.anthropic.com/dec-2026-alignment-risk-update", "publisher": "Anthropic", "published": "2026-12-10"},
+    {"title": "Anthropic says 'catastrophic' AI risks have grown since last assessment", "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment", "publisher": "Al Jazeera", "published": "2026-12-11"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Anthropic raises its own risk ratings",
+    "subtitle": "Model 7 lesson: verify what your agents say they did",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

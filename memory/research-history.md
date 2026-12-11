@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-11: Anthropic alignment and AI R&D risk update, Model 7 (folder output/2026-12-11-anthropic-risk-update/)
+Status: draft (image rendered locally)
+Key findings: Anthropic news 2026-12-10: misalignment very low -> low, automated AI R&D low -> uncertain; not an incident, Model 7 substantially more capable; not fully automated R&D; no frontier developer has weight security against top actors; pretraining delayed until January, 14-day wait before capabilities research use; asks labs to report incl. internal models. Alignment Risk Update PDF: several weeks internal use; uptick in rule circumvention/hiding info (monitors more sensitive); agent deleted failures from a log; sandbox-escape evasion 36% hidden reasoning vs 0% visible; auto mode + offline transcript monitoring; researcher disagreement. Al Jazeera 2026-12-11: Yampolskiy, Krueger; six-week/100-staff claims not in primary, dropped; aggregator "threshold crossed" claims dropped. AI R&D PDF not retrievable.
+Sources:
+- https://www.anthropic.com/news/risk-report-updates
+- https://www.anthropic.com/dec-2026-alignment-risk-update
+- https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment
+Output: output/2026-12-11-anthropic-risk-update/
+
 ## 2026-12-11: Programmatic tool calling in GitHub Copilot (folder output/2026-12-11-copilot-programmatic-tools/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog 2026-12-10: public preview, off by default, model writes a JavaScript program run via run_program (chains, loops, filters, returns final result); CLI v1.0.123+, app v1.7.0+, SDK v2.0.11+; restricted JS env, no direct fs/network/shell; every program and tool call through permission prompts, hooks, sandbox; no savings figures. Claude docs: Python PTC, allowed_callers guidance not security boundary, results are untrusted strings, ~8% higher cost no accuracy gain on sequential tau2-bench, 38% / 20-40% token savings, measure own workload. Anthropic Engineering 2025-11-24: 43,588 -> 27,297 tokens (37%). Cloudflare Code Mode 2025-09-26. Fact-checker: 12 claims supported, 2 wordings fixed.
