@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-10",
+  "topic": "Decision models as agent tool-call guards (Latent Space, Dec 10): Gemini Decision 1 vs Jev 1.14 vs Clef; 99.7% with results shown, hard-tier misses 13.8%/43.1%/20.7%, repeatability, cost; own your threshold",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "publisher": "Latent Space",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "decision-models-review",
+      "url": "https://github.com/Katawwr/decision-models-review/",
+      "publisher": "GitHub (Katawwr)",
+      "published": ""
+    },
+    {
+      "title": "Getting started with Discriminative models (Jev/Gemini Decisions)",
+      "url": "https://codelabs.developers.google.com/codelabs/discriminative-models",
+      "publisher": "Google Codelabs",
+      "published": ""
+    },
+    {
+      "title": "Introducing Clef: our open-source decision models, and new RL fine-tuning platform",
+      "url": "https://blog.cloudflare.com/clef-decision-models",
+      "publisher": "Cloudflare",
+      "published": "2026-10-01"
+    },
+    {
+      "title": "Google built an AI model that can't write a sentence, and that's the point",
+      "url": "https://thenewstack.io/google-gemini-decisions-api/?p=22843512",
+      "publisher": "The New Stack",
+      "published": "2026-11-12"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "99.7% accurate, 43% of hard attacks missed",
+    "subtitle": "Test agent tool-call guards on your own threshold",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

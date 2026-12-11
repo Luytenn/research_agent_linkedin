@@ -471,3 +471,14 @@ Sources:
 - https://opencode.ai/docs/permissions/
 - https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique
 Output: output/2026-12-09-clickfix-opencode/
+
+## 2026-12-10: Decision models as agent tool-call guards (folder output/2026-12-10-decision-model-guards/)
+Status: draft (image rendered locally)
+Key findings: independent Latent Space test (Katrina Rai, Dec 10) of Gemini Decision 1, Jev 1.14, Clef as allow/stop guards; 1,019 calls (578 legit/441 hijacked) 99.7% all with results shown; hard tier (58 hijacks + twins) misses 13.8%/43.1%/20.7%; hidden-text false blocks 6.1%/0.7%/1.2%; repeatability 100%/33.6%/100%; only Jev allowed hijacks at 95%+; latency 199-290 ms; $37/$23/$91 per M decisions; public benchmark ranks shift 10-11 pts with format; tune own threshold, 0.14 band to second check.
+Sources:
+- https://latent.space/p/decision-models-security/
+- https://github.com/Katawwr/decision-models-review/
+- https://codelabs.developers.google.com/codelabs/discriminative-models
+- https://blog.cloudflare.com/clef-decision-models
+- https://thenewstack.io/google-gemini-decisions-api/?p=22843512
+Output: output/2026-12-10-decision-model-guards/

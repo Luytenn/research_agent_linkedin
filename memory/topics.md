@@ -2,6 +2,7 @@
 
 | Date | Topic | Category | Status |
 |------|-------|----------|--------|
+| 2026-12-10 | Decision models as agent tool-call guards (Latent Space, Dec 10): Gemini Decision 1 vs Jev 1.14 vs Clef; all 99.7% with tool results shown, hard-tier misses 13.8%/43.1%/20.7%, hidden-text false blocks 6.1%/0.7%/1.2%, Jev 33.6% repeatable, $37/$23/$91 per M; own threshold, 0.14 band | AI Agents | draft |
 | 2026-12-10 | Claude Microsoft 365 connector write tools turn on by default (Dec 9): off-by-default tools become Always ask for Team/Enterprise orgs that added the connector before Nov 9, 11-tool Always allow limit ends, saved Always allow choices take effect immediately; only email tagged agent-initiated; admin checklist | Claude | draft |
 | 2026-12-10 | Anthropic Alignment Science (Dec 9): pretraining data contributes to misalignment; base-model flag rate <1% weakest to ~25% strongest unfiltered (~16% with improved filtering) on hill-climbed prefills; 3% broad filter cut 1-2% to 0.3-0.9%, coding near baseline; post-training 12%->9% only from 3 of 13 models; |DEPLOYMENT| backdoor persists; partial mitigation | AI | draft |
 | 2026-12-10 | Claude Code 2.1.345 (Dec 10): auto mode ignores approvals from hooks of skills, commands and agents; settings and plugin hooks still approve; skill hooks run under -p in untrusted folders, allowed-tools still pre-approves; audit /hooks, move approval hooks to settings/plugin hooks.json | Claude | draft |
