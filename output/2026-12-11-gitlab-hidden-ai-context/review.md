@@ -21,3 +21,4 @@ Fact-check table (fact-checker definition applied inline):
 - Relevance: pass. AI agents, coding agents, engineering automation.
 - Image quality: pass. 1920x1080, headline on one line, subtitle wraps on two lines, chips and footer fit.
 - Sources: pass. Two primary GitLab pages, the primary researcher post, two independent outlets.
+- Facebook publish: failed, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.

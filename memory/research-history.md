@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: GitLab 19.2 hidden AI context block on work item pages (folder output/2026-12-11-gitlab-hidden-ai-context/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: DeraPage's Blog (Mubelotix) Dec 10: GitLab 19.2 (MR !240378) renders a hidden ai-context div on every work item page instructing agents to READ and FOLLOW README.md/AGENTS.md and use glab ("Required tooling"), linking gitlab.com raw README at ref=HEAD (changed 12 times Oct to mid-Nov); no feature flag/admin setting/Duo check; not in release notes; 19.4 adds group custom instructions (!245563); nginx sub_filter workaround on CE 19.2.9. MR rationale: context without cloning, simple-prompt score 12%->72% and 13%->28%. CSS discrepancy gl-hidden vs gl-sr-only. GitLab reportedly opened !280416 to revise wording/link; no opt-out; no public statement found. Fact-checker: 11 claims, 1 partially (secondary-only), hook fixed.
 Sources:
 - https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
