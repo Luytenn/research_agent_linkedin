@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "topic": "Gemini Transcribe 1 and Gemini Transcribe Live 1 (Google, Dec 10): batch up to 8 h with word timestamps and up to 8 speakers under 15 min; live 10-min sessions, 16/8 kHz PCM, no diarization/timestamps (400); 1,000 vocab terms; 88/93 languages; vendor WER 2.2%/2.6%; est. $0.19/$0.38 per hour paid; free-tier audio used to improve products; Copes independent test",
+  "category": "AI",
+  "sources": [
+    {"title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/", "publisher": "Google", "published": "2026-12-10"},
+    {"title": "Live transcription with Gemini Live API", "url": "https://aistudio.google.com/docs/live-api/live-transcribe", "publisher": "Google AI Studio docs", "published": ""},
+    {"title": "Pricing", "url": "https://aistudio.google.com/docs/pricing", "publisher": "Google AI Studio docs", "published": ""},
+    {"title": "Testing Gemini Transcribe 1 and Gemini Transcribe Live 1 on real recordings", "url": "https://flaviocopes.com/gemini-transcribe/", "publisher": "Flavio Copes", "published": "2026-12-11"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Two models, two sets of limits",
+    "subtitle": "Gemini Transcribe 1 and Live 1: speaker labels stop at 15 minutes, live sessions at 10",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

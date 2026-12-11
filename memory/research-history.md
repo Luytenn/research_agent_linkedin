@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: Gemini Transcribe 1 and Gemini Transcribe Live 1 (folder output/2026-12-11-gemini-transcribe-models/)
+Status: draft (image rendered locally)
+Key findings: Google blog Dec 10: Live 1 streaming (88 languages, 8 kHz calls), Transcribe 1 batch (93 languages, up to 8 h, word timestamps, up to 8 speakers under 15 min, ~30% faster than 3.5 Transcribe); 1,000 vocab terms; vendor WER 2.2% (Transcribe 1, non-streaming) and 2.6% (Live 1, streaming) on Artificial Analysis, Live 1 #1 streaming on Voice Arena. AI Studio docs: live sessions 10 min, PCM 16/8 kHz, diarization/timestamps on Live return 400. Pricing: ~$0.19/h and ~$0.38/h estimated; free-tier data used to improve products. Copes Dec 11: small independent test confirms gains (0.95 vs 2.18 podcast, 1.10 vs 4.41 noisy phone), SMART incompatible with speaker labels/timestamps. Fact-checker: 20 claims, 1 partial fixed (hook "one request").
+Sources:
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- https://aistudio.google.com/docs/live-api/live-transcribe
+- https://aistudio.google.com/docs/pricing
+- https://flaviocopes.com/gemini-transcribe/
+Output: output/2026-12-11-gemini-transcribe-models/
+
 ## 2026-12-11: Google AI Ultra plan in third-party coding agents (folder output/2026-12-11-gemini-ultra-coding-agents/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google blog Dec 9: 30-day pilot to Jan 9, 2027, seven agents, separate monthly allowance not affecting Antigravity/Gemini app/AI Studio, four models, inference-only (no Gmail/Drive/Chat/chats/Billing/API keys), API key after allowance, personal Gmail Ultra subscribers and family managers only, paid API key for work code, Antigravity login reuse against ToS. 9to5Google: Ultra 5x $99.99, 20x $199.99. TestingCatalog: 7-day renewal, unsupported grounding/Deep Research/File Search/image/speech, "small monthly bucket", unpaid-services data terms per AI Studio docs. AI Studio guide unreadable. Fact-checker: 14 claims, 1 partial fixed, 9to5Google headline corrected.
