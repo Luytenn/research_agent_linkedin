@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-10 | Claude Microsoft 365 write tools on by default (Always ask) | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Some misalignment is learned in pretraining (Anthropic, 3% filter) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Claude Code 2.1.345: auto mode ignores skill hook approvals | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-10 | Library keep rules vs Play's DEX optimization threshold (R8) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "topic": "Claude Microsoft 365 connector write tools turn on by default (Dec 9) as Always ask for Team/Enterprise orgs that added it before Nov 9; 11-tool Always allow limit ends; saved Always allow choices take effect immediately",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Microsoft 365 connector write tools turning on by default",
+      "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+      "publisher": "Anthropic (Claude changelog)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Set up the Microsoft 365 connector",
+      "url": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector",
+      "publisher": "Claude Help Center",
+      "published": ""
+    },
+    {
+      "title": "Microsoft 365 connector security guide",
+      "url": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+      "publisher": "Claude Help Center",
+      "published": ""
+    },
+    {
+      "title": "Claude Microsoft 365 Connector Enables Write Tools by Default: Admins Should Review Approval Settings",
+      "url": "https://windowsforum.com/news/claude-microsoft-365-connector-enables-write-tools-by-default-admins-should-review-approval-settings.456141/",
+      "publisher": "WindowsForum",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Old \"Always allow\" meets new write tools",
+    "subtitle": "Claude's Microsoft 365 write tools roll out as Always ask",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

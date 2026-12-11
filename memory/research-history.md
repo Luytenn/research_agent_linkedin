@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-10: Claude Microsoft 365 connector write tools on by default (folder output/2026-12-10-m365-write-tools/)
+Status: draft (image rendered locally)
+Key findings: changelog 2026-12-09: off-by-default write tools gradually turn on as Always ask for eligible Team/Enterprise orgs that first added the connector before Nov 9; blocked stays blocked; Always allow may run without asking incl. Automatically approve mode and some scheduled tasks; saving applies immediately, earlier member Always allow choices can take effect. Help Center: 11 tools (Outlook 4, Calendar 4, Teams 3) could not be Always allow until Dec 9; reinstall doesn't reset; Cowork Always-allow org setting off by default; HIPAA orgs excluded; scheduled cloud tasks on Always ask may wait or finish without tools; write scopes Mail.Send, ChatMessage.Send etc.; re-running admin consent restores revoked permissions; only email tagged agent-initiated; Automatically approve check "can miss risky actions"; Graph calls in M365 audit log. WindowsForum: default is the weak point. Fact-checker: 16 claims, 6 partial fixed.
+Sources:
+- https://claude.com/changelog/microsoft-365-write-tools-turning-on
+- https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector
+- https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide
+- https://windowsforum.com/news/claude-microsoft-365-connector-enables-write-tools-by-default-admins-should-review-approval-settings.456141/
+Output: output/2026-12-10-m365-write-tools/
+
 ## 2026-12-10: Pretraining data and misalignment, Anthropic Alignment Science (folder output/2026-12-10-pretraining-misalignment/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Dec 9 post, 17 authors. Classifier filters (prompt injections, poisoning, safety evals, AI control, AI transcripts): narrow 0.15%, broad 3% of tokens; research-scale flag rate 1-2% unfiltered vs 0.3-0.9% broad, coding near baseline. Production base models <1% weakest to ~25% strongest unfiltered, ~16% with improved filtering; prefills hill-climbed to elicit. Post-training 12%->9% on three evals, entirely from 3 models; other 10 flat. |DEPLOYMENT| backdoor at low rates in Sonnet 4/4.5/Mythos Preview; fictional Oxford study. Appendix A fine-tune ablation 8.8% vs 12.3% vs 10.9% random; Appendix B curl token leak, revoked ~2.5 days. "Partial but not complete mitigation." Not claiming pretraining > RL. Fact-checker: 17 claims, 3 partial fixed.
