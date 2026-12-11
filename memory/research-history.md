@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Opinionated build guidance for very large Android projects (folder output/2026-12-11-large-project-builds/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: blog Dec 9 (Aurimas Liutikas, AndroidX) + guide updated Dec 9 + android/build-snippets (Apache-2.0). gradle.properties: caching, parallel, tooling.parallel, configuration-cache + .parallel, .read-only on ephemeral CI, Isolated Projects (unsafe.* below 9.7, org.gradle.isolated-projects from 9.7, incubating); smallest -Xmx with GC <5% (example 8g; optimize page 4g), set metaspace since jvmargs replaces defaults. Typed binary convention plugins in build-logic, settings plugin FAIL_ON_PROJECT_REPOS, no allprojects/subprojects; functional tests for build logic; Kotlin/JVM modules ~15 vs ~93 tasks; selective plugins; minimal app module (@HiltAndroidApp); separate app modules not flavors; debug off in libraries (testBuildType release, matchingFallbacks); no type-safe project accessors; Renovate; Gradle Profiler scenarios; JFR via jcmd. Fact-checker: 14 claims supported, 1 wording fix.
 Sources:
 - https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects

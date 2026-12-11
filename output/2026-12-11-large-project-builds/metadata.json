@@ -3,11 +3,36 @@
   "topic": "Google's opinionated build guidance for very large Android projects (Dec 9): JVM modules (15 vs 93 tasks), no product flavors, no debug type in libraries, minimal app module, binary convention plugins, Isolated Projects, heap under 5% GC, Gradle Profiler and JFR",
   "category": "Android",
   "sources": [
-    {"title": "Opinionated Build Guidance for Large Projects", "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects", "publisher": "Android Developers Blog", "published": "2026-12-09"},
-    {"title": "Best practices for very large projects", "url": "https://developer.android.com/build/large-projects", "publisher": "Android Developers", "published": "2026-12-09"},
-    {"title": "Optimize your build speed", "url": "https://developer.android.com/build/optimize-your-build", "publisher": "Android Developers", "published": "2026-12-08"},
-    {"title": "Isolated Projects", "url": "https://docs.gradle.org/current/userguide/isolated_projects.html", "publisher": "Gradle", "published": ""},
-    {"title": "android/build-snippets", "url": "https://github.com/android/build-snippets", "publisher": "GitHub (Google)", "published": ""}
+    {
+      "title": "Opinionated Build Guidance for Large Projects",
+      "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Best practices for very large projects",
+      "url": "https://developer.android.com/build/large-projects",
+      "publisher": "Android Developers",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Optimize your build speed",
+      "url": "https://developer.android.com/build/optimize-your-build",
+      "publisher": "Android Developers",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Isolated Projects",
+      "url": "https://docs.gradle.org/current/userguide/isolated_projects.html",
+      "publisher": "Gradle",
+      "published": ""
+    },
+    {
+      "title": "android/build-snippets",
+      "url": "https://github.com/android/build-snippets",
+      "publisher": "GitHub (Google)",
+      "published": ""
+    }
   ],
   "image": {
     "status": "generated",
@@ -25,5 +50,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-11T05:19:46Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
