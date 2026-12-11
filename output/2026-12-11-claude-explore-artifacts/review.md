@@ -26,3 +26,5 @@ Dropped/softened: connector carry-over to copies is not documented, so the post 
 - Relevance: pass (Claude, internal AI-built tools governance)
 - Image quality: pass (1920x1080, checked visually, text fits)
 - Sources: pass (3 primary Anthropic sources, 1 secondary news, 1 cross-check)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
