@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: gh secure baseline and Dependabot alerts on inactive repos (folder output/2026-12-11-gh-secure-baseline/)
+Status: draft (image rendered locally)
+Key findings: The GitHub Blog 2026-12-08 (Xavier René-Corail, GitHub Security Lab): gh secure free CLI extension, `gh extension install GitHubSecurityLab/gh-secure`, `gh secure --yes [--dry-run]`, admin on public repo, five settings (branch protection, PVR, secret scanning + push protection, Dependabot alerts/security updates, CodeQL), settings only, warns before legacy branch protection when rulesets exist, "a starting point, not a full security program"; CodeQL doesn't block merges unless configured, Dependabot PRs need review/deploy, rotate leaked keys; no adoption stats. README: flags, MIT, private repos undocumented. GitHub Changelog 2026-12-08: Dependabot alerts turned off on most repos with no activity in past year, archived not deleted, push restores, enforced security configuration and enterprise policy exempt, not GHES. Help Net Security 2026-12-09 secondary. Fact-checker: 14 claims supported; unsourced hook statistic removed.
+Sources:
+- https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/
+- https://github.com/GitHubSecurityLab/gh-secure
+- https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/
+- https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/
+Output: output/2026-12-11-gh-secure-baseline/
+
 ## 2026-12-11: Secret scanning for GitHub Actions workflow logs GA (folder output/2026-12-11-actions-log-secret-scanning/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog 2026-12-08 GA (preview 2026-11-09): scans completed-run logs for provider patterns, location:actions-logs filter, GHEC with Secret Protection/GHAS, enterprise policy off by default, no backfill, no generic/custom/AI-detected secrets, private/internal capped at 10 alerts per secret type per workflow (closed count), alerts don't remove credentials, masked values don't alert. Wiz Research 2026-10-25 Gheist: >13,500 branches, >850 accounts, base32-encoded secrets printed to own log (masking only verbatim), log downloaded via API then run deleted, approval hold protected public repos only; rotate everything, harden environments/OIDC/tokens/runners. eWEEK 2026-12-08: GitHub doesn't say scanner catches encoded secrets; empty alert list is not proof. Fact-checker: 12 claims supported; hook and image subtitle softened to avoid inference.

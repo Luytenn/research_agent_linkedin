@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "topic": "gh secure (GitHub Security Lab, Dec 8): free CLI extension sets five repo security settings (branch protection, private vulnerability reporting, secret scanning + push protection, Dependabot, CodeQL) with --dry-run; limits; same day Dependabot alerts pause on repos inactive for a year",
+  "category": "Automation",
+  "sources": [
+    {"title": "Secure your repository in two minutes with gh secure", "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/", "publisher": "The GitHub Blog", "published": "2026-12-08"},
+    {"title": "GitHubSecurityLab/gh-secure README", "url": "https://github.com/GitHubSecurityLab/gh-secure", "publisher": "GitHub Security Lab", "published": ""},
+    {"title": "Dependabot alerts now pause on inactive repositories", "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/", "publisher": "GitHub Changelog", "published": "2026-12-08"},
+    {"title": "GitHub repository security gaps close in one pass with gh secure", "url": "https://www.helpnetsecurity.com/2026/12/09/gh-secure-github-repository-security/", "publisher": "Help Net Security", "published": "2026-12-09"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Secure the repo you forgot", "subtitle": "gh secure sets 5 defaults. Dormant repos now pause Dependabot alerts.", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}
