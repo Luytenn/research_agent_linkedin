@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-11: Programmatic tool calling reaches GitHub Copilot (folder output/2026-12-11-copilot-programmatic-tools/)
+Status: draft (image rendered locally)
+Key findings: GitHub Changelog Dec 10: public preview, opt-in, Copilot CLI (v1.0.123+, /settings programmaticToolCalling on), app (v1.7.0+, Settings > Experimental), SDK (v2.0.11+, tools.programmaticToolCalling.enabled); model writes JavaScript run via run_program, restricted environment, each program and nested call still hits permission prompts, hooks and sandbox; all plans, Business/Enterprise follow org policy. Claude docs (stable): allowed_callers code_execution_20260120, async Python functions, caller field; BrowseComp/DeepSearchQA +11% with 24% fewer input tokens; ~38% fewer billed input tokens on 75-tool PM benchmark; 20-40% typical at 10-49 tools; tau2-bench unchanged scores ~8% more cost; allowed_callers not a security boundary; ~4 min pending-call timeout; not ZDR-eligible. OpenAI docs: JavaScript in fresh isolated V8, per-call argument/permission checks, direct calling for writes and approvals. Fact-check: 14 claims supported, 1 opinion labelled.
+Sources:
+- https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
+- https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling
+- https://developers.openai.com/api/docs/guides/programmatic-tool-calling
+Output: output/2026-12-11-copilot-programmatic-tools/
+
 ## 2026-12-11: GitLab 19.2 hidden AI context block on work item pages (folder output/2026-12-11-gitlab-hidden-ai-context/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: DeraPage's Blog (Mubelotix) Dec 10: GitLab 19.2 (MR !240378) renders a hidden ai-context div on every work item page instructing agents to READ and FOLLOW README.md/AGENTS.md and use glab ("Required tooling"), linking gitlab.com raw README at ref=HEAD (changed 12 times Oct to mid-Nov); no feature flag/admin setting/Duo check; not in release notes; 19.4 adds group custom instructions (!245563); nginx sub_filter workaround on CE 19.2.9. MR rationale: context without cloning, simple-prompt score 12%->72% and 13%->28%. CSS discrepancy gl-hidden vs gl-sr-only. GitLab reportedly opened !280416 to revise wording/link; no opt-out; no public statement found. Fact-checker: 11 claims, 1 partially (secondary-only), hook fixed.

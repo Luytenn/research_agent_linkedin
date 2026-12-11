@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "topic": "Programmatic tool calling reaches GitHub Copilot: when tool calls as code save tokens and when they cost more",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Programmatic tool calling",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling",
+      "publisher": "Claude Platform Docs (Anthropic)",
+      "published": ""
+    },
+    {
+      "title": "Programmatic tool calling",
+      "url": "https://developers.openai.com/api/docs/guides/programmatic-tool-calling",
+      "publisher": "OpenAI API Docs",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Tool calls as code",
+    "subtitle": "Copilot adds programmatic tool calling. Measure before you switch it on",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
