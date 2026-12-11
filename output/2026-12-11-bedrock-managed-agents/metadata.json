@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-11",
+  "topic": "Claude Managed Agents for Amazon Bedrock preview (Dec 1): tools in your AWS account, sessions/memory in AWS service account not shared with Anthropic; no per-user isolation within a project, shared mounted storage, IAM role identity (JWT private preview), no vaults/Files/Skills/web tools/budgets, CloudTrail data events not yet, traces per project, no audit rights until GA",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "publisher": "AWS What's New",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock: limitations",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-limitations.html",
+      "publisher": "Amazon Bedrock User Guide",
+      "published": ""
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock: security",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-security.html",
+      "publisher": "Amazon Bedrock User Guide",
+      "published": ""
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock: observability",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-observability.html",
+      "publisher": "Amazon Bedrock User Guide",
+      "published": ""
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "publisher": "Claude (Anthropic)",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Claude Managed Agents Come to Amazon Bedrock: What Stays in Your AWS Account?",
+      "url": "https://www.techrepublic.com/article/news-claude-managed-agents-amazon-bedrock/",
+      "publisher": "TechRepublic",
+      "published": "2026-12-03"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "On Bedrock, the project is the boundary",
+    "subtitle": "Claude Managed Agents preview: tools run in your account, no per-user isolation in a project",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

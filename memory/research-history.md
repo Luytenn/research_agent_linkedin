@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-11: Claude Managed Agents for Amazon Bedrock preview (folder output/2026-12-11-bedrock-managed-agents/)
+Status: draft (image rendered locally)
+Key findings: AWS What's New 2026-12-01: preview, 14 Regions, no additional charge. Bedrock docs Limitations: Regions listed; tools in AgentCore Runtime or own tool runner; no web_fetch/web_search, MCP only via AgentCore Gateway, no Skills/Files API, no vaults, budgets refused; user isolation none within a project; mounted storage visible to every session; JWT on-behalf-of private preview; no audit rights until GA; IAM action names may change; creates not idempotent. Security: session data in AWS service account, not shared with Anthropic, deleting session leaves tool-written files; three roles, no IAM/network write for tool runner. Observability: management events by default, data events not yet; tool calls as CloudWatch trace spans, Transaction Search + delivery per project. Claude article 2026-12-02 and TechRepublic 2026-12-03 cross-check. Fact-checker: 13 claims supported.
+Sources:
+- https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/
+- https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-limitations.html
+- https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-security.html
+- https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-observability.html
+- https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
+Output: output/2026-12-11-bedrock-managed-agents/
+
 ## 2026-12-11: Claude Explore beta, shared artifacts become discoverable (folder output/2026-12-11-claude-explore-artifacts/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Claude Blog 2026-12-09: Explore beta web/desktop; Team on by default, Enterprise off until Owner enables; not HIPAA-ready; public page no login, not EU/UK; Ultra public profiles; copies of company artifacts may include files and saved data; "We haven't verified everything these artifacts do"; Klaviyo >7,000 artifacts. Help Center 18944548: Team starts "All artifacts"; feature limits 15 (Enterprise 15/group, 45 total); creator "isn't asked or notified when it's featured"; users only see what they could already open; Compliance API records views, copies, sharing, featuring, settings; turning off deletes nothing. Help Center 18944521: Show on Explore needs org-wide or link sharing; comments not copied; connector carry-over unstated; "Anthropic doesn't verify them". 9to5Mac confirms. Fact-checker: 13 claims supported.

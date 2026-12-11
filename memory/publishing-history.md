@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-11 | On Bedrock, the project is the boundary: Claude Managed Agents preview | draft | | |
 | 2026-12-11 | Shared now means findable: Claude Explore and org-shared artifacts | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Route the easy work: Databricks Smart Router for coding agents (82% frontier vs 12% needed) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Secure the repo you forgot: gh secure baseline and Dependabot alerts pausing on dormant repos | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
