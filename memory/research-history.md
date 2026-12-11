@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Claude Microsoft 365 connector write tools on by default (folder output/2026-12-10-m365-write-tools/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: changelog 2026-12-09: off-by-default write tools gradually turn on as Always ask for eligible Team/Enterprise orgs that first added the connector before Nov 9; blocked stays blocked; Always allow may run without asking incl. Automatically approve mode and some scheduled tasks; saving applies immediately, earlier member Always allow choices can take effect. Help Center: 11 tools (Outlook 4, Calendar 4, Teams 3) could not be Always allow until Dec 9; reinstall doesn't reset; Cowork Always-allow org setting off by default; HIPAA orgs excluded; scheduled cloud tasks on Always ask may wait or finish without tools; write scopes Mail.Send, ChatMessage.Send etc.; re-running admin consent restores revoked permissions; only email tagged agent-initiated; Automatically approve check "can miss risky actions"; Graph calls in M365 audit log. WindowsForum: default is the weak point. Fact-checker: 16 claims, 6 partial fixed.
 Sources:
 - https://claude.com/changelog/microsoft-365-write-tools-turning-on
