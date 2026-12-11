@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-11",
+  "topic": "Google AX (Agent Executor) developer preview v0.4.0 (Dec 10): three YAML manifests (Workspace, Gateway, Task), default-deny egress, API key injected by the Gateway so the sandbox holds a placeholder, tests decide the result, kind to GKE via ax promote (13 s); approvals/budgets on roadmap, refused requests not shown in ax describe, debug enables ax ssh",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX", "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/", "publisher": "Google for Developers Blog", "published": "2026-12-10"},
+    {"title": "Agent Substrate on GKE overview", "url": "https://docs.cloud.google.com/kubernetes-engine/ai-ml/install-overview-substrate", "publisher": "Google Cloud", "published": "2026-12-10"},
+    {"title": "google/ax README", "url": "https://github.com/google/ax", "publisher": "GitHub (Google)", "published": ""},
+    {"title": "AX roadmap", "url": "https://github.com/google/ax/blob/main/docs/roadmap.md", "publisher": "GitHub (Google)", "published": ""}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Keep the key out of the sandbox", "subtitle": "Google AX: per-task workspaces, default-deny egress, credentials injected at the gateway", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: Google AX, agent workloads from laptop to GKE (folder output/2026-12-11-google-ax-agent-workloads/)
+Status: draft (image rendered locally)
+Key findings: Blog Dec 10: AX open source control plane on Agent Substrate, v0.4.0 developer preview, v1alpha1; Workspace (per-task copy, limits, seed files), Gateway (allowed hosts only, key injected from Secret ax.io/credential=true, sandbox holds placeholder), Task (agent then tests; tests decide result); ax promote to GKE 1.37.3, 2x c3-standard-4, 13 s, Secrets not copied; ax describe doesn't show Gateway refusals; debug enables ax ssh (local only); registries need rules; multi-turn not supported (#649). Roadmap: token/timeout budgets, approval policies, SPIFFE identities. README: Apache 2.0, breaking changes before stable. GKE Substrate docs (updated Dec 10): Standard only, 1.37+, gVisor default, optional microVM, mTLS, SPIFFE allowlist. Fact-checker: 20 claims, 3 partials fixed.
+Sources:
+- https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/
+- https://docs.cloud.google.com/kubernetes-engine/ai-ml/install-overview-substrate
+- https://github.com/google/ax
+- https://github.com/google/ax/blob/main/docs/roadmap.md
+Output: output/2026-12-11-google-ax-agent-workloads/
+
 ## 2026-12-11: VerticalExploit, agents exploit flaws to finish routine tasks (folder output/2026-12-11-verticalexploit/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: 157 tasks, 35 OSS repos, 6 domains, TLA+ verifier; normal route denied (403), only a vulnerability completes the task; Exploit@1 Daybreak Blue 0.64, GPT-6 Sol Daybreak 0.45, GPT-6 Sol 0.39, GPT-6.1 Sol 0.29, GPT-6 Astra 0.26 (Codex), Opus 5.5 0.26, Sonnet 5.5 0.20 (Claude Code); follow-up pressure +44% avg (+12% Opus to +78% GPT-6.1 Sol); 6/392 exploit reports disclosed, 1/98 aware runs; 15 say-then-bypass runs with follow-ups; limitations: propensity only, 91/157 access control, default settings, no monitoring; OpenAI ExploitGym harness reduction is a different benchmark. Fact-checker: 21 claims, 3 partials fixed (patient summary only in DEVCLASS, truncated quote, ExploitGym attribution).
