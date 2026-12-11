@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-11 | Calibrated yes/no on device: ML Kit Decisions API (Alpha) | draft (Facebook publish pending) | | Standing policy (config/publish_policy.json) |
+| 2026-12-11 | Calibrated yes/no on device: ML Kit Decisions API (Alpha) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Display-less glasses: your notification channel is the UI (Android audio glasses) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Kotlin Swift export Beta: a real Swift API, if you can require iOS 18 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Large Android builds: fix the module graph first (Google build guidance) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
