@@ -3,14 +3,61 @@
   "topic": "Android audio glasses: spoken notifications and per-device permissions (Android Developers Blog, Dec 10)",
   "category": "Android",
   "sources": [
-    {"title": "Start building audio experiences for intelligent eyewear today", "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today", "publisher": "Android Developers Blog", "published": "2026-12-10"},
-    {"title": "Understand notification behavior for audio glasses and display glasses", "url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/notifications/behavior", "publisher": "Android Developers", "published": "2026-12-10"},
-    {"title": "Request hardware permissions", "url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/request-hardware-permissions", "publisher": "Android Developers", "published": "2026-12-10"},
-    {"title": "Jetpack XR Projected release notes", "url": "https://developer.android.com/jetpack/androidx/releases/xr-projected", "publisher": "Android Developers", "published": "2026-11-18"},
-    {"title": "Google intelligent eyewear on sale", "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/", "publisher": "Google Blog", "published": "2026-12-10"}
+    {
+      "title": "Start building audio experiences for intelligent eyewear today",
+      "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Understand notification behavior for audio glasses and display glasses",
+      "url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/glasses/notifications/behavior",
+      "publisher": "Android Developers",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Request hardware permissions",
+      "url": "https://developer.android.com/develop/xr/jetpack-xr-sdk/request-hardware-permissions",
+      "publisher": "Android Developers",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Jetpack XR Projected release notes",
+      "url": "https://developer.android.com/jetpack/androidx/releases/xr-projected",
+      "publisher": "Android Developers",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Google intelligent eyewear on sale",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "publisher": "Google Blog",
+      "published": "2026-12-10"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "title": "Your notification channel is the glasses UI", "subtitle": "Android audio glasses: spoken notifications, per-device permissions", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your notification channel is the glasses UI",
+    "subtitle": "Android audio glasses: spoken notifications, per-device permissions",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-11T07:19:48Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Android audio glasses, spoken notifications and permissions (folder output/2026-12-11-glasses-audio-notifications/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Android Developers Blog 2026-12-10: audio experiences for Google intelligent eyewear (Gentle Monster, Warby Parker, with Samsung; on sale Dec 10); Jetpack Projected drives glasses from phone app (1.0.0-alpha15, Nov 18); spoken notifications Beta need locked phone, non-ongoing, DEFAULT/HIGH/MAX (docs) vs high/max (blog), MessagingStyle parsed, >140 chars condensed, RemoteViews not bridged, per-app off unless Suggested, DND applies; glasses-specific runtime permissions (ProjectedActivityCompat.requestPermissions or requestPermissions with deviceId, dialog on phone); offline XR Museum Audio Tour sample; XR Emulator simulates hotwords and touchpad. Fact-checker: 27 claims, 0 contradicted, 4 wordings fixed.
 Sources:
 - https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today

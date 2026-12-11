@@ -6,3 +6,4 @@
 - Relevance: pass. Android/Kotlin developer audience.
 - Image quality: pass. 1920x1080 local Pillow render; headline 2 lines, subtitle 2 lines, 4 of 5 chips shown (renderer fits by width), footer visible, no overlap with motif.
 - Sources: pass. Official blog, two official docs pages updated Dec 10, official release notes, Google Blog.
+- Facebook publish: failed (exit 1, OAuthException 190/463, Page token expired 2026-12-08 16:00 PST); not retried.
