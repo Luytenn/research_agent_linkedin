@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Kotlin Swift export goes Beta (folder output/2026-12-11-swift-export-beta/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: JetBrains blog 2026-12-09 (Petrova): Beta with Kotlin 2.5.0, "ready for real projects, including production apps"; try await + Swift task cancellation, flows as typed AsyncSequence, sealedType() exhaustive switch, enums as Swift enums, module per Gradle project, Swift subclassing/interfaces, Foundation/UIKit types, Xcode direct or Swift package. Limits: erased generics (Flow + read-only List/Set/Map keep types), generic subclass/interface crash, List implementers not arrays, enum implementing sealed interface fails, nested `Type`, SwiftPM import + package gen in 2.5.20. Migration guide: Gradle 8.14, AGP 8.8.2, Xcode 16 + sandboxing off, iOS/tvOS 18, macOS 15, watchOS 11 (build fails lower), no CocoaPods, export { swift {} }, remove SKIE, KMP-NativeCoroutines compat mode, StateFlow .value, mutable collections unsupported, both interops OK per Gradle module but never one Xcode target. Blog page blocked; verified via RSS. Fact-checker: 18 claims, StateFlow flagged but supported by migration guide.
 Sources:
 - https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/
