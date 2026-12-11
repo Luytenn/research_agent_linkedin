@@ -12,3 +12,5 @@ Limitation: Google's user guide (aistudio.google.com) could not be fetched, so d
 - Relevance: pass (AI coding agents, Gemini, developer tooling governance)
 - Image quality: pass (1920x1080, checked visually, text fits)
 - Sources: pass (primary Google post plus three secondary)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

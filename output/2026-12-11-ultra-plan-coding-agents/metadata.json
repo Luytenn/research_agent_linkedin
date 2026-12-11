@@ -3,13 +3,55 @@
   "topic": "Google AI Ultra plan in seven third-party coding agents (pilot Dec 9 to Jan 9, 2027): inference-only OAuth scope, but Unpaid Services data terms per the user guide; shared unpublished quota, 7-day reconnect, listed apps only",
   "category": "AI Agents",
   "sources": [
-    {"title": "Try your Google AI Ultra plan in eligible coding agents", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/", "publisher": "Google", "published": "2026-12-09"},
-    {"title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents", "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/", "publisher": "9to5Google", "published": "2026-12-09"},
-    {"title": "Google AI Ultra now works in seven coding agents. The user guide draws a narrower line on who, what, and which code", "url": "https://dev.to/zealot2002/google-ai-ultra-now-works-in-seven-coding-agents-the-user-guide-draws-a-narrower-line-on-who-553l", "publisher": "DEV Community", "published": "2026-12-10"},
-    {"title": "Google AI Ultra in OpenCode, Pi & Hermes: Setup & Quota", "url": "https://bettertoken.ai/en/blog/google-ai-ultra-opencode-pi-hermes-setup/", "publisher": "BetterToken", "published": "2026-12-10"}
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publisher": "Google",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
+      "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+      "publisher": "9to5Google",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Google AI Ultra now works in seven coding agents. The user guide draws a narrower line on who, what, and which code",
+      "url": "https://dev.to/zealot2002/google-ai-ultra-now-works-in-seven-coding-agents-the-user-guide-draws-a-narrower-line-on-who-553l",
+      "publisher": "DEV Community",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Google AI Ultra in OpenCode, Pi & Hermes: Setup & Quota",
+      "url": "https://bettertoken.ai/en/blog/google-ai-ultra-opencode-pi-hermes-setup/",
+      "publisher": "BetterToken",
+      "published": "2026-12-10"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "title": "Your plan, their agent", "subtitle": "Google AI Ultra now runs in 7 coding agents. Check the data terms first", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your plan, their agent",
+    "subtitle": "Google AI Ultra now runs in 7 coding agents. Check the data terms first",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-11T19:19:53Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

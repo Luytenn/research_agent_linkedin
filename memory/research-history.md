@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Google AI Ultra plan in third-party coding agents (folder output/2026-12-11-ultra-plan-coding-agents/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: blog.google 2026-12-09 (Odoom, Otero): 30-day pilot to Jan 9 2027; Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi; Gemini 4 Neon/Carbon/Hydrogen + 3.5 Flash-Lite; separate monthly allowance, size unstated, no effect on Antigravity/Gemini app/AI Studio; no extra charge from Google; inference-only, no Gmail/Drive/Chat/app chats/Billing/API keys; personal @gmail Ultra and family managers only, no Workspace/Education/Business; listed apps only, Antigravity login reuse against ToS. User guide not retrievable; via DEV Community + BetterToken: Unpaid Services terms (prompts, code context, tool calls, responses may be logged and used), no confidential/regulated code, one shared pool, meter coming soon, 7-day reconnect, machine-bound, unlisted apps may permanently lose access. Fact-checker: 22 claims, 3 partials + 1 unsupported fixed (DeepMind attribution, "from Google", "permanently").
 Sources:
 - https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
