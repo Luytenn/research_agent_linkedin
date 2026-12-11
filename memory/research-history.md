@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Claude Code 2.1.345 auto mode ignores skill hook approvals (folder output/2026-12-10-auto-mode-skill-hooks/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: changelog 2.1.345 (Dec 10): auto mode ignores approvals from hooks of skills, commands and agents; settings and plugin hooks can still approve. Hooks docs: PreToolUse allow skips prompt; deny>defer>ask>allow; project skill frontmatter hooks follow settings-file trust rule, run under -p in untrusted folders; project subagent hooks need trust dialog; /hooks labels sources. Permissions docs: deny/ask rules evaluated regardless of hook; exit 2 blocks over allow rules. Skills docs: allowed-tools applies in -p untrusted folders, classifier can block listed Bash in auto mode. Reference pages not yet updated for 2.1.345. Fact-checker: 14 claims, 4 partial fixed (opening narrowed, project settings caveat, plugin hooks.json).
 Sources:
 - https://code.claude.com/docs/en/changelog
