@@ -523,3 +523,13 @@ Sources:
 - https://blog.cloudflare.com/clef-decision-models
 - https://thenewstack.io/google-gemini-decisions-api/?p=22843512
 Output: output/2026-12-10-decision-model-guards/
+
+## 2026-12-11: ML Kit GenAI Decisions API Alpha (folder output/2026-12-11-mlkit-decisions-api/)
+Status: draft (image rendered locally)
+Key findings: on-device single-pass scoring with Gemini Nano 4 via AICore, no weights in APK; Boolean/Choice (2-26 options)/Score (2-10 levels, level i = value i); calibrated probabilities and confidence; Boolean true when probabilityTrue >= threshold (default 0.5); warm single-question text under several hundred ms on most devices, 3.8x-5.5x faster and 50% / over 50% less energy vs decoding text (no device/method details); foreground only (BACKGROUND_USE_BLOCKED); UNAVAILABLE on unsupported devices, fall back to rules or cloud Gemini Decisions API; no batch API in Alpha; no SLA or deprecation policy.
+Sources:
+- https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api
+- https://developers.google.com/ml-kit/genai/decision/android
+- https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/
+- https://developers.google.com/ml-kit/genai
+Output: output/2026-12-11-mlkit-decisions-api/

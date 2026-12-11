@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "ML Kit GenAI Decisions API (Alpha): calibrated on-device yes/no, choice and score with Gemini Nano 4",
+  "category": "Android",
+  "sources": [
+    {
+      "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
+      "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+      "publisher": "Android Developers Blog",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "ML Kit GenAI Decisions API guide (Android)",
+      "url": "https://developers.google.com/ml-kit/genai/decision/android",
+      "publisher": "Google for Developers",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "On-device structured decisions in Google AI Edge Gallery",
+      "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+      "publisher": "Google Developers Blog",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "ML Kit GenAI overview and device support",
+      "url": "https://developers.google.com/ml-kit/genai",
+      "publisher": "Google for Developers",
+      "published": "2026-12-08"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Calibrated yes/no, on device",
+    "subtitle": "ML Kit Decisions API: Gemini Nano 4 scores answers in one pass",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
