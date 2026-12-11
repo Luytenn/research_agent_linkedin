@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Programmatic tool calling in GitHub Copilot (folder output/2026-12-11-copilot-programmatic-tools/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog 2026-12-10: public preview, off by default, model writes a JavaScript program run via run_program (chains, loops, filters, returns final result); CLI v1.0.123+, app v1.7.0+, SDK v2.0.11+; restricted JS env, no direct fs/network/shell; every program and tool call through permission prompts, hooks, sandbox; no savings figures. Claude docs: Python PTC, allowed_callers guidance not security boundary, results are untrusted strings, ~8% higher cost no accuracy gain on sequential tau2-bench, 38% / 20-40% token savings, measure own workload. Anthropic Engineering 2025-11-24: 43,588 -> 27,297 tokens (37%). Cloudflare Code Mode 2025-09-26. Fact-checker: 12 claims supported, 2 wordings fixed.
 Sources:
 - https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/

@@ -23,3 +23,4 @@ Fact-check table (fact-checker definition applied inline):
 - Relevance: pass. AI agents, Claude, engineering automation.
 - Image quality: pass. 1920x1080; headline wraps to two lines ("tools" alone on line 2, acceptable), subtitle two lines, chips and footer fit.
 - Sources: pass. Four primary vendor sources, one dated Dec 10, 2026.
+- Facebook publish: failed, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.
