@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-11",
+  "topic": "GitLab 19.2 hidden AI context block: vendor-placed instructions for AI agents on every work item page",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "GitLab Pushes a Prompt Injection to Every Instance", "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/", "publisher": "DeraPage's Blog", "published": "2026-12-10"},
+    {"title": "Embed AI Context in Issue/Work Item HTML (!240378)", "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/240378", "publisher": "GitLab", "published": "2026-06-12"},
+    {"title": "Embed AI agent context in GitLab HTML responses (#601517)", "url": "https://gitlab.com/gitlab-org/gitlab/-/work_items/601517", "publisher": "GitLab", "published": ""},
+    {"title": "GitLab 19.2 embeds hidden AI-agent instructions in issue pages, critic says", "url": "https://letsdatascience.com/news/gitlab-192-embeds-hidden-ai-agent-instructions-in-issue-page-259d6180", "publisher": "Let's Data Science", "published": "2026-12-10"},
+    {"title": "GitLab's Hidden AI Block Is Real, Not a Hack", "url": "https://www.startuphub.ai/cybersecurity/gitlab-s-hidden-ai-block-is-real-not-a-hack", "publisher": "StartupHub.ai", "published": "2026-12-11"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "A prompt no human sees", "subtitle": "GitLab 19.2 hides instructions for AI agents on every work item page", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}
