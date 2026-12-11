@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "Claude Explore beta (Dec 9): org-shared artifacts become searchable; Team on by default, Enterprise opt-in; featuring without creator notice; copies carry files and visible saved data; Anthropic doesn't verify artifacts; Compliance API logs",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Find and build on artifacts your coworkers share",
+      "url": "https://claude.com/blog/explore-artifacts",
+      "publisher": "Claude Blog (Anthropic)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Manage Explore on Team and Enterprise plans",
+      "url": "https://support.claude.com/en/articles/18944548",
+      "publisher": "Claude Help Center",
+      "published": ""
+    },
+    {
+      "title": "Use Explore to find and make your own artifacts",
+      "url": "https://support.claude.com/en/articles/18944521",
+      "publisher": "Claude Help Center",
+      "published": ""
+    },
+    {
+      "title": "Anthropic launches Explore for sharing Claude tools at work",
+      "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "publisher": "9to5Mac",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Shared now means findable",
+    "subtitle": "Claude Explore puts org-shared artifacts one search away. Audit before it turns on.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

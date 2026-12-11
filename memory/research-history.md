@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: Claude Explore beta, shared artifacts become discoverable (folder output/2026-12-11-claude-explore-artifacts/)
+Status: draft (image rendered locally)
+Key findings: Claude Blog 2026-12-09: Explore beta web/desktop; Team on by default, Enterprise off until Owner enables; not HIPAA-ready; public page no login, not EU/UK; Ultra public profiles; copies of company artifacts may include files and saved data; "We haven't verified everything these artifacts do"; Klaviyo >7,000 artifacts. Help Center 18944548: Team starts "All artifacts"; feature limits 15 (Enterprise 15/group, 45 total); creator "isn't asked or notified when it's featured"; users only see what they could already open; Compliance API records views, copies, sharing, featuring, settings; turning off deletes nothing. Help Center 18944521: Show on Explore needs org-wide or link sharing; comments not copied; connector carry-over unstated; "Anthropic doesn't verify them". 9to5Mac confirms. Fact-checker: 13 claims supported.
+Sources:
+- https://claude.com/blog/explore-artifacts
+- https://support.claude.com/en/articles/18944548
+- https://support.claude.com/en/articles/18944521
+- https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+Output: output/2026-12-11-claude-explore-artifacts/
+
 ## 2026-12-11: Databricks Unity Gateway Smart Router for coding agents (folder output/2026-12-11-databricks-smart-router/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Databricks Blog 2026-12-09: Smart Router available via Unity Gateway, Claude Code and Codex; two-week randomized crossover, ~800 engineers; longest sessions nearly half cost, typical >1/3 less, <2% opt-outs; 82% of sessions on frontier vs 12% needing most capable; no measurable quality/productivity drop (metrics unnamed); 17 models 72.6%->87.6% success, $3.61->$0.35; Terminal-Bench 4.1 + SWE Atlas Q&A 30.2 points above frontier at 71% lower cost; 43%/38% open-weight share; most routers promise 50-80% teams don't see. Docs: lead model plans, cheaper models take simpler tasks; Claude Code 2.1.290+/Codex CLI 0.171.0+ via ug; EXECUTE on every candidate; usage report estimates, completed work only. Azure Databricks Manage Smart Router: no Copilot, fallbacks incl. budget ignored, 128 candidate cap, baselines Opus 5.5/GPT-6.1 Sol. AI.info: vendor-only evidence. Release stage unstated. Fact-checker: 12 claims supported, hook attributed to Databricks.
