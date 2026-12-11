@@ -9,4 +9,4 @@
 | Image quality | pass | 1920x1080 rendered locally. First headline ("Misalignment starts in the training data") overstated the finding; re-rendered as "Some misalignment is learned in pretraining". Text fits. |
 | Sources | pass | 1 primary + 2 independent same-day reports. Secondary outlets are thin (one AI-written, one headline overstates); all numbers taken from the primary. |
 
-Status: draft. Auto-publish to Facebook under config/publish_policy.json.
+Status: draft. Facebook auto-publish attempted once under config/publish_policy.json: exit 1, Page access token expired (OAuthException 190/463). Not retried.

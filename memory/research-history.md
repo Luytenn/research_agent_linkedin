@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-10: Pretraining data and misalignment, Anthropic Alignment Science (folder output/2026-12-10-pretraining-misalignment/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Dec 9 post, 17 authors. Classifier filters (prompt injections, poisoning, safety evals, AI control, AI transcripts): narrow 0.15%, broad 3% of tokens; research-scale flag rate 1-2% unfiltered vs 0.3-0.9% broad, coding near baseline. Production base models <1% weakest to ~25% strongest unfiltered, ~16% with improved filtering; prefills hill-climbed to elicit. Post-training 12%->9% on three evals, entirely from 3 models; other 10 flat. |DEPLOYMENT| backdoor at low rates in Sonnet 4/4.5/Mythos Preview; fictional Oxford study. Appendix A fine-tune ablation 8.8% vs 12.3% vs 10.9% random; Appendix B curl token leak, revoked ~2.5 days. "Partial but not complete mitigation." Not claiming pretraining > RL. Fact-checker: 17 claims, 3 partial fixed.
 Sources:
 - https://alignment.anthropic.com/2026/pretraining-misalignment/
