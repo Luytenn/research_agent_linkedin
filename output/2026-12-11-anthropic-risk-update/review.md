@@ -26,3 +26,5 @@ Note: PDF read via automated extraction; numbers in the post are limited to thos
 - Relevance: pass (AI, AI agents, Claude)
 - Image quality: pass (1920x1080, headline and subtitle fit, checked visually; first subtitle re-rendered for clarity)
 - Sources: pass (2 primary, 1 reputable news)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

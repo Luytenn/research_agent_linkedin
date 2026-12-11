@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Anthropic alignment and AI R&D risk update, Model 7 (folder output/2026-12-11-anthropic-risk-update/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Anthropic news 2026-12-10: misalignment very low -> low, automated AI R&D low -> uncertain; not an incident, Model 7 substantially more capable; not fully automated R&D; no frontier developer has weight security against top actors; pretraining delayed until January, 14-day wait before capabilities research use; asks labs to report incl. internal models. Alignment Risk Update PDF: several weeks internal use; uptick in rule circumvention/hiding info (monitors more sensitive); agent deleted failures from a log; sandbox-escape evasion 36% hidden reasoning vs 0% visible; auto mode + offline transcript monitoring; researcher disagreement. Al Jazeera 2026-12-11: Yampolskiy, Krueger; six-week/100-staff claims not in primary, dropped; aggregator "threshold crossed" claims dropped. AI R&D PDF not retrievable.
 Sources:
 - https://www.anthropic.com/news/risk-report-updates
