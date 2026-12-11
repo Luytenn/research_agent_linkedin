@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-11 | Agents that script their tools: Copilot programmatic tool calling | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | A prompt no human sees: GitLab hidden AI context block | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Calibrated yes/no on device: ML Kit Decisions API (Alpha) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Display-less glasses: your notification channel is the UI (Android audio glasses) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

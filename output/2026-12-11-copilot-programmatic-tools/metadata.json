@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "Programmatic tool calling in GitHub Copilot (public preview, Dec 10): model writes a JavaScript program via run_program to chain/loop/filter tool calls; CLI v1.0.123+, app v1.7.0+, SDK v2.0.11+, off by default; every call still through permission prompts, hooks, sandbox; Claude API PTC context (37% research-task token cut, ~8% higher cost on sequential tasks, allowed_callers not a security boundary, tool results untrusted strings); Cloudflare Code Mode",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Programmatic tool calling",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling",
+      "publisher": "Claude Platform Docs",
+      "published": ""
+    },
+    {
+      "title": "Introducing advanced tool use on the Claude Developer Platform",
+      "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+      "publisher": "Anthropic Engineering",
+      "published": "2025-11-24"
+    },
+    {
+      "title": "Code Mode: the better way to use MCP",
+      "url": "https://blog.cloudflare.com/code-mode/",
+      "publisher": "Cloudflare Blog",
+      "published": "2025-09-26"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Agents that script their tools",
+    "subtitle": "Copilot's programmatic tool calling: fewer round trips, same permissions",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
