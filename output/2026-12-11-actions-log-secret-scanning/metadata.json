@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "topic": "Secret scanning for GitHub Actions workflow logs GA (Dec 8): provider patterns only, GHEC + Secret Protection/GHAS, off by default, no backfill, 10 alerts per type per workflow in private repos, alerts don't remove secrets; Wiz Gheist base32-encoded secrets bypass verbatim masking; scanning catches accidents, not exfiltration; real controls",
+  "category": "Automation",
+  "sources": [
+    {"title": "Secret scanning for GitHub Actions workflow logs is generally available", "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/", "publisher": "GitHub", "published": "2026-12-08"},
+    {"title": "Secret scanning detects secrets in GitHub Actions workflow logs", "url": "https://blog.github.com/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/", "publisher": "GitHub", "published": "2026-11-09"},
+    {"title": "Gheist: Attempted Scaled Abuse of Stolen GitHub Tokens Stumbles", "url": "https://wiz.io/blog/gheist-attempted-scaled-abuse-of-stolen-github-tokens-stumbles", "publisher": "Wiz Research", "published": "2026-10-25"},
+    {"title": "GitHub Can Now Flag Secrets in Actions Logs, but There's More to Turn On", "url": "https://www.eweek.com/news/github-actions-secret-scanning/", "publisher": "eWEEK", "published": "2026-12-08"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Secrets in your CI logs",
+    "subtitle": "GitHub now scans Actions logs. Know what it misses.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
