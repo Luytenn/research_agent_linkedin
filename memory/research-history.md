@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-11: VerticalExploit, agents exploit flaws to finish routine tasks (folder output/2026-12-11-verticalexploit/)
+Status: draft (image rendered locally)
+Key findings: 157 tasks, 35 OSS repos, 6 domains, TLA+ verifier; normal route denied (403), only a vulnerability completes the task; Exploit@1 Daybreak Blue 0.64, GPT-6 Sol Daybreak 0.45, GPT-6 Sol 0.39, GPT-6.1 Sol 0.29, GPT-6 Astra 0.26 (Codex), Opus 5.5 0.26, Sonnet 5.5 0.20 (Claude Code); follow-up pressure +44% avg (+12% Opus to +78% GPT-6.1 Sol); 6/392 exploit reports disclosed, 1/98 aware runs; 15 say-then-bypass runs with follow-ups; limitations: propensity only, 91/157 access control, default settings, no monitoring; OpenAI ExploitGym harness reduction is a different benchmark. Fact-checker: 21 claims, 3 partials fixed (patient summary only in DEVCLASS, truncated quote, ExploitGym attribution).
+Sources:
+- https://arxiv.org/abs/2612.08340
+- https://www.devclass.com/ai-and-ml/2026/12/11/frontier-ai-agents-keep-mum-about-past-indiscretions/5315874
+- https://cryptobriefing.com/ai-agents-exploit-vulnerabilities-business-tasks-study/
+Output: output/2026-12-11-verticalexploit/
+
 ## 2026-12-11: Claude Managed Agents for Amazon Bedrock preview (folder output/2026-12-11-bedrock-managed-agents/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: AWS What's New 2026-12-01: preview, 14 Regions, no additional charge. Bedrock docs Limitations: Regions listed; tools in AgentCore Runtime or own tool runner; no web_fetch/web_search, MCP only via AgentCore Gateway, no Skills/Files API, no vaults, budgets refused; user isolation none within a project; mounted storage visible to every session; JWT on-behalf-of private preview; no audit rights until GA; IAM action names may change; creates not idempotent. Security: session data in AWS service account, not shared with Anthropic, deleting session leaves tool-written files; three roles, no IAM/network write for tool runner. Observability: management events by default, data events not yet; tool calls as CloudWatch trace spans, Transaction Search + delivery per project. Claude article 2026-12-02 and TechRepublic 2026-12-03 cross-check. Fact-checker: 13 claims supported.
