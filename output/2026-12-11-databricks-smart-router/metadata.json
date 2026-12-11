@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "Databricks Unity Gateway Smart Router (Dec 9): model routing for Claude Code and Codex; 82% of internal sessions on frontier vs 12% needing it; crossover study of ~800 engineers, longest sessions ~half cost; vendor-reported; docs caveats (access to every candidate, fallbacks ignored, ug only, Copilot unsupported)",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "How we cut our coding agent costs by 50% in production with Unity Gateway Smart Router",
+      "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+      "publisher": "Databricks Blog",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Smart Router for coding agents",
+      "url": "https://docs.databricks.com/aws/en/ai-gateway/smart-router",
+      "publisher": "Databricks documentation",
+      "published": ""
+    },
+    {
+      "title": "Manage Smart Router",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-configure-smart-routing",
+      "publisher": "Microsoft Learn (Azure Databricks)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Databricks says model routing cut coding-agent costs by up to 50%",
+      "url": "https://ai.info/news/databricks-smart-router-coding-agent-costs",
+      "publisher": "AI.info",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Route the easy work",
+    "subtitle": "82% of sessions used a frontier model. 12% needed the top one.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

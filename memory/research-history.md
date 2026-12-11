@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: Databricks Unity Gateway Smart Router for coding agents (folder output/2026-12-11-databricks-smart-router/)
+Status: draft (image rendered locally)
+Key findings: Databricks Blog 2026-12-09: Smart Router available via Unity Gateway, Claude Code and Codex; two-week randomized crossover, ~800 engineers; longest sessions nearly half cost, typical >1/3 less, <2% opt-outs; 82% of sessions on frontier vs 12% needing most capable; no measurable quality/productivity drop (metrics unnamed); 17 models 72.6%->87.6% success, $3.61->$0.35; Terminal-Bench 4.1 + SWE Atlas Q&A 30.2 points above frontier at 71% lower cost; 43%/38% open-weight share; most routers promise 50-80% teams don't see. Docs: lead model plans, cheaper models take simpler tasks; Claude Code 2.1.290+/Codex CLI 0.171.0+ via ug; EXECUTE on every candidate; usage report estimates, completed work only. Azure Databricks Manage Smart Router: no Copilot, fallbacks incl. budget ignored, 128 candidate cap, baselines Opus 5.5/GPT-6.1 Sol. AI.info: vendor-only evidence. Release stage unstated. Fact-checker: 12 claims supported, hook attributed to Databricks.
+Sources:
+- https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router
+- https://docs.databricks.com/aws/en/ai-gateway/smart-router
+- https://learn.microsoft.com/en-us/azure/databricks/ai-gateway/coding-agent-configure-smart-routing
+- https://ai.info/news/databricks-smart-router-coding-agent-costs
+Output: output/2026-12-11-databricks-smart-router/
+
 ## 2026-12-11: gh secure baseline and Dependabot alerts on inactive repos (folder output/2026-12-11-gh-secure-baseline/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: The GitHub Blog 2026-12-08 (Xavier René-Corail, GitHub Security Lab): gh secure free CLI extension, `gh extension install GitHubSecurityLab/gh-secure`, `gh secure --yes [--dry-run]`, admin on public repo, five settings (branch protection, PVR, secret scanning + push protection, Dependabot alerts/security updates, CodeQL), settings only, warns before legacy branch protection when rulesets exist, "a starting point, not a full security program"; CodeQL doesn't block merges unless configured, Dependabot PRs need review/deploy, rotate leaked keys; no adoption stats. README: flags, MIT, private repos undocumented. GitHub Changelog 2026-12-08: Dependabot alerts turned off on most repos with no activity in past year, archived not deleted, push restores, enforced security configuration and enterprise policy exempt, not GHES. Help Net Security 2026-12-09 secondary. Fact-checker: 14 claims supported; unsourced hook statistic removed.
