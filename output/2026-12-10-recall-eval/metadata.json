@@ -3,9 +3,24 @@
   "topic": "Hugging Face recall-eval (Dec 9): coding-agent memory benchmark; 676 questions, BM25 top 30 misses 19-33% on coding transcripts vs 96% on chat; report recall with reply size; funes tuned on it; test on your own transcripts",
   "category": "AI Agents",
   "sources": [
-    {"title": "recall-eval", "url": "https://huggingface.co/blog/recall-eval", "publisher": "Hugging Face", "published": "2026-12-09"},
-    {"title": "huggingface/recall-eval dataset card", "url": "https://huggingface.co/datasets/huggingface/recall-eval", "publisher": "Hugging Face", "published": ""},
-    {"title": "funes: durable memory for your AI coding agents", "url": "https://github.com/huggingface/funes", "publisher": "GitHub (Hugging Face)", "published": ""}
+    {
+      "title": "recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "publisher": "Hugging Face",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "huggingface/recall-eval dataset card",
+      "url": "https://huggingface.co/datasets/huggingface/recall-eval",
+      "publisher": "Hugging Face",
+      "published": ""
+    },
+    {
+      "title": "funes: durable memory for your AI coding agents",
+      "url": "https://github.com/huggingface/funes",
+      "publisher": "GitHub (Hugging Face)",
+      "published": ""
+    }
   ],
   "image": {
     "status": "generated",
@@ -23,5 +38,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-11T04:20:20Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
