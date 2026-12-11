@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-11 | Fewer prompts, same hard stops: Claude Duet leaves research preview | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-11 | Fewer prompts, same hard stops: Claude Duet leaves research preview | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Two models, two sets of limits: Gemini Transcribe 1 and Live 1 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Your plan, their agent: Google AI Ultra in third-party coding agents | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Keep the key out of the sandbox: Google AX for agent workloads | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

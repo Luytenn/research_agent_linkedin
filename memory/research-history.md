@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Claude Duet leaves research preview (folder output/2026-12-11-claude-duet-ga/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Anthropic Dec 10: waitlist lifted, Pro/Max/Ultra/Team, 150+ countries, iOS/Android/Mac/web, not EEA/UK/Switzerland, Enterprise private beta; Opus 5.5 default; asks ~1/3 less often with a recommendation; standing rules; still asks before payments/deletions; classifier same as Claude/Claude Code; starts Claude Code sessions without permission cards, auto mode checks each; 1Password sign-in; shared usage limits. Safety page (pre-GA copy): never-auto steps, trading/moving money off-limits, classifier outside the model, sensitive-info classifier, one-time Link card, inherited memory/apps, disconnect keeps learned info until reset, imitable sign-in form, pentest unfinished. Fact-checker: 17 claims, 1 partial fixed, 1 unconfirmed claim dropped.
 Sources:
 - https://claude.com/resources/articles/claude-duet-waitlist-lifted
