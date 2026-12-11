@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-11: Google AI Ultra plan in third-party coding agents (folder output/2026-12-11-gemini-ultra-coding-agents/)
+Status: draft (image rendered locally)
+Key findings: Google blog Dec 9: 30-day pilot to Jan 9, 2027, seven agents, separate monthly allowance not affecting Antigravity/Gemini app/AI Studio, four models, inference-only (no Gmail/Drive/Chat/chats/Billing/API keys), API key after allowance, personal Gmail Ultra subscribers and family managers only, paid API key for work code, Antigravity login reuse against ToS. 9to5Google: Ultra 5x $99.99, 20x $199.99. TestingCatalog: 7-day renewal, unsupported grounding/Deep Research/File Search/image/speech, "small monthly bucket", unpaid-services data terms per AI Studio docs. AI Studio guide unreadable. Fact-checker: 14 claims, 1 partial fixed, 9to5Google headline corrected.
+Sources:
+- https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+- https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/
+- https://www.testingcatalog.com/google-brings-ai-ultra-plans-to-third-party-coding-agents/
+Output: output/2026-12-11-gemini-ultra-coding-agents/
+
 ## 2026-12-11: Google AX, agent workloads from laptop to GKE (folder output/2026-12-11-google-ax-agent-workloads/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Blog Dec 10: AX open source control plane on Agent Substrate, v0.4.0 developer preview, v1alpha1; Workspace (per-task copy, limits, seed files), Gateway (allowed hosts only, key injected from Secret ax.io/credential=true, sandbox holds placeholder), Task (agent then tests; tests decide result); ax promote to GKE 1.37.3, 2x c3-standard-4, 13 s, Secrets not copied; ax describe doesn't show Gateway refusals; debug enables ax ssh (local only); registries need rules; multi-turn not supported (#649). Roadmap: token/timeout budgets, approval policies, SPIFFE identities. README: Apache 2.0, breaking changes before stable. GKE Substrate docs (updated Dec 10): Standard only, 1.37+, gVisor default, optional microVM, mTLS, SPIFFE allowlist. Fact-checker: 20 claims, 3 partials fixed.
