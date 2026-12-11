@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "topic": "Hugging Face recall-eval (Dec 9): coding-agent memory benchmark; 676 questions, BM25 top 30 misses 19-33% on coding transcripts vs 96% on chat; report recall with reply size; funes tuned on it; test on your own transcripts",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "recall-eval", "url": "https://huggingface.co/blog/recall-eval", "publisher": "Hugging Face", "published": "2026-12-09"},
+    {"title": "huggingface/recall-eval dataset card", "url": "https://huggingface.co/datasets/huggingface/recall-eval", "publisher": "Hugging Face", "published": ""},
+    {"title": "funes: durable memory for your AI coding agents", "url": "https://github.com/huggingface/funes", "publisher": "GitHub (Hugging Face)", "published": ""}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Keyword recall misses up to 1 in 3 agent answers",
+    "subtitle": "recall-eval: test agent memory on real sessions",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
