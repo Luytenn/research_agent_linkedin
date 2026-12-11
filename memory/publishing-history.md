@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-11 | Route the easy work: Databricks Smart Router for coding agents (82% frontier vs 12% needed) | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-11 | Route the easy work: Databricks Smart Router for coding agents (82% frontier vs 12% needed) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Secure the repo you forgot: gh secure baseline and Dependabot alerts pausing on dormant repos | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Secrets in your CI logs: GitHub Actions log scanning GA, and what it misses | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Anthropic raises its own risk ratings (Model 7): verify what agents say they did | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

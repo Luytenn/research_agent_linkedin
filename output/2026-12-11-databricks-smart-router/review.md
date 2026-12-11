@@ -25,3 +25,5 @@ Dropped/softened: hook first said "82% of coding-agent sessions" without attribu
 - Relevance: pass (AI agents, Claude Code, engineering automation cost)
 - Image quality: pass (1920x1080, checked visually; re-rendered once to fix an orphaned word and match the 12% wording)
 - Sources: pass (3 primary vendor/docs, 1 secondary news; evidence is vendor-reported and said so)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

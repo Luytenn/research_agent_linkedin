@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Databricks Unity Gateway Smart Router for coding agents (folder output/2026-12-11-databricks-smart-router/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Databricks Blog 2026-12-09: Smart Router available via Unity Gateway, Claude Code and Codex; two-week randomized crossover, ~800 engineers; longest sessions nearly half cost, typical >1/3 less, <2% opt-outs; 82% of sessions on frontier vs 12% needing most capable; no measurable quality/productivity drop (metrics unnamed); 17 models 72.6%->87.6% success, $3.61->$0.35; Terminal-Bench 4.1 + SWE Atlas Q&A 30.2 points above frontier at 71% lower cost; 43%/38% open-weight share; most routers promise 50-80% teams don't see. Docs: lead model plans, cheaper models take simpler tasks; Claude Code 2.1.290+/Codex CLI 0.171.0+ via ug; EXECUTE on every candidate; usage report estimates, completed work only. Azure Databricks Manage Smart Router: no Copilot, fallbacks incl. budget ignored, 128 candidate cap, baselines Opus 5.5/GPT-6.1 Sol. AI.info: vendor-only evidence. Release stage unstated. Fact-checker: 12 claims supported, hook attributed to Databricks.
 Sources:
 - https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router
