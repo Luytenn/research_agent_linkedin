@@ -26,3 +26,6 @@ Takeaways are labelled as the author's opinion. No unsourced numbers. Source 5 (
 - Relevance: pass (Claude, agent infrastructure on AWS)
 - Image quality: pass (1920x1080, checked visually, text fits)
 - Sources: pass (4 primary AWS sources in post, Anthropic + 2 secondary cross-checks)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
+Note: the dry run (without --publish) crashes with KeyError: approval when only the standing policy applies; the --publish path is unaffected.

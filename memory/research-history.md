@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Claude Managed Agents for Amazon Bedrock preview (folder output/2026-12-11-bedrock-managed-agents/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: AWS What's New 2026-12-01: preview, 14 Regions, no additional charge. Bedrock docs Limitations: Regions listed; tools in AgentCore Runtime or own tool runner; no web_fetch/web_search, MCP only via AgentCore Gateway, no Skills/Files API, no vaults, budgets refused; user isolation none within a project; mounted storage visible to every session; JWT on-behalf-of private preview; no audit rights until GA; IAM action names may change; creates not idempotent. Security: session data in AWS service account, not shared with Anthropic, deleting session leaves tool-written files; three roles, no IAM/network write for tool runner. Observability: management events by default, data events not yet; tool calls as CloudWatch trace spans, Transaction Search + delivery per project. Claude article 2026-12-02 and TechRepublic 2026-12-03 cross-check. Fact-checker: 13 claims supported.
 Sources:
 - https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/
