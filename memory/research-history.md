@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: Kotlin Swift export goes Beta (folder output/2026-12-11-swift-export-beta/)
+Status: draft (image rendered locally)
+Key findings: JetBrains blog 2026-12-09 (Petrova): Beta with Kotlin 2.5.0, "ready for real projects, including production apps"; try await + Swift task cancellation, flows as typed AsyncSequence, sealedType() exhaustive switch, enums as Swift enums, module per Gradle project, Swift subclassing/interfaces, Foundation/UIKit types, Xcode direct or Swift package. Limits: erased generics (Flow + read-only List/Set/Map keep types), generic subclass/interface crash, List implementers not arrays, enum implementing sealed interface fails, nested `Type`, SwiftPM import + package gen in 2.5.20. Migration guide: Gradle 8.14, AGP 8.8.2, Xcode 16 + sandboxing off, iOS/tvOS 18, macOS 15, watchOS 11 (build fails lower), no CocoaPods, export { swift {} }, remove SKIE, KMP-NativeCoroutines compat mode, StateFlow .value, mutable collections unsupported, both interops OK per Gradle module but never one Xcode target. Blog page blocked; verified via RSS. Fact-checker: 18 claims, StateFlow flagged but supported by migration guide.
+Sources:
+- https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/
+- https://kotlinlang.org/docs/native-swift-export.html
+- https://kotlinlang.org/docs/native-swift-export-migration-guide.html
+- https://proandroiddev.com/kotlin-swift-export-multiplatform-9ffb4dccc23a
+Output: output/2026-12-11-swift-export-beta/
+
 ## 2026-12-11: Opinionated build guidance for very large Android projects (folder output/2026-12-11-large-project-builds/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: blog Dec 9 (Aurimas Liutikas, AndroidX) + guide updated Dec 9 + android/build-snippets (Apache-2.0). gradle.properties: caching, parallel, tooling.parallel, configuration-cache + .parallel, .read-only on ephemeral CI, Isolated Projects (unsafe.* below 9.7, org.gradle.isolated-projects from 9.7, incubating); smallest -Xmx with GC <5% (example 8g; optimize page 4g), set metaspace since jvmargs replaces defaults. Typed binary convention plugins in build-logic, settings plugin FAIL_ON_PROJECT_REPOS, no allprojects/subprojects; functional tests for build logic; Kotlin/JVM modules ~15 vs ~93 tasks; selective plugins; minimal app module (@HiltAndroidApp); separate app modules not flavors; debug off in libraries (testBuildType release, matchingFallbacks); no type-safe project accessors; Renovate; Gradle Profiler scenarios; JFR via jcmd. Fact-checker: 14 claims supported, 1 wording fix.

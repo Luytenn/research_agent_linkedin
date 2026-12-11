@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "Kotlin Swift export goes Beta with Kotlin 2.5.0 (Dec 9): native Swift API for KMP shared code, try await/AsyncSequence/sealedType(), iOS 18+ floor, Xcode 16, no CocoaPods, erased generics, generic subclass crash, no ObjC+Swift export in one Xcode target, remove SKIE",
+  "category": "Kotlin/Compose",
+  "sources": [
+    {
+      "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
+      "publisher": "JetBrains Kotlin Blog",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Interoperability with Swift using Swift export",
+      "url": "https://kotlinlang.org/docs/native-swift-export.html",
+      "publisher": "Kotlin docs",
+      "published": ""
+    },
+    {
+      "title": "Migrate to Swift export",
+      "url": "https://kotlinlang.org/docs/native-swift-export-migration-guide.html",
+      "publisher": "Kotlin docs",
+      "published": ""
+    },
+    {
+      "title": "Swift Export in Kotlin Multiplatform: What Changes at the Swift Boundary",
+      "url": "https://proandroiddev.com/kotlin-swift-export-multiplatform-9ffb4dccc23a",
+      "publisher": "ProAndroidDev",
+      "published": "2026-11-21"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Kotlin Swift export is Beta",
+    "subtitle": "A real Swift API for shared code, if you can require iOS 18",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
