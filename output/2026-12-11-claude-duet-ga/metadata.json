@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "Claude Duet leaves research preview (Anthropic, Dec 10): ~1/3 fewer approval asks, standing rules, hard stops on payments/deletions/account creation, auto-mode classifier outside the model, inherited memory and apps, unfinished pentest",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Claude Duet: the waitlist is lifted",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "publisher": "Anthropic",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Claude Duet: safety, privacy and security",
+      "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
+      "publisher": "Anthropic",
+      "published": ""
+    },
+    {
+      "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Anthropic opens Claude Duet to more than 150 countries",
+      "url": "https://www.therundown.ai/news/claude-duet-global-rollout",
+      "publisher": "The Rundown AI",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Fewer prompts, same hard stops",
+    "subtitle": "Claude Duet leaves research preview: what still needs your approval",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
