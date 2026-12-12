@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "ZAYA1.5-8B-Diffusion (Zyphra, Dec 10): open Apache 2.0 self-speculative diffusion MoE, 8.8B/1.3B active; 61.1% SWE-bench Verified (self-reported, Laguna XS 2.1 60.2%); ~1,200 tok/s single request on B200, 2.1x -> 1.4x speedup as concurrency rises; same output distribution as AR; vLLM image only",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "ZAYA1.5-8B-Diffusion",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "publisher": "Zyphra",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Zyphra/ZAYA1.5-8B-Diffusion model card",
+      "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+      "publisher": "Hugging Face (Zyphra)",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion",
+      "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+      "publisher": "MarkTechPost",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Zyphra says its open diffusion coder hits 61.1% on SWE-bench Verified with 1.3B active parameters",
+      "url": "https://runtimewire.com/article/zyphra-says-its-open-diffusion-coder-hits-61-1-on-swe-bench-verified-with-1-3b",
+      "publisher": "RuntimeWire",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Several tokens per pass",
+    "subtitle": "ZAYA1.5-8B-Diffusion: 61.1% SWE-bench Verified, up to 2.1x faster decoding",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
