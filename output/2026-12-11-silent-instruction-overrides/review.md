@@ -25,3 +25,4 @@ Dropped: kappa 0.305 (only in OfficeChai, not found in the visible paper text); 
 - Relevance: pass. Claude, AI agents, LLM evaluation.
 - Image quality: pass. 1920x1080, headline two lines, subtitle two lines, 4 chips and footer fit, no overlap with motif.
 - Sources: pass. Primary paper + dataset, two independent outlets.
+- Facebook publish: failed, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried. Dry run also crashes (KeyError 'approval' in the dry-run print path when only the standing policy applies); the --publish path is unaffected.
