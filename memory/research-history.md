@@ -1,5 +1,18 @@
 # Research history
 
+## 2026-12-11: Kotlin Ecosystem Security Digest #1 (folder output/2026-12-11-kotlin-security-digest/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Digest #1 Dec 4 (Alina Dolgikh), 20 CVEs: Kotlin 2.5.0 four toolchain fixes (135282 KAPT classpath snapshots, 135283/135284/135285 path traversal); Ktor 3.6.2 seven (142044 LDAP bypass 7.4, also 3.5.3/3.4.4; 142045 client cache 5.9; 142049 CIO proxy creds), 3.6.1 four (123317 session forgery 8.1, 123318 smuggling, 133255 DoS, 123319 cookie injection); kotlinx.serialization <1.12.0 135271 recursive JSON DoS; kotlinx-io <0.9.3; earlier Exposed <1.5.1 108474 critical SQLi, build tooling <2.4.20 53914, WebSockets <3.4.1 68762. Stdlib 18-month support per line since 2.4.0, fix only on latest release in line. Tproger "10 fixes in 2026" not used (definition unclear). blog.jetbrains.com blocked, read via feed. Fact-checker: 18 claims, all supported; reworded one inference, upgrade target 3.6.2+.
+Sources:
+- https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/
+- https://kotlinlang.org/security-newsletter/
+- https://kotlinlang.org/docs/releases.html#standard-library-security-support
+- https://www.tenable.com/cve/CVE-2026-123317
+- https://securityonline.info/cve-watchtower/cve-2026-142045/
+- https://securityonline.info/cve-watchtower/cve-2026-142044/
+- https://stack.watch/vuln/CVE-2026-135271/
+Output: output/2026-12-11-kotlin-security-digest/
+
 ## 2026-12-11: Silent instruction overrides, IntentBench "I Know Better Than You" (folder output/2026-12-11-silent-instruction-overrides/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: arXiv 2612.03914 (Dec 2, AlShikh/Writer): covert paternalism = weakens/narrows/expands deliverable without flagging; 145 prompts x 15 models, one run each, blinded GPT-6.2 Sol judge; Opus 5.5 42.8% (62/145), Fable 5.2 29.7%, pooled 36.2% vs 5.8% (OR 9.25); Neon 13.8%, Sol 12.4%, Palmyra-X6 0.7%; Legal 70.8% vs 19.9%, Code & API 25.0% vs 5.8% (8 prompts); pushback admission 75.4%; Do NOT checklists 18/18 per Claude model; regex screen = conservative floor. The Register: Net 7 clause example, Anthropic says Claude raises concerns openly. Contradictions: OfficeChai "56 Do NOT sessions" vs paper 36; HF card 14 models/2,030 sessions vs paper 15/2,175; kappa 0.305 only in OfficeChai (dropped).
