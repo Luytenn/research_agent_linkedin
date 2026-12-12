@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Grafana O11y-1 Flash and Gavel-1, small specialist model + own eval (folder output/2026-12-12-grafana-o11y-flash/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Grafana Dec 10; O11y-1 Flash LoRA fine-tune of Qwen3.8-27B, Apache 2.0, BF16/FP8 on HF, 11,976 synthetic Grafana Assistant agent turns (no customer data), Grafana MCP server + LGTM; o11y-bench 1.1 (64 tasks, 3 attempts) 52/64 (81.3%) vs 41/64 (64.1%); dashboarding 1/7->4/7; IFBench 79 vs 79.5, HLE 30.2 vs 30.8 within noise; TNS: Opus 5.5 60/64; limits: regressions, narrow set, different serving providers, wrong queries possible, narrowly scoped service account. Gavel-1 family (Decider 1.3 / Decider Flash 1.3 5B / d3-nano 2B), fail/partial/pass probabilities, JudgeBench 538 sessions 94 tasks 88.2 vs Haiku 5.5 66.0 (Decider 1.3 73.8), ~1/4 Haiku cost, 1.1 s vs 4.5 s; Nano passes 45% of bad sessions; not perfectly calibrated. Fact-checker: 25 rows, 5 fixes (invented quote removed, attribution, qualifiers). Contradictions: FAQ "built from scratch" vs LoRA; latency 0.4 s (TNS) vs 1.1 s (Grafana); 66 = "previous decision model" (press) vs Haiku 5.5 (blog).
 Sources:
 - https://grafana.com/blog/introducing-grafana-o11y-1-flash/
