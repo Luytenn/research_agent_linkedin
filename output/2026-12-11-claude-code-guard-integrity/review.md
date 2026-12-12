@@ -23,3 +23,6 @@ No numbers beyond the version number. No unsupported claims. The rationale for t
 - Relevance: pass (Claude Code, agent security, engineering automation)
 - Image quality: pass (1920x1080, checked visually; first render's subtitle said "locks hook scripts", which overstated the change, so it was re-rendered with "checks hook script edits")
 - Sources: pass (release notes plus official docs; all first-party, noted as a limitation)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
+Note: the dry run (no --publish) crashes with KeyError 'approval' when publishing runs under the standing policy, because the dry-run branch reads meta["approval"]. The publish path is unaffected. Script not changed in this run.

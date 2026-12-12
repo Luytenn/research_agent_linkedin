@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Claude Code 2.1.346, guards the agent can't rewrite (folder output/2026-12-11-claude-code-guard-integrity/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: 2.1.346 (Dec 11): auto mode checks Claude's edits to scripts run by PreToolUse and PermissionRequest hooks; sandbox (macOS/Linux) keeps Claude Code's own program read-only, run npm ci / update Claude Code or Agent SDK outside the sandbox; Linux breaking: system bwrap and socat used even if others earlier on PATH, managed sandbox.bwrapPath/socatPath; also allowNewRepositories (macOS), claude mcp get redacts secrets, Linux hidden-credential writes now error. Docs: hooks/MCP run outside sandbox with user access; sandbox "isn't a security boundary", use container/VM; sandboxed writes to .claude settings, .mcp.json, .git/hooks, .git/config can fail; .git planting risk; auto mode routes protected-path writes to classifier. No rationale published by Anthropic. Fact-checker: 10 claims, 9 supported, 1 partial (bwrap/socat "are the sandbox" framing).
 Sources:
 - https://code.claude.com/docs/en/changelog
