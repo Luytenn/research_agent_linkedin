@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Claude status page uptime measured by successful requests (folder output/2026-12-12-claude-uptime-requests/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Claude changelog Dec 11: uptime = share of successful requests per five-minute window, per API model class, claude.ai, Claude Code; 5xx incl. 529 count as failures, 4xx incl. 429 excluded; SLAs unchanged; incident-based uptime still shown; daily ranges/monthly numbers in assets.claude.ai/statuspage/availability.json. JSON Nov 2026: Haiku/Sonnet/Opus-class 99.97, Fable-class 99.9, claude.ai Conversations 99.97, Login 99.99, Claude Code 99.97 (30d 99.96); bands from 2026-05-01. AlphaSignal: old method flat 30% unavailable for partial outages, up to 12 months data. Fact-checker: 11 rows, 1 wording fix (gap -> ~3x failed requests). Band thresholds not used (unclear).
 Sources:
 - https://claude.com/changelog/status-page-uptime-from-requests
