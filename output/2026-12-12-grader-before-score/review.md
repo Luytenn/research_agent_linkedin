@@ -10,3 +10,5 @@
 | Sources | pass | arXiv paper and Amazon Science post (primary), Zapier (primary context), AI.info (secondary) |
 
 Caveats: RSI-Exam is a preprint; AutomationBench numbers come from Amazon's audit only; model behind 40.7/30.0/13.24 not named.
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

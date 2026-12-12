@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Test the grader before the score, RSI-Exam 1.0 + Amazon AutomationBench audit (folder output/2026-12-12-grader-before-score/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: RSI-Exam 1.0 (arXiv 2612.12838 v1, Dec 8, preprint): 80 tasks/6 domains (35 public, 45 private), up to 12 h to improve a working method on visible inputs, verifier scores hidden inputs and never returns the score; scale 0/60/100; 19 systems, 1,520 rollouts; every system lower on hidden, relative 8.1% (Opus 5.5) to 20.4% (Hy4 preview), mean 14.2%; GPT-6.2 Astra+Codex 48.7; continuation 55% vs 5%; stronger systems verify gains on own held-out eval; steps/runtime not main factor. Amazon Science (Chen Liu, Dec 10): ~40% of 600 AutomationBench public tasks defective, 32K+ rollouts, 64/371/165 always/intermittent/never, 118/165 partial >=0.7, "29 of 78 reject correct solutions and 20 accept wrong ones" (tasks vs verifiers unclear), 6 shared-code bugs -> 26 tasks, one model 40.7% Codex CLI / 30.0% official / 13.24% private. Zapier: deterministic end-state grading, no LLM judge. No Zapier response found. Fact-checker: 22 rows, 2 partial, fixes applied.
 Sources:
 - https://arxiv.org/abs/2612.12838
