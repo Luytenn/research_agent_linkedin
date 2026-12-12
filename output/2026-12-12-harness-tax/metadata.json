@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-12",
+  "topic": "HarnessTax (arXiv 2612.05657, Dec 3): same model, different coding-agent harness; median 1.33x, max 5.1x cost with similar success; Fable 5 TB4 Claude Code 2.1x Pi; unused tool definitions 31% of cost; subagents 3.0x/14.2x; output cap -14-26%; early compaction costs more and hurts success",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?", "url": "https://arxiv.org/abs/2612.05657", "publisher": "arXiv (UC Berkeley, Arena)", "published": "2026-12-03"},
+    {"title": "The harness tax: your coding agent could be paying 5x for the same answer", "url": "https://www.aiacceleratorinstitute.com/the-harness-tax-your-coding-agent-could-be-paying-5x-for-the-same-answer/", "publisher": "AI Accelerator Institute", "published": "2026-12-11"},
+    {"title": "HarnessTax Study Finds Coding Agent Harnesses Shift Cost More Than Success", "url": "https://letsdatascience.com/news/harnesstax-study-finds-coding-agent-harnesses-shift-cost-mor-30aefd9c", "publisher": "Let's Data Science", "published": "2026-12-09"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Same model, different bill", "subtitle": "HarnessTax: coding-agent harnesses moved cost up to 5.1x with similar success", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}
