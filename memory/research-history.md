@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: TRACE Act, KYC for open-weight model downloads keyed on lineage (folder output/2026-12-12-trace-act-open-weights/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Introduced Dec 9 by Gottheimer (NJ-5) and Moolenaar (MI-2), bipartisan; H.R. 11301 per Bankless (PDF number blank, congress.gov robots-blocked). Covered model = foreign entity of concern (42 U.S.C. 18741(a)) or derived (fine-tune, distill, merge, quantize; params incl. adapters) AND parameter level set by Commerce/OICTS within 1 year, updated annually, OR designation OR declared covered use (offensive cyber, CBRN). Download incl. website/CLI/API. Downloaders: name, country, affiliation, verified email+phone, payment if applicable; uploaders: government ID or org docs/EIN/beneficial owners. Covered platform US-based or serving US users. Delete data 2 years after last access; breach notice 30 days. $50K/violation platforms, $10K users knowingly false; safe harbor; no open-source/academic carve-out. Reactions: Coin Center "constitutionally suspect", Delangue asked to meet, Brad Smith cloud KYC a day earlier. Fact-checker: 13 rows, 5 fixes applied. Contradiction: Bankless/DigIntoAI treat threshold as independent trigger; text makes it conditional. Rejected: Claude "Gaberil" hidden-language claim (single unverified X thread).
 Sources:
 - https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools

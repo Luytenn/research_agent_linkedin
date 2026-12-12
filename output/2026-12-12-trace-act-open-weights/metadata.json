@@ -3,10 +3,30 @@
   "topic": "TRACE Act (introduced Dec 9; reported H.R. 11301): KYC registration for uploads/downloads of covered open-weight models on platforms like Hugging Face and GitHub; covered only with a foreign-entity-of-concern link (incl. fine-tunes, distills, merges, quantizations) AND Commerce parameter level/designation/declared offensive-cyber or CBRN use; CLI/API downloads count; $50K/$10K fines; threshold set by Commerce within 1 year; no open-source carve-out",
   "category": "AI",
   "sources": [
-    {"title": "Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools", "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools", "publisher": "Office of Rep. Josh Gottheimer", "published": "2026-12-09"},
-    {"title": "TRACE Act (introduced text, sponsor PDF)", "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf", "publisher": "Office of Rep. Josh Gottheimer", "published": "2026-12-09"},
-    {"title": "TRACE Act Would Put KYC on Open-Weight AI Downloads", "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html", "publisher": "Bankless (via Yahoo News)", "published": "2026-12-10"},
-    {"title": "TRACE Act tracks Open Weights Downloads", "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b", "publisher": "Latent Space", "published": "2026-12-10"}
+    {
+      "title": "Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "publisher": "Office of Rep. Josh Gottheimer",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "TRACE Act (introduced text, sponsor PDF)",
+      "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+      "publisher": "Office of Rep. Josh Gottheimer",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "TRACE Act Would Put KYC on Open-Weight AI Downloads",
+      "url": "https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html",
+      "publisher": "Bankless (via Yahoo News)",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "publisher": "Latent Space",
+      "published": "2026-12-10"
+    }
   ],
   "image": {
     "status": "generated",
@@ -24,5 +44,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-12T17:21:13Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
