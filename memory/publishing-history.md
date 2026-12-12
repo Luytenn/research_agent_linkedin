@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-12 | Same model, different bill: the coding-agent harness tax (HarnessTax) | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-12 | Same model, different bill: the coding-agent harness tax (HarnessTax) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Your model may quietly edit your terms: silent instruction overrides (IntentBench) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Agents now fetch most of your docs: read the denominator (Mintlify) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Guards the agent can't rewrite: Claude Code 2.1.346 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
