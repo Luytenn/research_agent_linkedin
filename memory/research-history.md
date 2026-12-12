@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-11: Agents now fetch most of your docs, Mintlify agent traffic and Autopilot GA (folder output/2026-12-11-docs-agent-readers/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Autopilot GA Dec 10 (context from trackers/chat/wikis/MCP, Slack review, launch-aware timing, auto-merge for reliably approved update types, signed commits, 250 credits per self-started drafting run, GitHub/GitLab/Azure Repos); TNS: 80% of Mintlify-hosted docs traffic from agents vs 12% a year earlier, Claude Code counted, crawlers excluded, 20,000 companies; data page: share = agent requests / (agent requests + human page views), requests per page load not readers, Claude Code 40% / ChatGPT+Codex 37% / Claude 10% of agent reads (Nov 12); midyear: 15.2% -> 66% (Jan-Jul), Markdown routes raise share, 2,400 runs on 20 sites, llms.txt ~90% fewer errors, 404s 2.23 -> 0.11 across conditions. Contradictions: TNS 'verified IP ranges' vs docs (UA only); merge rates 80/88% (TNS) vs 70->90% (blog).
 Sources:
 - https://www.mintlify.com/blog/autopilot-generally-available

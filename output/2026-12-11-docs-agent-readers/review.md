@@ -22,3 +22,4 @@ Dropped: TNS's "verified IP ranges" (contradicted by Mintlify docs), merge rates
 - Relevance: pass. AI agents, coding agents, engineering automation.
 - Image quality: pass. 1920x1080, headline on two lines, subtitle on two lines (last word wraps), chips and footer fit.
 - Sources: pass with caveat. One independent outlet plus four vendor pages; no independent replication of the traffic figures exists.
+- Facebook publish: failed, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.
