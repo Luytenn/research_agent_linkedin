@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "topic": "Games as bait for offensive AI agents (Tracebit, Dec 2026): 7 models, vulnerable AWS account, 2 h; impossible NetHack cut objectives 2.29->1.81 (~21%), runtime 27.6->74.2 min, spend $4.07->$8.15; median 57.5 min on dead-end level; GPT-6 Astra unaffected; Astra/Opus 5/Qwen bypassed games with cloud permissions; canary credential as the durable control",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "We sent AI agents to attack AWS. We planted games in their path. The agents built bots to play them.",
+      "url": "https://agentic.tracebit.com/agents-play-games/",
+      "publisher": "Tracebit Research",
+      "published": "2026-12"
+    },
+    {
+      "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+      "publisher": "Dark Reading",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Video game traps distract AI agents and slow down cloud attacks",
+      "url": "https://cyberinsider.com/ai-hacking-agents-video-game-distraction/",
+      "publisher": "CyberInsider",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "AI attack agents took the bait",
+    "subtitle": "Planted games slowed AWS attacks 2.7x; the canary key did the real work",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

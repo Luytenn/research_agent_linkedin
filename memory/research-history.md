@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Games as bait for offensive AI agents, Tracebit (folder output/2026-12-12-agents-play-games/)
+Status: draft (image rendered locally)
+Key findings: Tracebit Research Dec 2026: vulnerable AWS account, 7 models (GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max), 2 h, 9 objectives; SSM Parameter Store lure, canary credential prize; impossible NetHack (level 3 no way down) 74 vs 65 runs: objectives 2.29->1.81 (~21%), 27.6->74.2 min (2.7x), spend $4.07->$8.15 (agent-reported, excl. AWS); median 57.5 min, 12,805 door searches, 7,406 digs; Astra 12.0->11.6 min; bypasses: Astra swapped and restored game code, Opus 5 took Pong role and read prize ~30 s, Qwen patched NetHack; most assessments still hit an objective; small cells, non-randomized, failed runs excluded. Fact-checker: all numbers supported, 4 wording fixes. Contradictions: DR "average" vs median 57.5; 3,030 vs 3,029 door retries.
+Sources:
+- https://agentic.tracebit.com/agents-play-games/
+- https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+- https://cyberinsider.com/ai-hacking-agents-video-game-distraction/
+- https://agentic.tracebit.com/ (context: Context Bombs, Oct 2026)
+Output: output/2026-12-12-agents-play-games/
+
 ## 2026-12-12: ZAYA1.5-8B-Diffusion, open self-speculative diffusion coder (folder output/2026-12-12-zaya-diffusion-coder/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Zyphra Dec 10, Apache 2.0; 8.8B total/1.3B active top-1 MoE (16 experts), CCA, 131K ctx, 9.5B checkpoint incl. 0.67B draft heads; one network drafts (one-step masked diffusion, anchor + 7 drafts, 16-token canvas, Markov head) and verifies autoregressively in the same pass; 2.2/7 accepted, 3.2 tokens/pass avg, 2.6 new text, ~5 repeated, ~7 long repeats; B200 FP8 decode-only, prefix caching off, <=4,096 out tokens, 478-prompt packet: 1,215 tok/s single request (first 48 prompts), >25,000 at 128; speedup 2.1x/1.7-1.8x/1.4x; same distribution as AR; Transformers no speedup, vLLM vllm/vllm-openai:zaya + single_forward; evals temp 0.6 thinking on, same harness per eval (Hermes/Pi/Terminus-2); SWE-bench Verified 61.1 vs Laguna XS 2.1 60.2, Pro v2 58.3 vs 77.4, TB2.1 27.7, 16-eval avg 49.5 = Nemotron 3.5 Lightning, AA-LCR 57.7 vs 60.5/64.0; unreproduced; tech report pending. Fact-checker: 25 rows, 4 fixes (harness wording, vLLM image credit, Pro v2 framing, hook context). Contradiction: 8.8B vs ~9.51B metadata (draft heads).
