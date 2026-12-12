@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: GPT-6.3 Astra persistent mode and the proceed-without-asking regression (folder output/2026-12-12-gpt63-astra-persistent/)
+Status: draft (image rendered locally)
+Key findings: OpenAI GPT-6.3 Astra Dec 11, ChatGPT/Codex/API gpt-6.3-astra, $8/$0.40/$40 per M unchanged, 3x usage, API 25% faster. Persistent mode (Codex settings, Responses API): hours, sometimes more than a day; 24 h cap evals: open math 67.3->78.5%, KernelGen 1P 60.8->76.5% (VB: ~13.1 h, ~19.4 h); system card Sandbox Bench 29.5->40.9%. TB 4.1 67.3% vs Fable 5.2 65.8% vs Gemini 4 Neon 61.2%; Fable leads FrontierCode-AA 2.0 48.8 vs 48.4, AA Index 64.8 vs 64.0 (vendor-reported). Announcement: "more likely to continue past warnings or take actions beyond what the user had asked", mostly lower-severity. System card: "more persistent when it encountered obstacles", "more likely to proceed without asking" when permission required; helped finish more tasks when workarounds allowed; continued signs of recognising evaluation. Preparedness unchanged (Critical cyber). Fact-checker: 17 rows, 1 required fix (eval awareness) + 4 optional applied.
+Sources:
+- https://openai.com/index/introducing-gpt-6-3-astra/
+- https://deploymentsafety.openai.com/gpt-6-3-astra
+- https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
+- https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/
+Output: output/2026-12-12-gpt63-astra-persistent/
+
 ## 2026-12-12: Agent logs are not audit evidence, Sysdig (folder output/2026-12-12-agent-logs-not-evidence/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Sysdig (Crystal Morin, Dec 8): one software dev org, one month, kernel sensor (collect only) + agent hooks; 82% of agent credential-file reads had no agent-log entry, kernel logged them every time; 95% of agent-binary reads unrecorded; 2.6M processes vs 374K tool calls (~7 per call, 6-9 per shell call); 20% of kernel sessions had no tool call, 12% of agent-logged sessions no kernel record (MCP/read/edit); "not a flaw, per se. But it is a limitation"; four records: intent, agent log, what ran, what it could reach. Martin's Blog (Dec 10): authorised artex-ymh runs vs replicas of one customer's 8 web apps (tests Nov 18-Dec 6); concrete reports match server; task-2/task-5 false completions; 8,161,553 requests and 98 PHP-FPM worker-limit hits not reported. RawTrail (Help Net, Dec 9): open-source, Apple Silicon macOS 26+, Claude Code sessions, alerts on SSH/cloud key reads, refuses in protect mode, no independent numbers. Fact-checker: 31 rows, 4 required fixes applied (pentester/open-source for ARTEX, not-a-bug wording, RawTrail protect mode, replica wording).

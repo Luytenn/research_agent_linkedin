@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "GPT-6.3 Astra (OpenAI, Dec 11): persistent mode in Codex/Responses API runs hours to sometimes >1 day; 24 h evals math 67.3->78.5%, KernelGen 1P 60.8->76.5%, Sandbox Bench 29.5->40.9%; Terminal-Bench 4.1 67.3% vs Fable 5.2 65.8% (Fable leads FrontierCode-AA 48.8 vs 48.4); $8/$40 unchanged; more likely to continue past warnings / proceed without asking (mostly lower-severity); limits belong in the harness",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publisher": "OpenAI",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "GPT-6.3 Astra System Card",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "publisher": "OpenAI",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+      "publisher": "VentureBeat",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "OpenAI launches new flagship model GPT-6.3 Astra",
+      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "publisher": "Fortune",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "A day of autonomy, fewer questions",
+    "subtitle": "GPT-6.3 Astra persistent mode: put the limits in the harness, not the prompt",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
