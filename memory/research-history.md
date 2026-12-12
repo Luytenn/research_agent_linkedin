@@ -722,3 +722,13 @@ Sources:
 - https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/
 - https://developers.google.com/ml-kit/genai
 Output: output/2026-12-11-mlkit-decisions-api/
+
+## 2026-12-12: Claude Duet leaves research preview (folder output/2026-12-12-claude-duet-ga/)
+Status: draft (image rendered locally)
+Key findings: Dec 10 GA-style launch, no waitlist, Pro/Max/Ultra/Team in 150+ countries, not EEA/UK/Switzerland, Enterprise private beta; separate app, Opus 5.5 default, own cloud computer and browser; asks about a third less often before email/calendar/document work (Anthropic figure), standing rules, can message Claude Code sessions/projects without permission cards (auto mode checks), payments/deletions need approval, action classifier; same usage limits as Claude/Claude Code; preview testers said it asked too often (SiliconANGLE); Reddit users report credit burn on simple tasks (TechRadar).
+Sources:
+- https://claude.com/resources/articles/claude-duet-waitlist-lifted
+- https://claude.com/resources/articles/claude-duet
+- https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/
+- https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app
+Output: output/2026-12-12-claude-duet-ga/

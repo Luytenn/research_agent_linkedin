@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "Claude Duet out of research preview (Dec 10): fewer approval prompts make standing rules the agent policy",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "publisher": "Anthropic",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Introducing Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "publisher": "Anthropic",
+      "published": "2026-10-21"
+    },
+    {
+      "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+      "publisher": "SiliconANGLE",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Anthropic finally ends the wait-list for its proactive Claude Duet AI agent",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+      "publisher": "TechRadar",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Ask less, rule more",
+    "subtitle": "Claude Duet is out of preview: standing rules become your agent policy",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
