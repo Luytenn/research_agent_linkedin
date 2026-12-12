@@ -3,16 +3,70 @@
   "topic": "Kotlin Ecosystem Security Digest #1: 20 CVEs across Kotlin, Ktor, kotlinx and Exposed",
   "category": "Kotlin/Compose",
   "sources": [
-    {"title": "Kotlin Ecosystem Security Digest #1", "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/", "publisher": "JetBrains", "published": "2026-12-04"},
-    {"title": "Kotlin Security Newsletter", "url": "https://kotlinlang.org/security-newsletter/", "publisher": "kotlinlang.org", "published": ""},
-    {"title": "Standard library security support", "url": "https://kotlinlang.org/docs/releases.html#standard-library-security-support", "publisher": "kotlinlang.org", "published": ""},
-    {"title": "CVE-2026-123317", "url": "https://www.tenable.com/cve/CVE-2026-123317", "publisher": "Tenable", "published": "2026-11-06"},
-    {"title": "CVE-2026-142045", "url": "https://securityonline.info/cve-watchtower/cve-2026-142045/", "publisher": "SecurityOnline", "published": "2026-12-02"},
-    {"title": "CVE-2026-142044", "url": "https://securityonline.info/cve-watchtower/cve-2026-142044/", "publisher": "SecurityOnline", "published": "2026-12-02"},
-    {"title": "CVE-2026-135271", "url": "https://stack.watch/vuln/CVE-2026-135271/", "publisher": "stack.watch", "published": "2026-11-23"}
+    {
+      "title": "Kotlin Ecosystem Security Digest #1",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+      "publisher": "JetBrains",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "Kotlin Security Newsletter",
+      "url": "https://kotlinlang.org/security-newsletter/",
+      "publisher": "kotlinlang.org",
+      "published": ""
+    },
+    {
+      "title": "Standard library security support",
+      "url": "https://kotlinlang.org/docs/releases.html#standard-library-security-support",
+      "publisher": "kotlinlang.org",
+      "published": ""
+    },
+    {
+      "title": "CVE-2026-123317",
+      "url": "https://www.tenable.com/cve/CVE-2026-123317",
+      "publisher": "Tenable",
+      "published": "2026-11-06"
+    },
+    {
+      "title": "CVE-2026-142045",
+      "url": "https://securityonline.info/cve-watchtower/cve-2026-142045/",
+      "publisher": "SecurityOnline",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "CVE-2026-142044",
+      "url": "https://securityonline.info/cve-watchtower/cve-2026-142044/",
+      "publisher": "SecurityOnline",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "CVE-2026-135271",
+      "url": "https://stack.watch/vuln/CVE-2026-135271/",
+      "publisher": "stack.watch",
+      "published": "2026-11-23"
+    }
   ],
-  "image": {"status": "generated", "provider": "local/pillow", "title": "Kotlin's first security digest: 20 CVEs", "subtitle": "Ktor client and kotlinx.serialization fixes for your app", "error": ""},
-  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Kotlin's first security digest: 20 CVEs",
+    "subtitle": "Ktor client and kotlinx.serialization fixes for your app",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
   "status": "draft",
-  "published": false
+  "published": false,
+  "facebook_publish": {
+    "attempted_at": "2026-12-11T23:20:53-05:00",
+    "exit_code": 1,
+    "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired on 2026-12-08 16:00 PST",
+    "retried": false
+  }
 }
