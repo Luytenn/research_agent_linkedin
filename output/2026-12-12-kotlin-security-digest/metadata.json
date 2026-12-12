@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "topic": "Kotlin Ecosystem Security Digest #1 (JetBrains, Dec 4): Kotlin 2.5.0 fixes four toolchain CVEs (KMP metadata path traversal 8.1, KAPT snapshot deserialization, Native unpack, JS package names); CVE-2026-53914 build cache metadata before 2.4.20 (6.7); kotlinx.serialization <1.12.0 recursive JSON DoS; kotlin-reflect 1.6.10 transitive dependency (CVE-2024-7254); 18-month stdlib security support from 2.4.0",
+  "category": "Kotlin/Compose",
+  "sources": [
+    {
+      "title": "JetBrains Launches First Kotlin Ecosystem Security Digest",
+      "url": "https://certi.news/en/article/19194",
+      "publisher": "certi.news",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "Security",
+      "url": "https://kotlinlang.org/docs/security.html",
+      "publisher": "Kotlin documentation (JetBrains)",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "CVE-2026-135284",
+      "url": "https://app.opencve.io/cve/CVE-2026-135284",
+      "publisher": "OpenCVE",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "CVE-2026-53914",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-53914",
+      "publisher": "CVE.org",
+      "published": "2026-06-26"
+    },
+    {
+      "title": "CVE-2026-135271",
+      "url": "https://stack.watch/vuln/CVE-2026-135271/",
+      "publisher": "stack.watch",
+      "published": "2026-11-23"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your Kotlin compiler has a CVE list",
+    "subtitle": "Kotlin 2.5.0 fixes four toolchain flaws; the build reads inputs you didn't write",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-12: Kotlin Ecosystem Security Digest #1 and Kotlin toolchain CVEs (folder output/2026-12-12-kotlin-security-digest/)
+Status: draft (image rendered locally)
+Key findings: JetBrains Digest #1 Dec 4 (primary page not fetchable; certi.news summary). Kotlin <2.5.0: CVE-2026-135284 KMP dependency metadata path traversal 8.1 High; 135282 KAPT classpath snapshot unsafe deserialization (local, high priv); 135283 Native distribution unpack path traversal 5.3; 135285 Kotlin/JS package names 4.2; all published Dec 2. CVE-2026-53914 build cache metadata deserialization before 2.4.20, 6.7 Medium (CNA; forum claims NIST 9.8). kotlinx.serialization <1.12.0 recursive JSON DoS (CVE-2026-135271, Nov 23). Kotlin docs: 2.4.21 and 2.5.0 artifacts depend on kotlin-reflect 1.6.10 (CVE-2024-7254), add explicit 2.3+; 18-month JVM stdlib support per release line from 2.4.0. Ktor 3.6.2 (JWT issuer CVE-2026-142047), 3.6.1 (session forgery CVE-2026-123317). Fact-checker: 12 rows, 3 wording fixes.
+Sources:
+- https://certi.news/en/article/19194
+- https://kotlinlang.org/docs/security.html
+- https://app.opencve.io/cve/CVE-2026-135284
+- https://cveawg.mitre.org/api/cve/CVE-2026-53914
+- https://stack.watch/vuln/CVE-2026-135271/
+Output: output/2026-12-12-kotlin-security-digest/
+
 ## 2026-12-12: AMD MOAT, AI agents porting CUDA projects to ROCm/HIP (folder output/2026-12-12-amd-moat-cuda-ports/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: AMD ROCm Blogs (Jeff Daily) Dec 11, data to Nov 30. Claude Code or Codex; 587 screened, 179 adopted; 127 ports pass own tests on AMD GPUs, 105 on wave64+wave32+Windows; 119 PRs, 38 merged/landed, 77 open, 4 closed (FAISS, barney, cuBQL); ~111M tokens (lower bound), median ~710K/port, 67K-3.7M; 1,992/6,257 builds failed (~16 per port), 1,760/6,411 tests errored; >=70 latent bugs in 40 projects, 45 ROCm issues, 8 LLVM bugs; roles intake/planner/porter/reviewer/validator; humans adopt, approve every PR, one PR/project, opt-out; "A compile is not evidence."; warp 64 on GCN/CDNA1-4, 32 on RDNA/CDNA5; skill 330+ entries/93 runtime faults. Phoronix: MIT license, PyTorch3D, TornadoVM. Fact-checker: 16 rows, 1 fix (opens -> approves PR). All figures vendor-reported.
