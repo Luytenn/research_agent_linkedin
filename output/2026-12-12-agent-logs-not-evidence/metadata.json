@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "topic": "Agent logs are not audit evidence: Sysdig finds 82% of agent credential-file reads missing from agent logs (kernel saw them); ARTEX reports vs server logs; RawTrail for Claude Code",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "What AI agents don't log",
+      "url": "https://www.sysdig.com/blog/what-ai-agents-dont-log",
+      "publisher": "Sysdig",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Running ARTEX: What the Agent Reported and What the Server Saw",
+      "url": "https://mac.sploit.dk/blog/artex-experiments-results-and-target-logs",
+      "publisher": "Martin's Blog",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "RawTrail: Open-source tool records what Claude Code does on a Mac",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/rawtrail-ai-coding-agent-security",
+      "publisher": "Help Net Security",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Agent logs are not evidence",
+    "subtitle": "82% of credential reads were missing from agent logs; the kernel saw them all",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
