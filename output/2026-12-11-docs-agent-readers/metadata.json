@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-11",
+  "topic": "Agents now fetch most of your docs: Mintlify reports ~80% agent traffic (requests per page load, not readers) and Autopilot GA (Dec 10)",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Autopilot is now generally available",
+      "url": "https://www.mintlify.com/blog/autopilot-generally-available",
+      "publisher": "Mintlify",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "AI agents now drive 80% of documentation traffic, and it's changing how developers write",
+      "url": "https://thenewstack.io/mintlify-autopilot-docs-agents/",
+      "publisher": "The New Stack",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Mintlify docs data",
+      "url": "https://www.mintlify.com/data",
+      "publisher": "Mintlify",
+      "published": ""
+    },
+    {
+      "title": "The state of docs traffic: a 2026 midyear report",
+      "url": "https://www.mintlify.com/blog/state-of-docs-traffic",
+      "publisher": "Mintlify",
+      "published": "2026-07-29"
+    },
+    {
+      "title": "Traffic classification",
+      "url": "https://www.mintlify.com/docs/analytics/traffic-classification",
+      "publisher": "Mintlify",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Agents now fetch most of your docs",
+    "subtitle": "Mintlify reports ~80% agent traffic: it counts requests, not readers",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

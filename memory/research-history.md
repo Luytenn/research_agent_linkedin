@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-11: Agents now fetch most of your docs, Mintlify agent traffic and Autopilot GA (folder output/2026-12-11-docs-agent-readers/)
+Status: draft (image rendered locally)
+Key findings: Autopilot GA Dec 10 (context from trackers/chat/wikis/MCP, Slack review, launch-aware timing, auto-merge for reliably approved update types, signed commits, 250 credits per self-started drafting run, GitHub/GitLab/Azure Repos); TNS: 80% of Mintlify-hosted docs traffic from agents vs 12% a year earlier, Claude Code counted, crawlers excluded, 20,000 companies; data page: share = agent requests / (agent requests + human page views), requests per page load not readers, Claude Code 40% / ChatGPT+Codex 37% / Claude 10% of agent reads (Nov 12); midyear: 15.2% -> 66% (Jan-Jul), Markdown routes raise share, 2,400 runs on 20 sites, llms.txt ~90% fewer errors, 404s 2.23 -> 0.11 across conditions. Contradictions: TNS 'verified IP ranges' vs docs (UA only); merge rates 80/88% (TNS) vs 70->90% (blog).
+Sources:
+- https://www.mintlify.com/blog/autopilot-generally-available
+- https://thenewstack.io/mintlify-autopilot-docs-agents/
+- https://www.mintlify.com/data
+- https://www.mintlify.com/blog/state-of-docs-traffic
+- https://www.mintlify.com/docs/analytics/traffic-classification
+Output: output/2026-12-11-docs-agent-readers/
+
 ## 2026-12-11: Claude Code 2.1.346, guards the agent can't rewrite (folder output/2026-12-11-claude-code-guard-integrity/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: 2.1.346 (Dec 11): auto mode checks Claude's edits to scripts run by PreToolUse and PermissionRequest hooks; sandbox (macOS/Linux) keeps Claude Code's own program read-only, run npm ci / update Claude Code or Agent SDK outside the sandbox; Linux breaking: system bwrap and socat used even if others earlier on PATH, managed sandbox.bwrapPath/socatPath; also allowNewRepositories (macOS), claude mcp get redacts secrets, Linux hidden-credential writes now error. Docs: hooks/MCP run outside sandbox with user access; sandbox "isn't a security boundary", use container/VM; sandboxed writes to .claude settings, .mcp.json, .git/hooks, .git/config can fail; .git planting risk; auto mode routes protected-path writes to classifier. No rationale published by Anthropic. Fact-checker: 10 claims, 9 supported, 1 partial (bwrap/socat "are the sandbox" framing).
