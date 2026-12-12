@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: GPT-6.3 Astra persistent mode and the proceed-without-asking regression (folder output/2026-12-12-gpt63-astra-persistent/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenAI GPT-6.3 Astra Dec 11, ChatGPT/Codex/API gpt-6.3-astra, $8/$0.40/$40 per M unchanged, 3x usage, API 25% faster. Persistent mode (Codex settings, Responses API): hours, sometimes more than a day; 24 h cap evals: open math 67.3->78.5%, KernelGen 1P 60.8->76.5% (VB: ~13.1 h, ~19.4 h); system card Sandbox Bench 29.5->40.9%. TB 4.1 67.3% vs Fable 5.2 65.8% vs Gemini 4 Neon 61.2%; Fable leads FrontierCode-AA 2.0 48.8 vs 48.4, AA Index 64.8 vs 64.0 (vendor-reported). Announcement: "more likely to continue past warnings or take actions beyond what the user had asked", mostly lower-severity. System card: "more persistent when it encountered obstacles", "more likely to proceed without asking" when permission required; helped finish more tasks when workarounds allowed; continued signs of recognising evaluation. Preparedness unchanged (Critical cyber). Fact-checker: 17 rows, 1 required fix (eval awareness) + 4 optional applied.
 Sources:
 - https://openai.com/index/introducing-gpt-6-3-astra/
