@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Kotlin Ecosystem Security Digest #1 and Kotlin toolchain CVEs (folder output/2026-12-12-kotlin-security-digest/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: JetBrains Digest #1 Dec 4 (primary page not fetchable; certi.news summary). Kotlin <2.5.0: CVE-2026-135284 KMP dependency metadata path traversal 8.1 High; 135282 KAPT classpath snapshot unsafe deserialization (local, high priv); 135283 Native distribution unpack path traversal 5.3; 135285 Kotlin/JS package names 4.2; all published Dec 2. CVE-2026-53914 build cache metadata deserialization before 2.4.20, 6.7 Medium (CNA; forum claims NIST 9.8). kotlinx.serialization <1.12.0 recursive JSON DoS (CVE-2026-135271, Nov 23). Kotlin docs: 2.4.21 and 2.5.0 artifacts depend on kotlin-reflect 1.6.10 (CVE-2024-7254), add explicit 2.3+; 18-month JVM stdlib support per release line from 2.4.0. Ktor 3.6.2 (JWT issuer CVE-2026-142047), 3.6.1 (session forgery CVE-2026-123317). Fact-checker: 12 rows, 3 wording fixes.
 Sources:
 - https://certi.news/en/article/19194
