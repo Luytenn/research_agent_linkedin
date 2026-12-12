@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Claude status page uptime measured by successful requests (folder output/2026-12-12-claude-uptime-requests/)
+Status: draft (image rendered locally)
+Key findings: Claude changelog Dec 11: uptime = share of successful requests per five-minute window, per API model class, claude.ai, Claude Code; 5xx incl. 529 count as failures, 4xx incl. 429 excluded; SLAs unchanged; incident-based uptime still shown; daily ranges/monthly numbers in assets.claude.ai/statuspage/availability.json. JSON Nov 2026: Haiku/Sonnet/Opus-class 99.97, Fable-class 99.9, claude.ai Conversations 99.97, Login 99.99, Claude Code 99.97 (30d 99.96); bands from 2026-05-01. AlphaSignal: old method flat 30% unavailable for partial outages, up to 12 months data. Fact-checker: 11 rows, 1 wording fix (gap -> ~3x failed requests). Band thresholds not used (unclear).
+Sources:
+- https://claude.com/changelog/status-page-uptime-from-requests
+- https://assets.claude.ai/statuspage/availability.json
+- https://alphasignal.ai/news/anthropic-rebuilds-claude-uptime-tracking-to-catch-real-request-failures
+- https://status.claude.com/
+Output: output/2026-12-12-claude-uptime-requests/
+
 ## 2026-12-12: Kotlin Ecosystem Security Digest #1 and Kotlin toolchain CVEs (folder output/2026-12-12-kotlin-security-digest/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: JetBrains Digest #1 Dec 4 (primary page not fetchable; certi.news summary). Kotlin <2.5.0: CVE-2026-135284 KMP dependency metadata path traversal 8.1 High; 135282 KAPT classpath snapshot unsafe deserialization (local, high priv); 135283 Native distribution unpack path traversal 5.3; 135285 Kotlin/JS package names 4.2; all published Dec 2. CVE-2026-53914 build cache metadata deserialization before 2.4.20, 6.7 Medium (CNA; forum claims NIST 9.8). kotlinx.serialization <1.12.0 recursive JSON DoS (CVE-2026-135271, Nov 23). Kotlin docs: 2.4.21 and 2.5.0 artifacts depend on kotlin-reflect 1.6.10 (CVE-2024-7254), add explicit 2.3+; 18-month JVM stdlib support per release line from 2.4.0. Ktor 3.6.2 (JWT issuer CVE-2026-142047), 3.6.1 (session forgery CVE-2026-123317). Fact-checker: 12 rows, 3 wording fixes.

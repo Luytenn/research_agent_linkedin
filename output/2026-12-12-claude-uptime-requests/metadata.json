@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "Claude status page uptime now measured by successful requests (Anthropic, Dec 11): five-minute windows per API model class, claude.ai, Claude Code; 5xx incl. 529 count, 4xx incl. 429 excluded; SLAs unchanged; incident-based uptime still shown; public availability.json (Nov: 99.97% Haiku/Sonnet/Opus-class, 99.9% Fable-class); old method counted partial outages as flat 30% (AlphaSignal)",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Claude status page uptime now measured by successful requests",
+      "url": "https://claude.com/changelog/status-page-uptime-from-requests",
+      "publisher": "Claude changelog (Anthropic)",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Claude availability data (availability.json)",
+      "url": "https://assets.claude.ai/statuspage/availability.json",
+      "publisher": "Anthropic",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Anthropic Rebuilds Claude Uptime Tracking to Catch Real Request Failures",
+      "url": "https://alphasignal.ai/news/anthropic-rebuilds-claude-uptime-tracking-to-catch-real-request-failures",
+      "publisher": "AlphaSignal",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Claude Status",
+      "url": "https://status.claude.com/",
+      "publisher": "Anthropic",
+      "published": "2026-12-12"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your 429s are not their downtime",
+    "subtitle": "Claude's status page now counts successful requests, per model class",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
