@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Copilot usage metrics recount, version your AI adoption metric definitions (folder output/2026-12-12-copilot-metrics-recount/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog Dec 11: code review shared cloud agent platform so counted as cloud agent; now cloud agent counts/used_copilot_cloud_agent only cloud agent; each review counts once in session_count (code_review); requests without session ID excluded from session_count; from Dec 10 data, earlier days not restated, 28-day/weekly/monthly mix, wait 28 days; "actual Copilot usage hasn't changed, only how it's counted has"; billing unaffected. January: Phase 2 "Agent use" (cloud agent/code review/CLI), Phase 3 "Agent first" (Copilot app or VS Code Agents window), ai_adoption_phase.version v2, earlier v1 not recalculated. Docs today: Phase 2 "Agent first" = exactly one surface, Phase 3 "Multi-agent"; 2 distinct days in trailing 28. Oct 6: SDK-based IDE agent sessions unattributed, most left out, some counted as CLI, no backfill. Docs: ROI "directional associations, not proof". Fact-checker: 27 rows, 3 required fixes + 1 optional applied.
 Sources:
 - https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
