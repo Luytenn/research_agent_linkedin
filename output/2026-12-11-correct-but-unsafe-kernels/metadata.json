@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "topic": "Correct but Unsafe (NVIDIA, arXiv 2612.06798, Dec 4; Help Net Security Dec 10): 170 of 2,876 test-passing AI-written CUDA kernels (5.9%) had memory/thread-safety violations; 76 correct at trigger, 86 only at untested inputs; prompting 3.6%->2.5% n.s.; self-review poor; GPT-6 Sol 6.0% vs Opus 5.5 0.4%; in-loop checks 17->6->2 of 157",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+      "url": "https://arxiv.org/abs/2612.06798",
+      "publisher": "arXiv (NVIDIA)",
+      "published": "2026-12-04"
+    },
+    {
+      "title": "AI-written CUDA kernels can pass their tests and still be unsafe",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/",
+      "publisher": "Help Net Security",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Compute Sanitizer documentation (v2026.3.0)",
+      "url": "https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html",
+      "publisher": "NVIDIA",
+      "published": "2026-09-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Tests pass. Memory doesn't.",
+    "subtitle": "1 in 17 AI-written CUDA kernels that passed their tests had a safety bug",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

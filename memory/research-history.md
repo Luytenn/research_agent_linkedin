@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-11: Correct but Unsafe, safety violations in AI-written CUDA kernels (folder output/2026-12-11-correct-but-unsafe-kernels/)
+Status: draft (image rendered locally)
+Key findings: NVIDIA preprint (Dec 4): 8 models, SOL-ExecBench (201) + CUDABench (500), Compute Sanitizer 2025.4.1; ~1 in 17 test-passing kernels unsafe (HNS: 170/2,876 = 5.9%; 76 correct at trigger, 86 untested inputs only); 32-bit index wrap at 8,193 tokens crashed full Qwen3-8B on 18 prompts; prompting 3.6%->2.5% not significant; self-review 30.5% located vs 34.9% clean flagged; GPT-6 Sol 6.0% vs Opus 5.5 0.4% (odds ~21x); GPT-6 Sol loops 17->6 (sanitizer, 0.863x speed)->3->2 (LLM auditor) of 157; legal input space 2.7%->1.1%; unsafe kernels not faster (0.92x, CI 0.75-1.10). Limits: Blackwell Ultra, global/tensor races missed, 1 GiB inputs. AI Weekly overstated prompting effect (contradiction noted, not used). Fact-checker: 11 claims supported.
+Sources:
+- https://arxiv.org/abs/2612.06798
+- https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/
+- https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html
+Output: output/2026-12-11-correct-but-unsafe-kernels/
+
 ## 2026-12-11: Gemini Transcribe 1 and Gemini Transcribe Live 1 (folder output/2026-12-11-gemini-transcribe-models/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Google blog Dec 10: Live 1 streaming (88 languages, 8 kHz calls), Transcribe 1 batch (93 languages, up to 8 h, word timestamps, up to 8 speakers under 15 min, ~30% faster than 3.5 Transcribe); 1,000 vocab terms; vendor WER 2.2% (Transcribe 1, non-streaming) and 2.6% (Live 1, streaming) on Artificial Analysis, Live 1 #1 streaming on Voice Arena. AI Studio docs: live sessions 10 min, PCM 16/8 kHz, diarization/timestamps on Live return 400. Pricing: ~$0.19/h and ~$0.38/h estimated; free-tier data used to improve products. Copes Dec 11: small independent test confirms gains (0.95 vs 2.18 podcast, 1.10 vs 4.41 noisy phone), SMART incompatible with speaker labels/timestamps. Fact-checker: 20 claims, 1 partial fixed (hook "one request").
