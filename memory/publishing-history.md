@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-12 | Seven AI founders, seven losses: autonomous companies in the wild | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Small model, own eval: Grafana O11y-1 Flash and Gavel-1 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | A day of autonomy, fewer questions: GPT-6.3 Astra persistent mode | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Agent logs are not evidence: what the kernel saw that the agent did not log (Sysdig) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

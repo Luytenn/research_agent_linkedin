@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Seven AI founders, seven losses: autonomous companies in the wild (folder output/2026-12-12-autonomous-companies/)
+Status: draft (image rendered locally)
+Key findings: arXiv 2612.11474 (Dec 7, Hong and Kumar, The General Intelligence Company of New York); 7 Claude Opus 5.5 agents with Ramp card, bank, Stripe, ad accounts, social via Cofounder MCP; 12 days; all seven at a loss; 183,508 tool calls (55% GTM); $4,807 avg spend, ~38% in 48 h, inference ~half and largest expense for every company; 19 active returning users across four; Patina and Vacancy $48 ARR each; three model-generated ideas no signups; 104 delegate_human requests (missing tool 28, proof-of-person 24); 644 Prolific testers; Forth COGS $26.09, $11.09 above fee; $9.71/$5.88 per revenue dollar; limits: 12 days, one run per idea, new accounts. Context: Project Vend phase two (bureaucracy matters), USV seed in Cofounder. Fact-checker: 28 rows, 1 contradicted (Vend claim removed), 5 partial fixed, X source dropped (unverifiable). Secondary aggregators misstate figures.
+Sources:
+- https://arxiv.org/abs/2612.11474
+- https://arxiv.org/html/2612.11474v1
+- https://www.anthropic.com/research/project-vend-2
+- https://www.usv.com/writing/the-race-to-run-businesses-autonomously-cofounder-by-the-general-intelligence-company-of-new-york
+Output: output/2026-12-12-autonomous-companies/
+
 ## 2026-12-12: Grafana O11y-1 Flash and Gavel-1, small specialist model + own eval (folder output/2026-12-12-grafana-o11y-flash/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Grafana Dec 10; O11y-1 Flash LoRA fine-tune of Qwen3.8-27B, Apache 2.0, BF16/FP8 on HF, 11,976 synthetic Grafana Assistant agent turns (no customer data), Grafana MCP server + LGTM; o11y-bench 1.1 (64 tasks, 3 attempts) 52/64 (81.3%) vs 41/64 (64.1%); dashboarding 1/7->4/7; IFBench 79 vs 79.5, HLE 30.2 vs 30.8 within noise; TNS: Opus 5.5 60/64; limits: regressions, narrow set, different serving providers, wrong queries possible, narrowly scoped service account. Gavel-1 family (Decider 1.3 / Decider Flash 1.3 5B / d3-nano 2B), fail/partial/pass probabilities, JudgeBench 538 sessions 94 tasks 88.2 vs Haiku 5.5 66.0 (Decider 1.3 73.8), ~1/4 Haiku cost, 1.1 s vs 4.5 s; Nano passes 45% of bad sessions; not perfectly calibrated. Fact-checker: 25 rows, 5 fixes (invented quote removed, attribution, qualifiers). Contradictions: FAQ "built from scratch" vs LoRA; latency 0.4 s (TNS) vs 1.1 s (Grafana); 66 = "previous decision model" (press) vs Haiku 5.5 (blog).

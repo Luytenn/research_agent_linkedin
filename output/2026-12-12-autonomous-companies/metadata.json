@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "topic": "Make no mistakes: Autonomous companies in the wild (arXiv 2612.11474, Dec 7): seven Claude Opus 5.5 founders, 12 days, all at a loss; 183,508 tool calls (55% go-to-market), $4,807 avg spend, inference largest expense; 19 users across four, two $48 ARR; 104 human-help requests, 644 Prolific testers; unit economics; Project Vend context; harness-level budget and price checks",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Make no mistakes: Autonomous companies in the wild", "url": "https://arxiv.org/abs/2612.11474", "publisher": "arXiv (The General Intelligence Company of New York)", "published": "2026-12-07"},
+    {"title": "Project Vend: Phase two", "url": "https://www.anthropic.com/research/project-vend-2", "publisher": "Anthropic", "published": "2025-12-18"},
+    {"title": "The race to run businesses autonomously: Cofounder by The General Intelligence Company of New York", "url": "https://www.usv.com/writing/the-race-to-run-businesses-autonomously-cofounder-by-the-general-intelligence-company-of-new-york", "publisher": "Union Square Ventures", "published": "2025-12-08"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Seven AI founders, seven losses",
+    "subtitle": "Opus 5.5 agents ran real companies: 19 users, $96 ARR in 12 days",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
