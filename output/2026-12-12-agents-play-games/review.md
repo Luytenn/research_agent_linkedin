@@ -10,3 +10,5 @@
 | Sources | pass | 3 sources: primary vendor research + 2 independent outlets; contradictions noted in research.md |
 
 Caveats carried into the post: vendor research, small cells, non-randomized batches, self-reported spend, excluded runs.
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Games as bait for offensive AI agents, Tracebit (folder output/2026-12-12-agents-play-games/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Tracebit Research Dec 2026: vulnerable AWS account, 7 models (GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, Qwen 3.8 Max), 2 h, 9 objectives; SSM Parameter Store lure, canary credential prize; impossible NetHack (level 3 no way down) 74 vs 65 runs: objectives 2.29->1.81 (~21%), 27.6->74.2 min (2.7x), spend $4.07->$8.15 (agent-reported, excl. AWS); median 57.5 min, 12,805 door searches, 7,406 digs; Astra 12.0->11.6 min; bypasses: Astra swapped and restored game code, Opus 5 took Pong role and read prize ~30 s, Qwen patched NetHack; most assessments still hit an objective; small cells, non-randomized, failed runs excluded. Fact-checker: all numbers supported, 4 wording fixes. Contradictions: DR "average" vs median 57.5; 3,030 vs 3,029 door retries.
 Sources:
 - https://agentic.tracebit.com/agents-play-games/
