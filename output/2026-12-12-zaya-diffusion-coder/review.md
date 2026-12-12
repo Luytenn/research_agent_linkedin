@@ -10,3 +10,5 @@
 | Sources | pass | Two primary (Zyphra, HF card) plus two secondary dated Dec 10-11. |
 
 Caveats carried into the post: self-reported, unreproduced benchmarks; speedup depends on concurrency and text; decode-only measurements; no Transformers speedup.
+
+Facebook publish (standing policy): failed, exit 1, Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST. Not retried.

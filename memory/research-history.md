@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: ZAYA1.5-8B-Diffusion, open self-speculative diffusion coder (folder output/2026-12-12-zaya-diffusion-coder/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Zyphra Dec 10, Apache 2.0; 8.8B total/1.3B active top-1 MoE (16 experts), CCA, 131K ctx, 9.5B checkpoint incl. 0.67B draft heads; one network drafts (one-step masked diffusion, anchor + 7 drafts, 16-token canvas, Markov head) and verifies autoregressively in the same pass; 2.2/7 accepted, 3.2 tokens/pass avg, 2.6 new text, ~5 repeated, ~7 long repeats; B200 FP8 decode-only, prefix caching off, <=4,096 out tokens, 478-prompt packet: 1,215 tok/s single request (first 48 prompts), >25,000 at 128; speedup 2.1x/1.7-1.8x/1.4x; same distribution as AR; Transformers no speedup, vLLM vllm/vllm-openai:zaya + single_forward; evals temp 0.6 thinking on, same harness per eval (Hermes/Pi/Terminus-2); SWE-bench Verified 61.1 vs Laguna XS 2.1 60.2, Pro v2 58.3 vs 77.4, TB2.1 27.7, 16-eval avg 49.5 = Nemotron 3.5 Lightning, AA-LCR 57.7 vs 60.5/64.0; unreproduced; tech report pending. Fact-checker: 25 rows, 4 fixes (harness wording, vLLM image credit, Pro v2 framing, hook context). Contradiction: 8.8B vs ~9.51B metadata (draft heads).
 Sources:
 - https://www.zyphra.com/our-work/zaya1.5-8b-diffusion
