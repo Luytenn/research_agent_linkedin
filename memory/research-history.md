@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: PyTorch GreenLight, scoping an AI reviewer's approval authority (folder output/2026-12-12-pytorch-greenlight/)
+Status: draft (image rendered locally)
+Key findings: InfoQ Nov 27: GreenLight = open-source take on Meta RADAR, AI reviewer approves PRs from PyTorch maintainers, scan every 5 min, LAND approves+labels, NO_LAND withdraws. #9417 (Nov 12): any merge-rule approver on any path; hard stops (security, CI privilege, merge auth, pinned third-party, re-land reverts, public API, hiding CI failure); "when you cannot settle whether a step applies, NO_LAND"; >200 files scope_too_large. #9643 (Nov 30): catch-all rule (patterns *) let approval alone merge any file; now one rule must name author and cover every changed file, else shadow; fail closed >200/empty/count mismatch, head or base moved. RADAR: 535,290 reviewed / 331,720 landed, ~1/3 revert, ~1/50 PI vs non-RADAR, ACR >=8/10, P50/P20/P5 caps, 60-day zero-PI, <=2,000/day, OSS/SOX excluded; §6.3 non-random assignment. Fact-checker: 18 rows, 3 fixes applied. Contradictions: InfoQ file-specific vs #9417 any-path (dated difference); InfoQ slug mismatch; README robots-blocked.
+Sources:
+- https://github.com/pytorch/test-infra/pull/9643
+- https://github.com/pytorch/test-infra/pull/9417
+- https://arxiv.org/abs/2605.30208
+- https://www.infoq.com/news/2026/11/uber-agent-spend-steady/
+Output: output/2026-12-12-pytorch-greenlight/
+
 ## 2026-12-12: Grafana O11y-1 Flash and Gavel-1, small specialist model + own eval (folder output/2026-12-12-grafana-o11y-flash/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Grafana Dec 10; O11y-1 Flash LoRA fine-tune of Qwen3.8-27B, Apache 2.0, BF16/FP8 on HF, 11,976 synthetic Grafana Assistant agent turns (no customer data), Grafana MCP server + LGTM; o11y-bench 1.1 (64 tasks, 3 attempts) 52/64 (81.3%) vs 41/64 (64.1%); dashboarding 1/7->4/7; IFBench 79 vs 79.5, HLE 30.2 vs 30.8 within noise; TNS: Opus 5.5 60/64; limits: regressions, narrow set, different serving providers, wrong queries possible, narrowly scoped service account. Gavel-1 family (Decider 1.3 / Decider Flash 1.3 5B / d3-nano 2B), fail/partial/pass probabilities, JudgeBench 538 sessions 94 tasks 88.2 vs Haiku 5.5 66.0 (Decider 1.3 73.8), ~1/4 Haiku cost, 1.1 s vs 4.5 s; Nano passes 45% of bad sessions; not perfectly calibrated. Fact-checker: 25 rows, 5 fixes (invented quote removed, attribution, qualifiers). Contradictions: FAQ "built from scratch" vs LoRA; latency 0.4 s (TNS) vs 1.1 s (Grafana); 66 = "previous decision model" (press) vs Haiku 5.5 (blog).
