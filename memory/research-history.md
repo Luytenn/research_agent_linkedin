@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-12: US House open-weight AI proposals, TRACE Act and SAFE AI Act draft (folder output/2026-12-12-open-weight-bills/)
+Status: draft (image rendered locally)
+Key findings: TRACE Act (Gottheimer/Moolenaar, introduced Dec 9): covered platform hosts covered models for download; covered model = foundation model/agent/tool developed or provided by a foreign entity of concern (42 U.S.C. 18741(a)) or derived from one; foundation models also need Commerce parameter threshold, designation, or uploader covered-use declaration (offensive cyber/CBRN). Download KYC: name, country, affiliation, verified email+phone (+payment); individual uploaders gov ID; orgs formation docs/EIN/beneficial owners; delete 2 years after last access, no sale/ads/training; $50K per platform violation, $10K for knowingly false user info; safe harbor; Commerce OICTS 1-year rulemaking; no pre-approval. SAFE AI Act (Jacobs/Maloy/Beyer) discussion draft Dec 2, introduction planned 120th Congress; frontier 10^26 ops, covered developer $100M training spend (aggregate vs 12-month ambiguity), derived-model developers $10M; Sec. 202(g) weight-release restrictions capability-based only; Sec. 205(b)(8) no-release thresholds; CAISI in Commerce separate from NIST (Nextgov says NIST). Viral $10M/day and $10K download-fine claims: $10K misread; $10M/day unverified (Title VII unreadable). Fact-checker: 19 rows, 4 fixes applied.
+Sources:
+- https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
+- https://www.yahoo.com/news/politics/articles/bipartisan-duo-wants-trace-ai-095343541.html
+- https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation
+- https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+- https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/
+Output: output/2026-12-12-open-weight-bills/
+
 ## 2026-12-12: PyTorch GreenLight, scoping an AI reviewer's approval authority (folder output/2026-12-12-pytorch-greenlight/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: InfoQ Nov 27: GreenLight = open-source take on Meta RADAR, AI reviewer approves PRs from PyTorch maintainers, scan every 5 min, LAND approves+labels, NO_LAND withdraws. #9417 (Nov 12): any merge-rule approver on any path; hard stops (security, CI privilege, merge auth, pinned third-party, re-land reverts, public API, hiding CI failure); "when you cannot settle whether a step applies, NO_LAND"; >200 files scope_too_large. #9643 (Nov 30): catch-all rule (patterns *) let approval alone merge any file; now one rule must name author and cover every changed file, else shadow; fail closed >200/empty/count mismatch, head or base moved. RADAR: 535,290 reviewed / 331,720 landed, ~1/3 revert, ~1/50 PI vs non-RADAR, ACR >=8/10, P50/P20/P5 caps, 60-day zero-PI, <=2,000/day, OSS/SOX excluded; §6.3 non-random assignment. Fact-checker: 18 rows, 3 fixes applied. Contradictions: InfoQ file-specific vs #9417 any-path (dated difference); InfoQ slug mismatch; README robots-blocked.

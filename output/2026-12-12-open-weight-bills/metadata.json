@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "topic": "US House open-weight AI proposals: TRACE Act (Gottheimer/Moolenaar, Dec 9) KYC for covered models from or derived from foreign entities of concern (Commerce thresholds, download name/country/affiliation/email/phone, uploader ID, $50K platform / $10K knowingly-false user fines, 1-year rulemaking); SAFE AI Act discussion draft (Jacobs/Maloy/Beyer, Dec 2): 10^26 ops, $100M training spend, capability-based weight-release restrictions, developer no-release thresholds; $10M/day claim unverified",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Gottheimer, Moolenaar introduce bipartisan legislation (TRACE Act) + bill text",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "publisher": "Office of Rep. Josh Gottheimer",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Bipartisan duo wants to trace AI model use",
+      "url": "https://www.yahoo.com/news/politics/articles/bipartisan-duo-wants-trace-ai-095343541.html",
+      "publisher": "Semafor (via Yahoo News)",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "Reps. Jacobs, Maloy, Beyer release SAFE AI Act discussion draft",
+      "url": "https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation",
+      "publisher": "Office of Rep. Sara Jacobs",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "SAFE AI Act discussion draft text",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "publisher": "Office of Rep. Sara Jacobs",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+      "publisher": "Nextgov/FCW",
+      "published": "2026-12-04"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Open-weight AI bills: read the text",
+    "subtitle": "TRACE Act KYC for covered models, SAFE AI Act draft on weight release",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
