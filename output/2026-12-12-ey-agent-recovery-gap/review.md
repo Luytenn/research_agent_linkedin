@@ -10,3 +10,5 @@
 | Sources | pass | 2 primary EY pages + Fortune |
 
 Caveats carried into the post: self-reported, unweighted, correlational, not an audit; severity not measured.
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: EY agentic AI survey, halt vs recover (folder output/2026-12-12-ey-agent-recovery-gap/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: EY + Oxford Economics, 1,754 leaders (1,606 C-suite, 148 gov), orgs using agents, 25 countries, 17 sectors, Jul 17-Aug 19 2026, self-reported/unweighted; 41% agents make/approve material decisions; 99% issue or near miss needing intervention, 53% with potential impact, severity not measured; 65% can halt/revoke, 52% live monitoring; chain of control monitor 26% (456) -> detect 11% (194) -> recover 6% (105); chain vs others: errors take effect 23% vs 38%, savings 64% vs 39%, stopped before effect 77% vs 62%; reversible actions: test rollback; irreversible: define approval before execution, test containment/notify/remediate. Fact-checker: 22 rows, 2 required fixes (unsupported survey name "first Trust in Agentic AI", approval wording). Contradictions: 19% contracts (release) vs 22% regulatory filings (Insights); separate "26% cannot produce an audit log".
 Sources:
 - https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth
