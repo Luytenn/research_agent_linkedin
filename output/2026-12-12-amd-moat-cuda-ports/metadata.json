@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "topic": "AMD MOAT (ROCm Blogs Dec 11): Claude Code/Codex agents ported 127 CUDA projects to HIP passing their own tests (105 on wave64, wave32, Windows); 587 screened/179 adopted; 119 upstream PRs, 38 merged or landed; ~111M tokens, median ~710K per port; 1,992/6,257 builds failed; five roles, test gate on AMD GPUs, a person approves every PR, one PR per project, opt-out; warp-size 32 vs 64 lesson; 330+ entry reusable skill; >=70 latent bugs, 8 LLVM bugs; vendor-reported",
+  "category": "Automation",
+  "sources": [
+    {
+      "title": "MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "publisher": "AMD ROCm Blogs",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+      "url": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+      "publisher": "Phoronix",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "AMD says AI agents ported 127 CUDA projects to HIP",
+      "url": "https://ai.info/news/amd-moat-ai-agents-cuda-hip-ports",
+      "publisher": "AI.info",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "127 CUDA ports by AI agents. 38 merged.",
+    "subtitle": "AMD's MOAT: tests on real GPUs are the gate, a person approves every PR",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
