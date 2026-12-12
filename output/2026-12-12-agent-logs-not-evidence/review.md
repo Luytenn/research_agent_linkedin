@@ -10,3 +10,5 @@
 | Sources | pass | 2 primary (Sysdig data, first-hand ARTEX lab post) + Help Net Security |
 
 Caveats carried into the post: Sysdig is a runtime-security vendor; one organization, one month. RawTrail has no independent benchmarks.
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

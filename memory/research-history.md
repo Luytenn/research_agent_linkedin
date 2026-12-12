@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Agent logs are not audit evidence, Sysdig (folder output/2026-12-12-agent-logs-not-evidence/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Sysdig (Crystal Morin, Dec 8): one software dev org, one month, kernel sensor (collect only) + agent hooks; 82% of agent credential-file reads had no agent-log entry, kernel logged them every time; 95% of agent-binary reads unrecorded; 2.6M processes vs 374K tool calls (~7 per call, 6-9 per shell call); 20% of kernel sessions had no tool call, 12% of agent-logged sessions no kernel record (MCP/read/edit); "not a flaw, per se. But it is a limitation"; four records: intent, agent log, what ran, what it could reach. Martin's Blog (Dec 10): authorised artex-ymh runs vs replicas of one customer's 8 web apps (tests Nov 18-Dec 6); concrete reports match server; task-2/task-5 false completions; 8,161,553 requests and 98 PHP-FPM worker-limit hits not reported. RawTrail (Help Net, Dec 9): open-source, Apple Silicon macOS 26+, Claude Code sessions, alerts on SSH/cloud key reads, refuses in protect mode, no independent numbers. Fact-checker: 31 rows, 4 required fixes applied (pentester/open-source for ARTEX, not-a-bug wording, RawTrail protect mode, replica wording).
 Sources:
 - https://www.sysdig.com/blog/what-ai-agents-dont-log
