@@ -24,3 +24,5 @@ No unsupported numbers. Takeaways are the author's opinion, aligned with the pap
 - Relevance: pass (AI-written code, agent optimization loops, engineering automation)
 - Image quality: pass (1920x1080, checked visually, text fits and reads well)
 - Sources: pass (primary paper, secondary report, official docs)
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
