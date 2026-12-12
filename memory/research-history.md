@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-12: EY agentic AI survey, halt vs recover (folder output/2026-12-12-ey-agent-recovery-gap/)
+Status: draft (image rendered locally)
+Key findings: EY + Oxford Economics, 1,754 leaders (1,606 C-suite, 148 gov), orgs using agents, 25 countries, 17 sectors, Jul 17-Aug 19 2026, self-reported/unweighted; 41% agents make/approve material decisions; 99% issue or near miss needing intervention, 53% with potential impact, severity not measured; 65% can halt/revoke, 52% live monitoring; chain of control monitor 26% (456) -> detect 11% (194) -> recover 6% (105); chain vs others: errors take effect 23% vs 38%, savings 64% vs 39%, stopped before effect 77% vs 62%; reversible actions: test rollback; irreversible: define approval before execution, test containment/notify/remediate. Fact-checker: 22 rows, 2 required fixes (unsupported survey name "first Trust in Agentic AI", approval wording). Contradictions: 19% contracts (release) vs 22% regulatory filings (Insights); separate "26% cannot produce an audit log".
+Sources:
+- https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth
+- https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator
+- https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/
+Output: output/2026-12-12-ey-agent-recovery-gap/
+
 ## 2026-12-12: Grafana O11y-1 Flash and Gavel-1, small specialist model + own eval (folder output/2026-12-12-grafana-o11y-flash/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Grafana Dec 10; O11y-1 Flash LoRA fine-tune of Qwen3.8-27B, Apache 2.0, BF16/FP8 on HF, 11,976 synthetic Grafana Assistant agent turns (no customer data), Grafana MCP server + LGTM; o11y-bench 1.1 (64 tasks, 3 attempts) 52/64 (81.3%) vs 41/64 (64.1%); dashboarding 1/7->4/7; IFBench 79 vs 79.5, HLE 30.2 vs 30.8 within noise; TNS: Opus 5.5 60/64; limits: regressions, narrow set, different serving providers, wrong queries possible, narrowly scoped service account. Gavel-1 family (Decider 1.3 / Decider Flash 1.3 5B / d3-nano 2B), fail/partial/pass probabilities, JudgeBench 538 sessions 94 tasks 88.2 vs Haiku 5.5 66.0 (Decider 1.3 73.8), ~1/4 Haiku cost, 1.1 s vs 4.5 s; Nano passes 45% of bad sessions; not perfectly calibrated. Fact-checker: 25 rows, 5 fixes (invented quote removed, attribution, qualifiers). Contradictions: FAQ "built from scratch" vs LoRA; latency 0.4 s (TNS) vs 1.1 s (Grafana); 66 = "previous decision model" (press) vs Haiku 5.5 (blog).

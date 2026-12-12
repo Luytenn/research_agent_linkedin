@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "topic": "EY agentic AI survey (Dec 3; Fortune Dec 11): 1,754 leaders, 41% let agents approve material decisions, 99% issue or near miss, 65% can halt but 6% can monitor, detect and roll back (26%/11%/6% funnel); 23% vs 38% errors take effect; design for reversibility",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth",
+      "publisher": "EY",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "The agentic AI paradox: Control isn't a brake, it's an accelerator",
+      "url": "https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator",
+      "publisher": "EY",
+      "published": "2026-12-03"
+    },
+    {
+      "title": "41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes",
+      "url": "https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/",
+      "publisher": "Fortune",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "A stop button is not an undo",
+    "subtitle": "EY: 65% can halt an AI agent, 6% can monitor, detect and roll back",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
