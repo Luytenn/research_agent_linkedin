@@ -3,11 +3,36 @@
   "topic": "HashiCorp CI incident (HCSEC-2026-64): two HashiCorp bot accounts pushed probe-* branch workflows and Go tests to 12 repos on Dec 5, exposing CI secrets that appear to include release keys and signing-service credentials (Aikido); HashiCorp found no Signore1 exfiltration or unauthorized signing Dec 4-8; HCP Terraform unauthorized access and suspension (Dec 9 update), small subset of customers notified (Dec 11); environment-scoped release secrets and bot-account inventory",
   "category": "Automation",
   "sources": [
-    {"title": "HCSEC-2026-64: Security update regarding HashiCorp CI systems", "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844", "publisher": "HashiCorp", "published": "2026-12-07"},
-    {"title": "Stolen HashiCorp release keys put Terraform and Vault users at risk", "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk", "publisher": "Aikido Security", "published": "2026-12-07"},
-    {"title": "HashiCorp GitHub breach exposes keys used to publish software", "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/", "publisher": "BleepingComputer", "published": "2026-12-07"},
-    {"title": "HashiCorp suspends HCP Terraform after breach", "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/", "publisher": "Help Net Security", "published": "2026-12-10"},
-    {"title": "Deployments and environments", "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments", "publisher": "GitHub Docs", "published": ""}
+    {
+      "title": "HCSEC-2026-64: Security update regarding HashiCorp CI systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "publisher": "HashiCorp",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Stolen HashiCorp release keys put Terraform and Vault users at risk",
+      "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk",
+      "publisher": "Aikido Security",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "publisher": "BleepingComputer",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "HashiCorp suspends HCP Terraform after breach",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+      "publisher": "Help Net Security",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Deployments and environments",
+      "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments",
+      "publisher": "GitHub Docs",
+      "published": ""
+    }
   ],
   "image": {
     "status": "generated",
@@ -25,5 +50,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-12T11:21:17Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }

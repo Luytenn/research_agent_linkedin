@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-12 | When the bot is the attacker: HashiCorp CI bot accounts and exposed release-signing secrets | draft | | |
+| 2026-12-12 | When the bot is the attacker: HashiCorp CI bot accounts and exposed release-signing secrets | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | A day of autonomy, fewer questions: GPT-6.3 Astra persistent mode | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Agent logs are not evidence: what the kernel saw that the agent did not log (Sysdig) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Ask less, rule more: Claude Duet out of preview, standing rules become your agent policy | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

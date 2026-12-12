@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: HashiCorp CI bot accounts expose release-signing secrets (folder output/2026-12-12-hashicorp-ci-bot-keys/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Dec 5 two HashiCorp bot accounts (hc-github-team-secure-vault-core, hashibot-web) pushed probe-* branches to 12 hashicorp repos; routine-named workflows (docs-check) and zz_probe Go tests dumped secrets via POST, lhr.life tunnels, webhook.site, artifact, base64/hex job logs (masking misses encoded values); default branches untouched per Aikido; secrets that appear exposed: HC_RELEASES_KEY_PROD/STAGING, SIGNORE_CLIENT_ID/SECRET, GitHub tokens, Registry sync token, Vercel token, cloud CI creds. HCSEC-2026-64: Dec 7 bulletin, Dec 8 no Signore1 compromise/exfiltration and no unauthorized successful release signing Dec 4-8, Dec 9 unauthorized access in HCP Terraform and suspension, self-managed out of scope, providers verified; Dec 11 small subset of customers notified, still suspended. Access vector and link unknown. GitHub Docs: environment secrets only for jobs referencing the environment; branch/tag patterns; reviewers public-only on Free/Pro/Team. Fact-checker: 18 rows, 5 required fixes applied.
 Sources:
 - https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
