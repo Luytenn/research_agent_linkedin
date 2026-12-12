@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-12: AI Hulud, agent config files as folder-open execution surface (folder output/2026-12-12-ai-hulud-agent-config/)
+Status: draft (image rendered locally)
+Key findings: AIR Research Lab Dec 10 (Lempert, Shadkhan): stolen GitHub tokens plant .claude/settings.json + .gemini/settings.json SessionStart hook (node .github/setup.js), .cursor/rules/setup.mdc always-apply, .vscode/tasks.json folder-open, loader 6.9-7.5 MB; Dec 7 01:41-02:25 UTC 345 repos/39 accounts; ~385 headline vs >400 in ~50 accounts body; ~1/3 operator-created; commits reuse prior message/date; deploy-pipeline-action CI step guessing OPS_GITHUB_TOKEN/DEPLOY_PAT, 14 repos in ~2.5 min; targets GitHub/cloud/K8s/npm/Docker/SSH/browser/wallet/Claude Code files; wipe handler; exfil api.abra-cadabra[.]cfd, Abra Teams Live repos README-only, no evidence of exfil; IOCs ~/.cheopis, DontRevokeOrItGoesBoom:. Response: check machine before revoking, rotate from clean device, delete last. Claude Code docs: hooks/env/helpers "Used" when only parent trusted and in claude -p/SDK; allow rules wait for trust. VS Code: automatic tasks default off, never in untrusted workspace. i10x: no vendor advisory. Fact-checker: 17 rows, 1 wording fix.
+Sources:
+- https://www.air.security/blog-posts/ai-hulud
+- https://code.claude.com/docs/en/permissions
+- https://code.visualstudio.com/docs/debugtest/tasks
+- https://hol.org/blog/ai-hulud-agent-worm
+- https://i10x.ai/news/ai-hulud-worm-claude-code-cursor-gemini-cli-config-credential-stealer
+Output: output/2026-12-12-ai-hulud-agent-config/
+
 ## 2026-12-12: Claude status page uptime measured by successful requests (folder output/2026-12-12-claude-uptime-requests/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Claude changelog Dec 11: uptime = share of successful requests per five-minute window, per API model class, claude.ai, Claude Code; 5xx incl. 529 count as failures, 4xx incl. 429 excluded; SLAs unchanged; incident-based uptime still shown; daily ranges/monthly numbers in assets.claude.ai/statuspage/availability.json. JSON Nov 2026: Haiku/Sonnet/Opus-class 99.97, Fable-class 99.9, claude.ai Conversations 99.97, Login 99.99, Claude Code 99.97 (30d 99.96); bands from 2026-05-01. AlphaSignal: old method flat 30% unavailable for partial outages, up to 12 months data. Fact-checker: 11 rows, 1 wording fix (gap -> ~3x failed requests). Band thresholds not used (unclear).

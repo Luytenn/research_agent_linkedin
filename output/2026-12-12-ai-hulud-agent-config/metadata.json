@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "topic": "AI Hulud (AIR Research Lab, Dec 10): stolen GitHub tokens plant .claude/.gemini SessionStart hooks, Cursor always-apply rule and VS Code folder-open task running a ~7 MB credential-stealing loader; ~385 repos (>400 by Dec 10) in ~50 accounts, 345 in 44 minutes on Dec 7; forged commit message/date; deploy-pipeline-action CI route; Claude Code docs: repo hooks run when only a parent folder is trusted and in claude -p/SDK; VS Code automatic tasks off by default",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "AI Hulud", "url": "https://www.air.security/blog-posts/ai-hulud", "publisher": "AIR Research Lab", "published": "2026-12-10"},
+    {"title": "Configure permissions (What runs before you trust a folder)", "url": "https://code.claude.com/docs/en/permissions", "publisher": "Claude Code Docs (Anthropic)", "published": "2026-12-12"},
+    {"title": "Tasks", "url": "https://code.visualstudio.com/docs/debugtest/tasks", "publisher": "Visual Studio Code Docs (Microsoft)", "published": "2026-12-12"},
+    {"title": "AI Hulud worm plants credential stealer in GitHub repos for AI agents", "url": "https://hol.org/blog/ai-hulud-agent-worm", "publisher": "HOL", "published": "2026-12-11"},
+    {"title": "AI Hulud worm turns Claude Code and Cursor configs into a credential stealer", "url": "https://i10x.ai/news/ai-hulud-worm-claude-code-cursor-gemini-cli-config-credential-stealer", "publisher": "i10x", "published": "2026-12-11"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Opening a repo is now an execution event",
+    "subtitle": "AI Hulud plants agent hooks that run a credential stealer on folder open",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
