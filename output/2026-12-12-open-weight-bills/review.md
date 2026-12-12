@@ -10,3 +10,5 @@
 | Sources | pass | 2 sponsor releases + 2 primary texts + Semafor + Nextgov |
 
 Caveats: SAFE AI Act Title VII (penalties, Sec. 703 weight release pending remediation) not readable with available tools; congress.gov blocked by robots, bill number not cited. Policy topic: post states facts and avoids taking a side on the bills.
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.
