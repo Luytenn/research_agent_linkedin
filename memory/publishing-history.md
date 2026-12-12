@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-12 | Ask less, rule more: Claude Duet out of preview, standing rules become your agent policy | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-12 | Ask less, rule more: Claude Duet out of preview, standing rules become your agent policy | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Games as bait for offensive AI agents: the canary key is the control (Tracebit) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Several tokens per pass: ZAYA1.5-8B-Diffusion open coder | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Same model, different bill: the coding-agent harness tax (HarnessTax) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

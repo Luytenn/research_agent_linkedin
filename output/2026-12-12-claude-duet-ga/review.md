@@ -10,3 +10,5 @@
 | Sources | pass | 2 primary Anthropic pages + 2 independent outlets |
 
 Caveat carried into the post: "a third less often" is Anthropic's own figure.
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

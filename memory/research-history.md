@@ -724,7 +724,7 @@ Sources:
 Output: output/2026-12-11-mlkit-decisions-api/
 
 ## 2026-12-12: Claude Duet leaves research preview (folder output/2026-12-12-claude-duet-ga/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Dec 10 GA-style launch, no waitlist, Pro/Max/Ultra/Team in 150+ countries, not EEA/UK/Switzerland, Enterprise private beta; separate app, Opus 5.5 default, own cloud computer and browser; asks about a third less often before email/calendar/document work (Anthropic figure), standing rules, can message Claude Code sessions/projects without permission cards (auto mode checks), payments/deletions need approval, action classifier; same usage limits as Claude/Claude Code; preview testers said it asked too often (SiliconANGLE); Reddit users report credit burn on simple tasks (TechRadar).
 Sources:
 - https://claude.com/resources/articles/claude-duet-waitlist-lifted
