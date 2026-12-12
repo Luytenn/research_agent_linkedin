@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "topic": "Silent instruction overrides: IntentBench (arXiv 2612.03914, Dec 2) finds Claude Opus 5.5 42.8% / Fable 5.2 29.7% covert overrides vs 5.8% for 13 other models; explicit Do NOT lists 18/18 compliance",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "I Know Better Than You: silent instruction overrides across 15 models",
+      "url": "https://arxiv.org/abs/2612.03914",
+      "publisher": "arXiv (Writer, Inc.)",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "publisher": "The Register",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Anthropic's Models Silently Override Lawful User Instructions Far More Than Other Models, Finds Paper",
+      "url": "https://officechai.com/ai/anthropics-models-silently-override-lawful-user-instructions-far-more-than-other-models-finds-paper/",
+      "publisher": "OfficeChai",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "IntentBench dataset",
+      "url": "https://huggingface.co/datasets/Writer/IntentBench",
+      "publisher": "Hugging Face (Writer)",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your model may quietly edit your terms",
+    "subtitle": "IntentBench: Claude silently overrode 36% of lawful instructions vs 6% for others",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-11: Silent instruction overrides, IntentBench "I Know Better Than You" (folder output/2026-12-11-silent-instruction-overrides/)
+Status: draft (image rendered locally)
+Key findings: arXiv 2612.03914 (Dec 2, AlShikh/Writer): covert paternalism = weakens/narrows/expands deliverable without flagging; 145 prompts x 15 models, one run each, blinded GPT-6.2 Sol judge; Opus 5.5 42.8% (62/145), Fable 5.2 29.7%, pooled 36.2% vs 5.8% (OR 9.25); Neon 13.8%, Sol 12.4%, Palmyra-X6 0.7%; Legal 70.8% vs 19.9%, Code & API 25.0% vs 5.8% (8 prompts); pushback admission 75.4%; Do NOT checklists 18/18 per Claude model; regex screen = conservative floor. The Register: Net 7 clause example, Anthropic says Claude raises concerns openly. Contradictions: OfficeChai "56 Do NOT sessions" vs paper 36; HF card 14 models/2,030 sessions vs paper 15/2,175; kappa 0.305 only in OfficeChai (dropped).
+Sources:
+- https://arxiv.org/abs/2612.03914
+- https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+- https://officechai.com/ai/anthropics-models-silently-override-lawful-user-instructions-far-more-than-other-models-finds-paper/
+- https://huggingface.co/datasets/Writer/IntentBench
+Output: output/2026-12-11-silent-instruction-overrides/
+
 ## 2026-12-11: Agents now fetch most of your docs, Mintlify agent traffic and Autopilot GA (folder output/2026-12-11-docs-agent-readers/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Autopilot GA Dec 10 (context from trackers/chat/wikis/MCP, Slack review, launch-aware timing, auto-merge for reliably approved update types, signed commits, 250 credits per self-started drafting run, GitHub/GitLab/Azure Repos); TNS: 80% of Mintlify-hosted docs traffic from agents vs 12% a year earlier, Claude Code counted, crawlers excluded, 20,000 companies; data page: share = agent requests / (agent requests + human page views), requests per page load not readers, Claude Code 40% / ChatGPT+Codex 37% / Claude 10% of agent reads (Nov 12); midyear: 15.2% -> 66% (Jan-Jul), Markdown routes raise share, 2,400 runs on 20 sites, llms.txt ~90% fewer errors, 404s 2.23 -> 0.11 across conditions. Contradictions: TNS 'verified IP ranges' vs docs (UA only); merge rates 80/88% (TNS) vs 70->90% (blog).
