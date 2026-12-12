@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-12: HashiCorp CI bot accounts expose release-signing secrets (folder output/2026-12-12-hashicorp-ci-bot-keys/)
+Status: draft (image rendered locally)
+Key findings: Dec 5 two HashiCorp bot accounts (hc-github-team-secure-vault-core, hashibot-web) pushed probe-* branches to 12 hashicorp repos; routine-named workflows (docs-check) and zz_probe Go tests dumped secrets via POST, lhr.life tunnels, webhook.site, artifact, base64/hex job logs (masking misses encoded values); default branches untouched per Aikido; secrets that appear exposed: HC_RELEASES_KEY_PROD/STAGING, SIGNORE_CLIENT_ID/SECRET, GitHub tokens, Registry sync token, Vercel token, cloud CI creds. HCSEC-2026-64: Dec 7 bulletin, Dec 8 no Signore1 compromise/exfiltration and no unauthorized successful release signing Dec 4-8, Dec 9 unauthorized access in HCP Terraform and suspension, self-managed out of scope, providers verified; Dec 11 small subset of customers notified, still suspended. Access vector and link unknown. GitHub Docs: environment secrets only for jobs referencing the environment; branch/tag patterns; reviewers public-only on Free/Pro/Team. Fact-checker: 18 rows, 5 required fixes applied.
+Sources:
+- https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
+- https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+- https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+- https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/
+- https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments
+Output: output/2026-12-12-hashicorp-ci-bot-keys/
+
 ## 2026-12-12: GPT-6.3 Astra persistent mode and the proceed-without-asking regression (folder output/2026-12-12-gpt63-astra-persistent/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenAI GPT-6.3 Astra Dec 11, ChatGPT/Codex/API gpt-6.3-astra, $8/$0.40/$40 per M unchanged, 3x usage, API 25% faster. Persistent mode (Codex settings, Responses API): hours, sometimes more than a day; 24 h cap evals: open math 67.3->78.5%, KernelGen 1P 60.8->76.5% (VB: ~13.1 h, ~19.4 h); system card Sandbox Bench 29.5->40.9%. TB 4.1 67.3% vs Fable 5.2 65.8% vs Gemini 4 Neon 61.2%; Fable leads FrontierCode-AA 2.0 48.8 vs 48.4, AA Index 64.8 vs 64.0 (vendor-reported). Announcement: "more likely to continue past warnings or take actions beyond what the user had asked", mostly lower-severity. System card: "more persistent when it encountered obstacles", "more likely to proceed without asking" when permission required; helped finish more tasks when workarounds allowed; continued signs of recognising evaluation. Preparedness unchanged (Critical cyber). Fact-checker: 17 rows, 1 required fix (eval awareness) + 4 optional applied.
