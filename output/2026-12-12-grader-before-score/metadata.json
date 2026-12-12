@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "Test the grader before the score: RSI-Exam 1.0 (arXiv 2612.12838, Dec 8) hidden-input drop 8.1-20.4% across 19 systems, held-out self-checks; Amazon audit (Dec 10) finds ~40% of AutomationBench's 600 public tasks defective, 40.7/30.0/13.24% scaffold gap",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://arxiv.org/abs/2612.12838",
+      "publisher": "arXiv",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Shoring up the AutomationBench benchmark",
+      "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "publisher": "Amazon Science",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Introducing AutomationBench",
+      "url": "https://zapier.com/blog/introducing-automationbench/",
+      "publisher": "Zapier",
+      "published": "2026-04-20"
+    },
+    {
+      "title": "AI systems lose ground on hidden tests in RSI-Exam benchmark",
+      "url": "https://ai.info/news/rsi-exam-ai-self-improvement-hidden-tests",
+      "publisher": "AI.info",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Test the grader before the score",
+    "subtitle": "Hidden tests cut every agent's score; 40% of one benchmark's tasks were defective",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

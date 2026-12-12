@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Test the grader before the score, RSI-Exam 1.0 + Amazon AutomationBench audit (folder output/2026-12-12-grader-before-score/)
+Status: draft (image rendered locally)
+Key findings: RSI-Exam 1.0 (arXiv 2612.12838 v1, Dec 8, preprint): 80 tasks/6 domains (35 public, 45 private), up to 12 h to improve a working method on visible inputs, verifier scores hidden inputs and never returns the score; scale 0/60/100; 19 systems, 1,520 rollouts; every system lower on hidden, relative 8.1% (Opus 5.5) to 20.4% (Hy4 preview), mean 14.2%; GPT-6.2 Astra+Codex 48.7; continuation 55% vs 5%; stronger systems verify gains on own held-out eval; steps/runtime not main factor. Amazon Science (Chen Liu, Dec 10): ~40% of 600 AutomationBench public tasks defective, 32K+ rollouts, 64/371/165 always/intermittent/never, 118/165 partial >=0.7, "29 of 78 reject correct solutions and 20 accept wrong ones" (tasks vs verifiers unclear), 6 shared-code bugs -> 26 tasks, one model 40.7% Codex CLI / 30.0% official / 13.24% private. Zapier: deterministic end-state grading, no LLM judge. No Zapier response found. Fact-checker: 22 rows, 2 partial, fixes applied.
+Sources:
+- https://arxiv.org/abs/2612.12838
+- https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark
+- https://zapier.com/blog/introducing-automationbench/
+- https://ai.info/news/rsi-exam-ai-self-improvement-hidden-tests
+Output: output/2026-12-12-grader-before-score/
+
 ## 2026-12-12: TRACE Act, KYC for open-weight model downloads keyed on lineage (folder output/2026-12-12-trace-act-open-weights/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Introduced Dec 9 by Gottheimer (NJ-5) and Moolenaar (MI-2), bipartisan; H.R. 11301 per Bankless (PDF number blank, congress.gov robots-blocked). Covered model = foreign entity of concern (42 U.S.C. 18741(a)) or derived (fine-tune, distill, merge, quantize; params incl. adapters) AND parameter level set by Commerce/OICTS within 1 year, updated annually, OR designation OR declared covered use (offensive cyber, CBRN). Download incl. website/CLI/API. Downloaders: name, country, affiliation, verified email+phone, payment if applicable; uploaders: government ID or org docs/EIN/beneficial owners. Covered platform US-based or serving US users. Delete data 2 years after last access; breach notice 30 days. $50K/violation platforms, $10K users knowingly false; safe harbor; no open-source/academic carve-out. Reactions: Coin Center "constitutionally suspect", Delangue asked to meet, Brad Smith cloud KYC a day earlier. Fact-checker: 13 rows, 5 fixes applied. Contradiction: Bankless/DigIntoAI treat threshold as independent trigger; text makes it conditional. Rejected: Claude "Gaberil" hidden-language claim (single unverified X thread).
