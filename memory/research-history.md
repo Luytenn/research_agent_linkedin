@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Seven AI founders, seven losses: autonomous companies in the wild (folder output/2026-12-12-autonomous-companies/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: arXiv 2612.11474 (Dec 7, Hong and Kumar, The General Intelligence Company of New York); 7 Claude Opus 5.5 agents with Ramp card, bank, Stripe, ad accounts, social via Cofounder MCP; 12 days; all seven at a loss; 183,508 tool calls (55% GTM); $4,807 avg spend, ~38% in 48 h, inference ~half and largest expense for every company; 19 active returning users across four; Patina and Vacancy $48 ARR each; three model-generated ideas no signups; 104 delegate_human requests (missing tool 28, proof-of-person 24); 644 Prolific testers; Forth COGS $26.09, $11.09 above fee; $9.71/$5.88 per revenue dollar; limits: 12 days, one run per idea, new accounts. Context: Project Vend phase two (bureaucracy matters), USV seed in Cofounder. Fact-checker: 28 rows, 1 contradicted (Vend claim removed), 5 partial fixed, X source dropped (unverifiable). Secondary aggregators misstate figures.
 Sources:
 - https://arxiv.org/abs/2612.11474
