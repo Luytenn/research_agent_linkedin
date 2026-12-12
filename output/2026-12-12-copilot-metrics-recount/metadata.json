@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "Copilot usage metrics recount (GitHub, Dec 11): code review no longer counted as cloud agent, each review counts once, from Dec 10 data, no restatement; January adoption phases v2 move the 'Agent first' label from Phase 2 to Phase 3; version your metric definitions",
+  "category": "Automation",
+  "sources": [
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "AI adoption phases",
+      "url": "https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases",
+      "publisher": "GitHub Docs",
+      "published": ""
+    },
+    {
+      "title": "Update your IDE to restore agent activity in Copilot usage metrics",
+      "url": "https://github.blog/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics",
+      "publisher": "GitHub Changelog",
+      "published": "2026-10-06"
+    },
+    {
+      "title": "Interpreting usage and adoption metrics for GitHub Copilot",
+      "url": "https://docs.github.com/en/copilot/reference/copilot-usage-metrics/interpret-copilot-metrics",
+      "publisher": "GitHub Docs",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Same work, smaller number",
+    "subtitle": "Copilot changed how it counts agent use. Version your metric definitions.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-12 | Same work, smaller number: Copilot usage metrics recount | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Open weights, with an ID check: TRACE Act keys on model lineage | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | AI approvals need a scope: PyTorch GreenLight | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Small model, own eval: Grafana O11y-1 Flash and Gavel-1 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
