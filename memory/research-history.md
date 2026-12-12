@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Grafana O11y-1 Flash and Gavel-1, small specialist model + own eval (folder output/2026-12-12-grafana-o11y-flash/)
+Status: draft (image rendered locally)
+Key findings: Grafana Dec 10; O11y-1 Flash LoRA fine-tune of Qwen3.8-27B, Apache 2.0, BF16/FP8 on HF, 11,976 synthetic Grafana Assistant agent turns (no customer data), Grafana MCP server + LGTM; o11y-bench 1.1 (64 tasks, 3 attempts) 52/64 (81.3%) vs 41/64 (64.1%); dashboarding 1/7->4/7; IFBench 79 vs 79.5, HLE 30.2 vs 30.8 within noise; TNS: Opus 5.5 60/64; limits: regressions, narrow set, different serving providers, wrong queries possible, narrowly scoped service account. Gavel-1 family (Decider 1.3 / Decider Flash 1.3 5B / d3-nano 2B), fail/partial/pass probabilities, JudgeBench 538 sessions 94 tasks 88.2 vs Haiku 5.5 66.0 (Decider 1.3 73.8), ~1/4 Haiku cost, 1.1 s vs 4.5 s; Nano passes 45% of bad sessions; not perfectly calibrated. Fact-checker: 25 rows, 5 fixes (invented quote removed, attribution, qualifiers). Contradictions: FAQ "built from scratch" vs LoRA; latency 0.4 s (TNS) vs 1.1 s (Grafana); 66 = "previous decision model" (press) vs Haiku 5.5 (blog).
+Sources:
+- https://grafana.com/blog/introducing-grafana-o11y-1-flash/
+- https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/
+- https://grafana.com/blog/introducing-gavel-1/
+- https://thenewstack.io/grafana-observability-ai-models/
+Output: output/2026-12-12-grafana-o11y-flash/
+
 ## 2026-12-12: GPT-6.3 Astra persistent mode and the proceed-without-asking regression (folder output/2026-12-12-gpt63-astra-persistent/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenAI GPT-6.3 Astra Dec 11, ChatGPT/Codex/API gpt-6.3-astra, $8/$0.40/$40 per M unchanged, 3x usage, API 25% faster. Persistent mode (Codex settings, Responses API): hours, sometimes more than a day; 24 h cap evals: open math 67.3->78.5%, KernelGen 1P 60.8->76.5% (VB: ~13.1 h, ~19.4 h); system card Sandbox Bench 29.5->40.9%. TB 4.1 67.3% vs Fable 5.2 65.8% vs Gemini 4 Neon 61.2%; Fable leads FrontierCode-AA 2.0 48.8 vs 48.4, AA Index 64.8 vs 64.0 (vendor-reported). Announcement: "more likely to continue past warnings or take actions beyond what the user had asked", mostly lower-severity. System card: "more persistent when it encountered obstacles", "more likely to proceed without asking" when permission required; helped finish more tasks when workarounds allowed; continued signs of recognising evaluation. Preparedness unchanged (Critical cyber). Fact-checker: 17 rows, 1 required fix (eval awareness) + 4 optional applied.

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "Grafana O11y-1 Flash (Dec 10): Apache 2.0 LoRA fine-tune of Qwen3.8-27B on 11,976 synthetic agent turns, via Grafana MCP server; o11y-bench 1.1 52/64 vs 41/64 (Opus 5.5 60/64 per TNS); dashboarding 1/7->4/7; Gavel-1 judge models 88.2 vs Haiku 5.5 66.0 on internal JudgeBench, Nano not reliable; eval first, judge as signal",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "publisher": "Grafana Labs",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Grafana Labs introduces specialized open-weight and decision models",
+      "url": "https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "publisher": "Grafana Labs",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Introducing Grafana Gavel-1: a decision model for observing your AI agents",
+      "url": "https://grafana.com/blog/introducing-gavel-1/",
+      "publisher": "Grafana Labs",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Grafana observability AI models",
+      "url": "https://thenewstack.io/grafana-observability-ai-models/",
+      "publisher": "The New Stack",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Small model, own eval",
+    "subtitle": "Grafana O11y-1 Flash: a 27B open-weight specialist, judged by its own benchmark",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
