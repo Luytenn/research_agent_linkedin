@@ -10,3 +10,5 @@
 | Sources | pass | 2 primary PRs + Meta paper + InfoQ |
 
 Caveats carried into the post: RADAR outcome ratios are observational (non-random assignment).
+
+Facebook publish: failed, exit 1, Graph API OAuthException 190/463 (Page token expired 2026-12-08 16:00 PST). Not retried.

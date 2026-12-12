@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: PyTorch GreenLight, scoping an AI reviewer's approval authority (folder output/2026-12-12-pytorch-greenlight/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: InfoQ Nov 27: GreenLight = open-source take on Meta RADAR, AI reviewer approves PRs from PyTorch maintainers, scan every 5 min, LAND approves+labels, NO_LAND withdraws. #9417 (Nov 12): any merge-rule approver on any path; hard stops (security, CI privilege, merge auth, pinned third-party, re-land reverts, public API, hiding CI failure); "when you cannot settle whether a step applies, NO_LAND"; >200 files scope_too_large. #9643 (Nov 30): catch-all rule (patterns *) let approval alone merge any file; now one rule must name author and cover every changed file, else shadow; fail closed >200/empty/count mismatch, head or base moved. RADAR: 535,290 reviewed / 331,720 landed, ~1/3 revert, ~1/50 PI vs non-RADAR, ACR >=8/10, P50/P20/P5 caps, 60-day zero-PI, <=2,000/day, OSS/SOX excluded; §6.3 non-random assignment. Fact-checker: 18 rows, 3 fixes applied. Contradictions: InfoQ file-specific vs #9417 any-path (dated difference); InfoQ slug mismatch; README robots-blocked.
 Sources:
 - https://github.com/pytorch/test-infra/pull/9643
