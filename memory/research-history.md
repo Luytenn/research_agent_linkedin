@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: TRACE Act, KYC for open-weight model downloads keyed on lineage (folder output/2026-12-12-trace-act-open-weights/)
+Status: draft (image rendered locally)
+Key findings: Introduced Dec 9 by Gottheimer (NJ-5) and Moolenaar (MI-2), bipartisan; H.R. 11301 per Bankless (PDF number blank, congress.gov robots-blocked). Covered model = foreign entity of concern (42 U.S.C. 18741(a)) or derived (fine-tune, distill, merge, quantize; params incl. adapters) AND parameter level set by Commerce/OICTS within 1 year, updated annually, OR designation OR declared covered use (offensive cyber, CBRN). Download incl. website/CLI/API. Downloaders: name, country, affiliation, verified email+phone, payment if applicable; uploaders: government ID or org docs/EIN/beneficial owners. Covered platform US-based or serving US users. Delete data 2 years after last access; breach notice 30 days. $50K/violation platforms, $10K users knowingly false; safe harbor; no open-source/academic carve-out. Reactions: Coin Center "constitutionally suspect", Delangue asked to meet, Brad Smith cloud KYC a day earlier. Fact-checker: 13 rows, 5 fixes applied. Contradiction: Bankless/DigIntoAI treat threshold as independent trigger; text makes it conditional. Rejected: Claude "Gaberil" hidden-language claim (single unverified X thread).
+Sources:
+- https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools
+- https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf
+- https://www.yahoo.com/news/politics/articles/trace-act-put-kyc-open-140724835.html
+- https://latent.space/p/ainews-template-substack-style-02ee96225573512b
+Output: output/2026-12-12-trace-act-open-weights/
+
 ## 2026-12-12: PyTorch GreenLight, scoping an AI reviewer's approval authority (folder output/2026-12-12-pytorch-greenlight/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: InfoQ Nov 27: GreenLight = open-source take on Meta RADAR, AI reviewer approves PRs from PyTorch maintainers, scan every 5 min, LAND approves+labels, NO_LAND withdraws. #9417 (Nov 12): any merge-rule approver on any path; hard stops (security, CI privilege, merge auth, pinned third-party, re-land reverts, public API, hiding CI failure); "when you cannot settle whether a step applies, NO_LAND"; >200 files scope_too_large. #9643 (Nov 30): catch-all rule (patterns *) let approval alone merge any file; now one rule must name author and cover every changed file, else shadow; fail closed >200/empty/count mismatch, head or base moved. RADAR: 535,290 reviewed / 331,720 landed, ~1/3 revert, ~1/50 PI vs non-RADAR, ACR >=8/10, P50/P20/P5 caps, 60-day zero-PI, <=2,000/day, OSS/SOX excluded; §6.3 non-random assignment. Fact-checker: 18 rows, 3 fixes applied. Contradictions: InfoQ file-specific vs #9417 any-path (dated difference); InfoQ slug mismatch; README robots-blocked.
