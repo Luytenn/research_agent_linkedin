@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-11 | Guards the agent can't rewrite: Claude Code 2.1.346 | draft | | |
 | 2026-12-11 | Tests pass, memory doesn't: AI-written CUDA kernels (Correct but Unsafe) | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Two models, two sets of limits: Gemini Transcribe 1 and Live 1 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-11 | Your plan, their agent: Google AI Ultra in third-party coding agents | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
