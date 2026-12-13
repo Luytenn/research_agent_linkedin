@@ -10,3 +10,5 @@
 | Source validity | pass | All primary GitHub sources. Source 1's URL slug ("two-fixes...") differs from its title; content verified. Source 4 is background only. |
 
 Caveat: single vendor (GitHub) for all sources, appropriate since the topic is GitHub's own metric definitions. v2 handling of Phase 1 overlap not documented; post does not depend on it.
+
+Facebook publish: attempted once, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.
