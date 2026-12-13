@@ -15,3 +15,5 @@ No unsourced numbers. 146/17 are vendor-published (OpenAI), stated in the post.
 | Relevance | pass | AI agents, AI security, engineering automation. |
 | Image quality | pass | 1920x1080 rendered locally (exit 0); headline 2 lines, subtitle, 4 chips, footer fit. |
 | Source validity | pass | Three primary (OpenAI, Mozilla Hacks, Firefox blog), one secondary. |
+
+Facebook publish: attempted once, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.

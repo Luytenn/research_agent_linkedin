@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Mozilla finds 146 Firefox bugs with GPT-6 Cyber (folder output/2026-12-12-mozilla-gpt6-cyber/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: OpenAI customer story Dec 11 (Brian Grinstead quoted): 146 bugs in ~3 weeks of live testing on current Firefox code, 17 high-severity; thin Python wrapper on Codex SDK; targets from threat model and file risk (memory safety, web-content exposure); own VM per target with source + fuzzing tools; gate 1 deterministic (e.g. crashing test case), gate 2 second agent checks validity incl. whether first agent altered code, rates severity; "extremely low false positive rate", no figure; suggested patch + test, engineer checks root cause, second engineer reviews; ~8x program-wide 2026 vs 2025; variant scan 198 targets -> 14 bugs (3 high). Mozilla Hacks May 7: 271 Mythos Preview bugs fixed in Firefox 150 (180 high/80 moderate/11 low), a number are sandbox escapes; GPT-4/Sonnet 3.5 static analysis showed promise but FP rate impractical. i10X: no Mozilla confirmation, no fix count. Fact-checker: 16 rows, 12 supported, 3 wording fixes, 1 opinion.
 Sources:
 - https://openai.com/business/customer-stories/mozilla-firefox-security/
