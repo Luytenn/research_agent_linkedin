@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-13: One camera stack, 18,000 Android devices: SmileID on CameraX (folder output/2026-12-13-smileid-camerax/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Android Developers Blog case study Nov 11 (McMurray); identity verification for banking/SIM registration, Android 85% of target market, low-RAM devices 1 GB or less; pre-CameraX stretched previews, rotation, OOM, OEM bugs, static-photo fallback. Preview + ImageAnalysis, ResolutionSelector 1200x900 with CLOSEST_HIGHER_THEN_LOWER, RATIO_4_3 fallback, KEEP_ONLY_LATEST, on-device crop/compress, CameraX quirks, 190+ device daily test lab. Results (self-reported): 18,000+ device types, 160M+ verifications, +20% pass rate, 4x pixels, adoption 15x yr1/20x yr2. Docs: KEEP_ONLY_LATEST default; BLOCK_PRODUCER stalls Preview when queue full; close ImageProxy in finally; default 640x480. Dropped: geographic market claim (unsourced), fallback constant semantics (reference page unfetchable).
+Sources:
+- https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification
+- https://developer.android.com/media/camera/camerax/analyze
+- https://android-developers.googleblog.com/2022/10/better-device-compatibility-with-camerax.html
+Output: output/2026-12-13-smileid-camerax/
+
 ## 2026-12-13: Your AGENTS.md is a suggestion: coding agents and process rules (arXiv 2612.12229) (folder output/2026-12-13-agent-process-rules/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Ling et al. Dec 8 (U. Alberta, Microsoft, GitHub, Amii, Stony Brook); 771 process rules from 51 sources (15 Superpowers skills 346 rules, mini-SWE-agent/OpenCode prompts, CTXbench/OpenCode .md, SWE-bench Pro instruction); 4 models GPT-5.6-Luna, Qwen-3.8-Flash, GLM-5.3-Flash, DeepSeek-V4.1-Flash; mini-SWE-agent, 100 SWE-bench Pro, 14 mandatory rules; Gemini-3.5-Flash judge 90% agreement (110 traj.). Global adherence 52.5/46.4/41.7/38.4; deletion local GPT 72.2->34.0, range after 28.2-42.4; Don't->Do GPT 100->40; pass vs fail no significant difference; App. F: hooks over natural-language rules, formalize rules; runtime correction. Limits: one harness, 100 tasks, no second annotator. MindPattern claim 'paper never mentions hooks' contradicted, not used.

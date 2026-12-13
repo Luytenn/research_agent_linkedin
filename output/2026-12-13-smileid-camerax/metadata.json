@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "topic": "One camera stack, 18,000 Android devices: SmileID on CameraX (bounded ResolutionSelector, KEEP_ONLY_LATEST, on-device crop, library quirks instead of per-device patches)",
+  "category": "Android",
+  "sources": [
+    {"title": "How SmileID Scaled Identity Verification to 18,000+ Android Device Types with CameraX", "url": "https://developer.android.com/blog/posts/smileid-camerax-android-identity-verification", "publisher": "Android Developers Blog", "published": "2026-11-11"},
+    {"title": "Image analysis (CameraX)", "url": "https://developer.android.com/media/camera/camerax/analyze", "publisher": "Android Developers", "published": "2026-12-01"},
+    {"title": "Better device compatibility with CameraX", "url": "https://android-developers.googleblog.com/2022/10/better-device-compatibility-with-camerax.html", "publisher": "Android Developers Blog", "published": "2022-10-26"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "One camera stack, 18,000 Android devices",
+    "subtitle": "SmileID on CameraX: bounded resolution, drop stale frames, no per-device patches",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
