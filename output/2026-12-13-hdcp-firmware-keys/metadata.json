@@ -3,9 +3,24 @@
   "topic": "Your binaries get read too: AI agent finds 12 HDCP 2.x private keys in public monitor firmware",
   "category": "AI Agents",
   "sources": [
-    {"title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware", "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html", "publisher": "Binary Ninja (Vector 35)", "published": "2026-12-10"},
-    {"title": "Twelve HDCP 2.x private keys found in monitor firmware across 303 models", "url": "https://chipdispatch.com/articles/twelve-hdcp-2-x-private-keys-found-in-monitor-firmware-across-303-models", "publisher": "Chip Dispatch", "published": "2026-12-12"},
-    {"title": "AI agent cracks HDCP 2.x HDMI encryption using private keys from 303 monitor models", "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/", "publisher": "MLQ.ai", "published": "2026-12-12"}
+    {
+      "title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "publisher": "Binary Ninja (Vector 35)",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Twelve HDCP 2.x private keys found in monitor firmware across 303 models",
+      "url": "https://chipdispatch.com/articles/twelve-hdcp-2-x-private-keys-found-in-monitor-firmware-across-303-models",
+      "publisher": "Chip Dispatch",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "AI agent cracks HDCP 2.x HDMI encryption using private keys from 303 monitor models",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "publisher": "MLQ.ai",
+      "published": "2026-12-12"
+    }
   ],
   "image": {
     "status": "generated",
@@ -23,5 +38,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-13T09:20:13Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
