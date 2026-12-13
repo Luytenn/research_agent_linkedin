@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-12",
+  "topic": "Infostealers take coding agents' config folders: Mops Stealer (Socket Dec 7) extracts entire .claude/.codex/.gemini from 3,560+ fake GitHub repos; TrojanPony fake skills (AIR Security/Dark Reading); Claude Code and Codex credential storage; keyring, short-lived creds, skills as dependencies",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Mops Stealer GitHub campaign (Socket Threat Research)",
+      "url": "https://socket.dev/blog/github-mops-stealer",
+      "publisher": "Socket",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "Mops Stealer GitHub infostealer campaign",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/",
+      "publisher": "Help Net Security",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "url": "https://darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "publisher": "Dark Reading",
+      "published": "2026-11-30"
+    },
+    {
+      "title": "Authentication (Claude Code docs)",
+      "url": "https://code.claude.com/docs/en/authentication",
+      "publisher": "Anthropic",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Authentication (Codex docs)",
+      "url": "https://learn.chatgpt.com/docs/auth",
+      "publisher": "OpenAI",
+      "published": "2026-12-12"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your agent's home folder is loot",
+    "subtitle": "Mops Stealer copies .claude, .codex and .gemini whole",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

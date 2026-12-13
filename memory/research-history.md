@@ -1,5 +1,10 @@
 # Research history
 
+## 2026-12-12: Infostealers take coding agents' config folders (folder output/2026-12-12-agent-config-stealer/)
+Status: draft (image rendered locally)
+Sources: Socket (Dec 7), Help Net Security (Dec 9), Dark Reading on AIR Security TrojanPony (Nov 30), Claude Code docs Authentication, Codex docs Authentication.
+Key findings: Mops Stealer via 3,560+ GitHub repos, 350+ accounts, 220 lure families (game cheats, emulators, trading bots, local AI tools); ~95% created in 22 h Nov 24-25; password ZIP "2026"; Rust Windows installer; extracts entire %USERPROFILE%\.claude/.codex/.gemini; 2,446+ downloads (not infections); 112 repos/150+ accounts removed in 36 h. TrojanPony (AIR, Nov 26): 487 repos of trojanized skills, libcurl.dll sideload -> MopsStealer, stolen GitHub tokens used on repos and CI/CD secrets, stars 175->567. Claude Code: .credentials.json on Win/Linux (0600 Linux), macOS Keychain with file fallback; apiKeyHelper. Codex: plaintext ~/.codex/auth.json or keyring/auto/ephemeral. Fact-checker: 16 rows, all supported; titles in Sources made descriptive. Gemini folder contents not verified, not described.
+
 ## 2026-12-12: Claude status page uptime measured by successful requests (folder output/2026-12-12-claude-uptime-requests/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Claude changelog Dec 11: uptime = share of successful requests per five-minute window, per API model class, claude.ai, Claude Code; 5xx incl. 529 count as failures, 4xx incl. 429 excluded; SLAs unchanged; incident-based uptime still shown; daily ranges/monthly numbers in assets.claude.ai/statuspage/availability.json. JSON Nov 2026: Haiku/Sonnet/Opus-class 99.97, Fable-class 99.9, claude.ai Conversations 99.97, Login 99.99, Claude Code 99.97 (30d 99.96); bands from 2026-05-01. AlphaSignal: old method flat 30% unavailable for partial outages, up to 12 months data. Fact-checker: 11 rows, 1 wording fix (gap -> ~3x failed requests). Band thresholds not used (unclear).
