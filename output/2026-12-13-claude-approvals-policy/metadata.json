@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "topic": "Who approves the approval policy? Claude Approvals (Claude Ship, Nov 23): .claude/approvals.yml starter lets the author's seat + passing Code Review suffice, conditions can't read CI, Claude's review can satisfy a 1-approval branch rule, narrow protected-file list, resolving findings passes a failed review, observe mode bills; Claude Code team merged PRs >2x, reverts -40%+",
+  "category": "Claude",
+  "sources": [
+    {
+      "title": "Introducing Claude Ship",
+      "url": "https://claude.com/resources/articles/introducing-claude-ship",
+      "publisher": "Anthropic",
+      "published": "2026-11-23"
+    },
+    {
+      "title": "Claude Approvals",
+      "url": "https://code.claude.com/docs/en/approvals",
+      "publisher": "Claude Code Docs",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Claude Approvals policy file reference",
+      "url": "https://code.claude.com/docs/en/approvals-policy",
+      "publisher": "Claude Code Docs",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
+      "publisher": "TechCrunch",
+      "published": "2026-11-23"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Who approves the approval policy?",
+    "subtitle": "Claude Approvals reads .claude/approvals.yml: the defaults decide who still has to look",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

@@ -948,3 +948,7 @@ Sources:
 - https://blog.fsck.com/2026/06/15/Superpowers-6/
 - https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/
 Output: output/2026-12-13-superpowers-benchmark/
+
+## 2026-12-13: Who approves the approval policy? Claude Approvals policy file defaults
+Sources: Anthropic "Introducing Claude Ship" (2026-11-23); Claude Code Docs "Claude Approvals" and "policy file reference" (accessed 2026-12-13); TechCrunch (2026-11-23).
+Key findings: Code Review GA, PR Steward and Approvals beta (Team/Enterprise, GitHub only; not ZDR/HIPAA/CMEK). Approvals reads .claude/approvals.yml from the default branch. Starter policy: two people, or one when Code Review passes and Claude approves; the author can fill a seat without approving, so the author alone plus Claude's approving review can suffice; .claude/** keeps two. Conditions can't read CI. Check blocks only if enforced and required; Claude's review can count as a 1-approval GitHub branch rule. Built-in protected files are narrow; docs say to write rules for .github, CLAUDE.md, AGENTS.md, .mcp.json. Resolving findings can pass a failed review with nothing fixed. Classifier no-answer falls back to the rule's own verdict. Observe mode is billed. Vendor metric: Claude Code team merged PRs >2x Jun-Sep, reverted share fell >40%.
