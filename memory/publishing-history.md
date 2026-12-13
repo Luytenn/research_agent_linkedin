@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-12 | Your agent's home folder is loot: Mops Stealer takes .claude/.codex/.gemini | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-12 | Your agent's home folder is loot: Mops Stealer takes .claude/.codex/.gemini | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your 429s are not their downtime: Claude status page measures uptime by successful requests | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your Kotlin compiler has a CVE list: Kotlin Ecosystem Security Digest #1 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | 127 CUDA ports by AI agents, 38 merged: AMD MOAT | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

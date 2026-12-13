@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Infostealers take coding agents' config folders (folder output/2026-12-12-agent-config-stealer/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Sources: Socket (Dec 7), Help Net Security (Dec 9), Dark Reading on AIR Security TrojanPony (Nov 30), Claude Code docs Authentication, Codex docs Authentication.
 Key findings: Mops Stealer via 3,560+ GitHub repos, 350+ accounts, 220 lure families (game cheats, emulators, trading bots, local AI tools); ~95% created in 22 h Nov 24-25; password ZIP "2026"; Rust Windows installer; extracts entire %USERPROFILE%\.claude/.codex/.gemini; 2,446+ downloads (not infections); 112 repos/150+ accounts removed in 36 h. TrojanPony (AIR, Nov 26): 487 repos of trojanized skills, libcurl.dll sideload -> MopsStealer, stolen GitHub tokens used on repos and CI/CD secrets, stars 175->567. Claude Code: .credentials.json on Win/Linux (0600 Linux), macOS Keychain with file fallback; apiKeyHelper. Codex: plaintext ~/.codex/auth.json or keyring/auto/ephemeral. Fact-checker: 16 rows, all supported; titles in Sources made descriptive. Gemini folder contents not verified, not described.
 
