@@ -3,6 +3,10 @@
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
 | 2026-12-13 | Your LLM traces are a key store: PostHog attacker took 329 AI provider keys | draft | | |
+| 2026-12-12 | A second agent that doubts the first: Mozilla's 146 Firefox bugs with GPT-6 Cyber | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
+| 2026-12-12 | Your git server now trusts the repo: mcp-server-git drops hostile-repo hardening | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
+| 2026-12-12 | A harness pretending to be a skill: Cloudflare security-audit-skill v2 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
+| 2026-12-12 | Same usage, new count: GitHub Copilot usage metrics recount | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your agent's home folder is loot: Mops Stealer takes .claude/.codex/.gemini | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your 429s are not their downtime: Claude status page measures uptime by successful requests | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your Kotlin compiler has a CVE list: Kotlin Ecosystem Security Digest #1 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

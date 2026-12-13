@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "topic": "Cloudflare security-audit-skill v2 (Cloudflare Blog Dec 9): workflow moved from prompts into Node.js scripts after v1 model fabricated exploit evidence; read-only per-unit reviewers, separate checker with 'unclear'; blind test 7/10 + part of 8th, ~$190; ~90% two-run agreement on known bugs; $15-100 full audit, incremental ~1/5; README: leads not proof, ~half medium/low noise, one run ~half of repeated-run findings",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "publisher": "Cloudflare Blog",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "cloudflare/security-audit-skill README",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "publisher": "GitHub",
+      "published": ""
+    },
+    {
+      "title": "Cloudflare Open-Sources Rebuilt Security-Audit Skill for AI Coding Agents",
+      "url": "https://letsdatascience.com/news/cloudflare-open-sources-rebuilt-security-audit-skill-for-ai-a3cae17f",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "How to audit your code with Cloudflare's security-audit skill",
+      "url": "https://flaviocopes.com/cloudflare-security-audit-skill/",
+      "publisher": "Flavio Copes",
+      "published": "2026-12-10"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "A harness pretending to be a skill",
+    "subtitle": "Cloudflare moved its AI security audit into code",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-13T02:19:06Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
+}

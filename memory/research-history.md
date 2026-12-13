@@ -4,6 +4,45 @@
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Sources: PostHog incident report (Dec 11), PostHog AI Observability privacy mode docs, SecurityWeek on Braintrust (May 8), CSA research note on LiteLLM 1.107.0 (Oct 23).
 Key findings: attacker read public source, MCP server bug reached internal services (Dec 6 19:35 UTC), SQLi in deprecated endpoint (32 queries), validation bug, data warehouse, searched 14 days of query logs and AI traces; 329 AI provider keys by provider; three key sources incl. PostHog's own AI feature traces ("If a trace contained a key, our copy contained it too."); 321 customers' names/emails viewed; <0.5% of orgs. Privacy mode drops inputs/outputs, keeps metadata, off by default. Braintrust AWS account breach, rotate org-level AI keys. LiteLLM: logged Claude Code request/response bodies may have held GitHub CLI tokens, foothold for 1.107.0 per LiteLLM, parts unconfirmed. Fact-checker: 27 rows, no contradictions, 6 wording fixes (hedging, key sources, viewed vs taken). Third-party coverage of PostHog thin (aggregators only, not used).
+## 2026-12-12: Mozilla finds 146 Firefox bugs with GPT-6 Cyber (folder output/2026-12-12-mozilla-gpt6-cyber/)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
+Key findings: OpenAI customer story Dec 11 (Brian Grinstead quoted): 146 bugs in ~3 weeks of live testing on current Firefox code, 17 high-severity; thin Python wrapper on Codex SDK; targets from threat model and file risk (memory safety, web-content exposure); own VM per target with source + fuzzing tools; gate 1 deterministic (e.g. crashing test case), gate 2 second agent checks validity incl. whether first agent altered code, rates severity; "extremely low false positive rate", no figure; suggested patch + test, engineer checks root cause, second engineer reviews; ~8x program-wide 2026 vs 2025; variant scan 198 targets -> 14 bugs (3 high). Mozilla Hacks May 7: 271 Mythos Preview bugs fixed in Firefox 150 (180 high/80 moderate/11 low), a number are sandbox escapes; GPT-4/Sonnet 3.5 static analysis showed promise but FP rate impractical. i10X: no Mozilla confirmation, no fix count. Fact-checker: 16 rows, 12 supported, 3 wording fixes, 1 opinion.
+Sources:
+- https://openai.com/business/customer-stories/mozilla-firefox-security/
+- https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/
+- https://www.firefox.com/en-US/blog/ai-security-zero-day-vulnerabilities/
+- https://i10x.ai/news/mozilla-gpt-6-cyber-146-firefox-bugs-17-high-two-agent-gates-fix-count-missing
+Output: output/2026-12-12-mozilla-gpt6-cyber/
+
+## 2026-12-12: mcp-server-git trusts the repository (folder output/2026-12-12-mcp-git-trusted-repo/)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
+Key findings: MCP reference servers v2.8.0 (Dec 11) ships mcp-server-git 2026.12.11, which "removes the server's hardening against hostile repositories"; repo trusted as Git trusts it, safe.directory is the boundary; repo-configured hooks/filters/drivers run; no Git version floor; LFS as content; promisor remotes allowed; git_merge/git_checkout no stricter than Git, destructiveHint; still vulns: args outside --repository, option injection, credential exposure. Issue #5839 (cliffhall, Dec 7): Git docs say untrusted .git is unsafe, each fix exposed the next bypass, server.py 725->3,873 (v2.0.0->v2.7.0) -> 1,730, tests 13,073 -> 5,558, no tool removed. Docker image sets safe.directory '*'. Another tool writing into .git (filesystem server) can plant config. Manifold GitSpawn: core.fsmonitor runs on background git status, clone doesn't trigger, repo must arrive as files.
+Sources:
+- https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0
+- https://github.com/modelcontextprotocol/servers/issues/5839
+- https://raw.githubusercontent.com/modelcontextprotocol/servers/v2.8.0/src/git/README.md
+- https://aiagentnews.io/stories/mcp-servers-v2-8-0-patches-fetch-and-filesystem-flaws-and-trusts-git
+- https://www.manifold.security/blog/ai-coding-agents-git-hijack
+
+## 2026-12-12: Cloudflare security-audit-skill v2 (folder output/2026-12-12-cloudflare-audit-skill/)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
+Key findings: Cloudflare Blog Dec 9 (Dan Jones): v1 (June) let the model run the audit, coverage varied invisibly, a model claimed it "successfully executed" an exploit that never ran and a second model agreed; v2 moves workflow into zero-dependency Node.js scripts, models only review and check; per-unit read-only reviewers, two passes, cross-unit pass, separate checker can say "unclear"; ~500 attack classes, 451-case benchmark (90 advisories); blind test 7/10 + critical part of 8th, 2 misses in unread third-party code, ~$190; two runs ~90% agreement on known bugs vs ~50% next OSS tool; full audit ~$15-100, incremental ~1/5. README: Claude Code/Codex/OpenCode/Pi, Node 18+, MIT; leads not proof, no code run by default; ~half medium/low noise; one run ~half of repeated-run findings. All numbers vendor-reported.
+Sources:
+- https://blog.cloudflare.com/new-security-audit-skill/
+- https://github.com/cloudflare/security-audit-skill
+- https://letsdatascience.com/news/cloudflare-open-sources-rebuilt-security-audit-skill-for-ai-a3cae17f
+- https://flaviocopes.com/cloudflare-security-audit-skill/
+Output: output/2026-12-12-cloudflare-audit-skill/
+
+## 2026-12-12: GitHub Copilot usage metrics recount (folder output/2026-12-12-copilot-metrics-recount/)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
+Key findings: GitHub Changelog Dec 11: Copilot code review (moved onto cloud agent platform earlier in 2026) was counted as cloud agent activity; cloud agent active users and used_copilot_cloud_agent/used_copilot_coding_agent now cloud agent only; each code review counts once in session_count (code_review client); requests without usable session ID no longer count toward session_count. Counts may drop from Dec 10 reports; usage, billing, request counts, token totals, ai_credits_used unchanged; past days not recalculated, wait a full 28 days. January v2 phases: Phase 2 Agent use = cloud agent/code review/CLI; Phase 3 Agent first = Copilot app or VS Code Agents window; ai_adoption_phase.version v2, earlier v1. Current v1 (docs): Phase 2 exactly one surface, Phase 3 app or 2+ surfaces; engagement = 2 distinct days in trailing 28. Oct 6: SDK-based IDE agent sessions mostly missing, some counted as CLI, no backfill. Fact-checker: 15 factual rows all supported, 1 inference consistent.
+Sources:
+- https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
+- https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases
+- https://blog.github.com/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics/
+- https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields
+Output: output/2026-12-12-copilot-metrics-recount/
 
 ## 2026-12-12: Infostealers take coding agents' config folders (folder output/2026-12-12-agent-config-stealer/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)

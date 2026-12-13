@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "topic": "GitHub Copilot usage metrics recount (GitHub Changelog Dec 11): code review no longer counted as cloud agent use, one review = one session, from Dec 10 reports; billing/credits unchanged; past days not recalculated, wait 28 days; January v2 phases (Phase 2 = CLI/cloud agent/code review, Phase 3 = Copilot app or VS Code Agents window); October SDK undercount precedent",
+  "category": "Automation",
+  "sources": [
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "AI adoption phases",
+      "url": "https://docs.github.com/en/copilot/reference/copilot-usage-metrics/ai-adoption-phases",
+      "publisher": "GitHub Docs",
+      "published": ""
+    },
+    {
+      "title": "Update your IDE to restore agent activity in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics/",
+      "publisher": "GitHub Changelog",
+      "published": "2026-10-06"
+    },
+    {
+      "title": "Copilot usage metrics API and export fields",
+      "url": "https://docs.github.com/en/copilot/reference/copilot-usage-metrics/metrics-api-fields",
+      "publisher": "GitHub Docs",
+      "published": ""
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Same usage, new count",
+    "subtitle": "Copilot code review no longer counts as cloud agent use",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-13T01:19:59Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
+}
