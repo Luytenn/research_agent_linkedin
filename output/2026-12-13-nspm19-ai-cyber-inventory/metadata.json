@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "topic": "Before AI scans, keep the list: NSPM-19 orders AI-assisted cyber reviews of federal internet-facing systems",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "National Security Presidential Memorandum/NSPM-19",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "publisher": "The White House",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Trump gives civilian agencies 90 days to assess cyber risks of internet-facing systems",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
+      "publisher": "Nextgov/FCW",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Trump memo directs agency AI use against security threats",
+      "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+      "publisher": "FedScoop",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Trump orders US agencies to use AI to find their own cyber weak spots",
+      "url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "publisher": "The Next Web",
+      "published": "2026-12-13"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Before AI scans, keep the list",
+    "subtitle": "NSPM-19 gives agencies 30 days for a live inventory of internet-facing systems",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

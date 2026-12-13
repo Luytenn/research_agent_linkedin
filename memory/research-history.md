@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-13: Before AI scans, keep the list: NSPM-19 (folder output/2026-12-13-nspm19-ai-cyber-inventory/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: NSPM-19 dated Dec 11 directs civilian agencies to use SI models/tools "as authorized, appropriate, and effective"; 30-day dynamically maintained inventory of internet-facing IT and OT; 60-day deeper-scan parameters for high-impact systems; 90-day risk assessment; 180-day remaining analysis; 12-month end-of-life replacement subject to appropriations; 60-day conditional civil-penalty relief for prompt disclosure and correction; CISA promotes secure SI test environments; Zero Trust plan for unpatchable IT/OT; PPD-41 review. Reactions: Leiserson "mixed bag" (workforce cuts), Barlet (tech adoption is not progress). Dropped: affected-state counts (17 vs more than a dozen), June EO details.
+Sources:
+- https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+- https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/
+- https://fedscoop.com/trump-memo-agency-ai-security-threats-si/
+- https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems
+Output: output/2026-12-13-nspm19-ai-cyber-inventory/
+
 ## 2026-12-13: Teams of agents need managers (folder output/2026-12-13-agent-team-management/)
 Sources: ASRI "Agent Management Science" (agent-sciences.org/blog/ams, 2026-12-01); Anthropic "The political economy of multi-agent governance" (2026-12-09); The Decoder (2026-12-13).
 Key findings: peer reading raises shared wrong answers 11% -> 33% (8 Qwen3.5-9B, MathArena); explore/prove/separate-judge design 35% -> 57% -> 78% on 23 ArXivMath problems (GPT-6.1 Sol); only 22% of 150 meta-optimization edits kept their advantage; Anthropic: shared board keeps Opus 5.5 >75% wrong, quotes-only fixes; ownership conventions 20% -> 100% exactly-once. Dropped Decoder cost claim (not in primary). Small samples, Claude-only for Anthropic.
