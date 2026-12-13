@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "topic": "Teams of agents need managers: ASRI Agent Management Science (groupthink 11%->33% same wrong answer, explorers/proof team/separate judge 35%->57%->78% on 23 ArXivMath problems, 22% of 150 edits held up) + Anthropic multi-agent governance (shared board >75% wrong, quotes-only fixes, owner/first-claim 20%->100%)",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Agent Management Science: The New Science of Managing Agents",
+      "url": "https://agent-sciences.org/blog/ams/",
+      "publisher": "Agent Sciences Research Initiative (Stanford, Northeastern)",
+      "published": "2026-12-01"
+    },
+    {
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "publisher": "Anthropic",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "publisher": "The Decoder",
+      "published": "2026-12-13"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Teams of agents need managers",
+    "subtitle": "Share evidence, not conclusions; keep the judge outside the team",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

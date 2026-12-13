@@ -1,5 +1,9 @@
 # Research history
 
+## 2026-12-13: Teams of agents need managers (folder output/2026-12-13-agent-team-management/)
+Sources: ASRI "Agent Management Science" (agent-sciences.org/blog/ams, 2026-12-01); Anthropic "The political economy of multi-agent governance" (2026-12-09); The Decoder (2026-12-13).
+Key findings: peer reading raises shared wrong answers 11% -> 33% (8 Qwen3.5-9B, MathArena); explore/prove/separate-judge design 35% -> 57% -> 78% on 23 ArXivMath problems (GPT-6.1 Sol); only 22% of 150 meta-optimization edits kept their advantage; Anthropic: shared board keeps Opus 5.5 >75% wrong, quotes-only fixes; ownership conventions 20% -> 100% exactly-once. Dropped Decoder cost claim (not in primary). Small samples, Claude-only for Anthropic.
+
 ## 2026-12-13: Agents send 79% of the tokens: OpenRouter State of AI 2026 (folder output/2026-12-13-openrouter-agent-tokens/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: 3.13 quadrillion tokens through Nov 30 (25x); keys scored by 7-signal behavioural classifier (>=0.5 agentic); Feb 6 agents passed humans; 8.3x week of Nov 23; Nov agents 21% requests, 79% tokens, 54% spend; Oct 112 vs 6 turns, tool 80% vs 1%, 86,200 vs ~3,500 tokens/request; price $0.88->$0.14 (-84%), caching 33 pts, open-weight 28, input mix 16, newer models 3; cached input 28%->85%, agentic 55%->91%; open-weight 78% tokens; 43% of 247K guardrails spend limits, 95% below 80%; 82%/<3 months, 43%/<1 month. Dropped: 203T weekly (not on primary), 5.6 quadrillion 2027 projection, Stripe deal timing (sources disagree), region pinning 4%.
