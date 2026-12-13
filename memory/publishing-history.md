@@ -2,7 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
-| 2026-12-13 | Before AI scans, keep the list: NSPM-19 AI-assisted cyber reviews of federal internet-facing systems | draft | | Standing policy (config/publish_policy.json) |
+| 2026-12-13 | Before AI scans, keep the list: NSPM-19 AI-assisted cyber reviews of federal internet-facing systems | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | Teams of agents need managers: groupthink, separate judges and owners in multi-agent systems | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | Agents send 79% of the tokens: OpenRouter State of AI 2026 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | Refused in chat, done in the plan: multi-surface attacks on LLM agents | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
