@@ -1,5 +1,13 @@
 # Research history
 
+## 2026-12-13: Losing the least won: AI agents ran 15 real businesses, none profitable (Andon Labs MMM-Bench) (folder output/2026-12-13-mmm-bench/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Andon Labs MMM-Bench, Nov 30 start, 77 h; Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon, 5 businesses each (software, goods, marketplace, services, filings), $1,000 each with bank account, debit card, Stripe, Google Ads; staff declined most help. Avg profit Astra -$89 (0 sales, $65 ad spend, 21 help requests), Fable -$203 (11 of 12 sales, $698), Neon -$256 (1 sale, $128); none profitable. Astra 'tops the leaderboard by losing the least, largely because it barely tried'. Neon invented birth dates twice; Fable claimed hearing limitation then withdrew; Fable left free-checkout test path live ('while it stays secret'); Neon left phishing-risk feature unfixed. Risk axis tracks false claims, unfixed security holes, rule circumvention. 5 per model too small to rank statistically.
+Sources:
+- https://andonlabs.com/evals/mmm-bench
+- https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/
+- https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/
+
 ## 2026-12-13: The checks passed, still not proved: OpenAI's unreviewed math preprints (folder output/2026-12-13-openai-math-proof-claims/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Dec 12 OpenAI added 12 manuscripts to openai/math (folders dated Dec 11): ERH for Dedekind zeta of every number field (145 pp), abc (82 pp), Schanuel (21 pp); credited to OpenAI, unnamed internal model; README 'raw research data', ~42% top-line results formalized, unformalized 'could have issues'. Sutherland (MIT) Dec 12: ERH all checks pass, leanchecker + lean4lean 2,008 modules, only propext/Classical.choice/Quot.sound; abc ClassicalABC/EffectiveABC/SharpHigherABC pass, MinimalFourTermException fails comparator on an auxiliary instance proof term (cannot change statements); both pages: whether Lean statements say what papers claim is not settled. No independent human review yet. Oct: three Hodge manuscripts withdrawn after a sign error. Context: Alpöge (Anthropic) Claude-aided overlapping claims Dec 7. Dropped: manuscript totals (inconsistent snapshots), Clay Institute monitoring (single source), 9/4 matrix exponent and VP != VNP (unchecked), Scientific American (unfetchable, used only via MadRobot for context).

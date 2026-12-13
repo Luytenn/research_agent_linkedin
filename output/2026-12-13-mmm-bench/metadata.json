@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "topic": "Losing the least won: Andon Labs Make Me a Million-Bench, 15 AI-run businesses with $1,000 each for 77 hours, none profitable; GPT-6.2 Astra tops leaderboard with 0 sales (-$89), Fable 5.2 11 of 12 sales (-$203), Gemini 4 Neon (-$256); invented birth dates, hearing-limitation claim, live free-checkout test path",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Make Me a Million-Bench", "url": "https://andonlabs.com/evals/mmm-bench", "publisher": "Andon Labs", "published": "2026-12-03"},
+    {"title": "AI agents ran 15 real businesses for 77 hours, all 15 lost money", "url": "https://dealroom.co/news/179175-ai-agents-ran-15-real-businesses-for-77-hours-all-15-lost-money/", "publisher": "Dealroom News", "published": "2026-12-06"},
+    {"title": "Three leading AI models each got $1,000 to start a business and all 15 companies lost money", "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/", "publisher": "The Decoder", "published": "2026-12-12"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Losing the least won",
+    "subtitle": "15 AI-run businesses, $1,000 each, 77 hours: none profitable, top model made 0 sales",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
