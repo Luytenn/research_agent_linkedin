@@ -3,9 +3,24 @@
   "topic": "Your agent searched for its own guess: search smuggling in AI research agents",
   "category": "AI Agents",
   "sources": [
-    {"title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point", "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/", "publisher": "Dan Shapiro", "published": "2026-12-08"},
-    {"title": "Researcher Finds AI Models Smuggle Guesses Into Web Searches", "url": "https://letsdatascience.com/news/researcher-finds-ai-models-smuggle-guesses-into-web-searches-e057772e", "publisher": "Let's Data Science", "published": "2026-12-11"},
-    {"title": "Cognitive Bias Signatures in Search-Equipped LLM Agents: A Stage-Resolved Analysis", "url": "https://arxiv.org/abs/2611.05720", "publisher": "arXiv (AWS)", "published": "2026-11-05"}
+    {
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "publisher": "Dan Shapiro",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Researcher Finds AI Models Smuggle Guesses Into Web Searches",
+      "url": "https://letsdatascience.com/news/researcher-finds-ai-models-smuggle-guesses-into-web-searches-e057772e",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Cognitive Bias Signatures in Search-Equipped LLM Agents: A Stage-Resolved Analysis",
+      "url": "https://arxiv.org/abs/2611.05720",
+      "publisher": "arXiv (AWS)",
+      "published": "2026-11-05"
+    }
   ],
   "image": {
     "status": "generated",
@@ -23,5 +38,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-13T10:19:35Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
