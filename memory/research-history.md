@@ -1,5 +1,19 @@
 # Research history
 
+## 2026-12-13: CocoaPods trunk is read-only: KMP iOS builds and SwiftPM import (folder output/2026-12-13-cocoapods-read-only-kmp/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: CocoaPods trunk stopped accepting new podspecs Dec 2 2026 (plan posted Nov 30 2024; confirmed 02:00 Dec 3 JST, pod trunk push 403); existing pods still install. Firebase 12 last major on CocoaPods; Firebase Apple 13.0.0 Oct 7 SPM + binary only, min iOS 15; 13.3.0 Dec 9 crash fixes + eMudhra root removal. Google Mobile Ads: no new CocoaPods versions after Dec 2. Kotlin SwiftPM import Alpha (docs use KMP plugin 2.5.0-RC2): swiftPMDependencies {} in kotlin {}, Clang modules, Objective-C APIs; export as Swift package unsupported; dynamic frameworks linker errors, isStatic = true. Migration 3 steps (add alongside, Xcode direct integration, pod deintegrate + remove cocoapods {}). Agent skill kotlin-tooling-cocoapods-spm-migration (Kotlin/kotlin-agent-skills), review + test. GitLive firebase-kotlin-sdk 3.0.0 Dec 7 moved iOS to SPM (research only).
+Sources:
+- https://blog.cocoapods.org/CocoaPods-Specs-Repo/
+- https://firebase.google.com/support/release-notes/ios
+- https://firebase.google.com/docs/ios/cocoapods-deprecation
+- https://developers.google.com/ads/blog/posts/2026/11/prepare-for-cocoapods-read-only-mode
+- https://kotlinlang.org/docs/multiplatform/multiplatform-spm-import.html
+- https://kotlinlang.org/docs/multiplatform/multiplatform-cocoapods-spm-migration.html
+- https://kotlinlang.org/docs/multiplatform/multiplatform-cocoapods-spm-migration-ai.html
+- https://dev.classmethod.jp/en/articles/ios-dev-weekly-changes-20261208/
+Output: output/2026-12-13-cocoapods-read-only-kmp/
+
 ## 2026-12-13: Your AGENTS.md is a suggestion: coding agents and process rules (arXiv 2612.12229) (folder output/2026-12-13-agent-process-rules/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Ling et al. Dec 8 (U. Alberta, Microsoft, GitHub, Amii, Stony Brook); 771 process rules from 51 sources (15 Superpowers skills 346 rules, mini-SWE-agent/OpenCode prompts, CTXbench/OpenCode .md, SWE-bench Pro instruction); 4 models GPT-5.6-Luna, Qwen-3.8-Flash, GLM-5.3-Flash, DeepSeek-V4.1-Flash; mini-SWE-agent, 100 SWE-bench Pro, 14 mandatory rules; Gemini-3.5-Flash judge 90% agreement (110 traj.). Global adherence 52.5/46.4/41.7/38.4; deletion local GPT 72.2->34.0, range after 28.2-42.4; Don't->Do GPT 100->40; pass vs fail no significant difference; App. F: hooks over natural-language rules, formalize rules; runtime correction. Limits: one harness, 100 tasks, no second annotator. MindPattern claim 'paper never mentions hooks' contradicted, not used.

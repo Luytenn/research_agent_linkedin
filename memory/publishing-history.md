@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-13 | CocoaPods trunk is read-only: KMP iOS builds on cocoapods {} and SwiftPM import | draft | | |
 | 2026-12-13 | Your AGENTS.md is a suggestion: coding agents follow process rules about half the time | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | Losing the least won: AI agents ran 15 real businesses, none profitable | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | The checks passed, still not proved: OpenAI's unreviewed abc and Riemann preprints | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
