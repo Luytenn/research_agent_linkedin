@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "topic": "Your AGENTS.md is a suggestion: coding agents follow process rules 38.4-52.5% of the time (arXiv 2612.12229, U. Alberta/Microsoft/GitHub, Dec 8); deleted rules still 'followed' 28.2-42.4%, flipped don't->do GPT-5.6-Luna 100->40, adherence unrelated to passing; enforce with hooks/CI",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "url": "https://arxiv.org/abs/2612.12229",
+      "publisher": "arXiv (Ling et al.)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Coding Agents (Don't) Adhere to Process Requirements (HTML full text)",
+      "url": "https://arxiv.org/html/2612.12229v1",
+      "publisher": "arXiv (Ling et al.)",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Automate actions with hooks",
+      "url": "https://code.claude.com/docs/en/hooks-guide",
+      "publisher": "Anthropic (Claude Code docs)",
+      "published": ""
+    },
+    {
+      "title": "Your agent harness is billing you for rules the model ignores",
+      "url": "https://mindpattern.ai/s/2026-12-09-your-agent-harness-is-billing-you-for-rules-the-model-ignores",
+      "publisher": "MindPattern",
+      "published": "2026-12-09"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your AGENTS.md is a suggestion",
+    "subtitle": "Coding agents followed process rules 38-53% of the time; enforce what matters in code",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

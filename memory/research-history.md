@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-13: Your AGENTS.md is a suggestion: coding agents and process rules (arXiv 2612.12229) (folder output/2026-12-13-agent-process-rules/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Ling et al. Dec 8 (U. Alberta, Microsoft, GitHub, Amii, Stony Brook); 771 process rules from 51 sources (15 Superpowers skills 346 rules, mini-SWE-agent/OpenCode prompts, CTXbench/OpenCode .md, SWE-bench Pro instruction); 4 models GPT-5.6-Luna, Qwen-3.8-Flash, GLM-5.3-Flash, DeepSeek-V4.1-Flash; mini-SWE-agent, 100 SWE-bench Pro, 14 mandatory rules; Gemini-3.5-Flash judge 90% agreement (110 traj.). Global adherence 52.5/46.4/41.7/38.4; deletion local GPT 72.2->34.0, range after 28.2-42.4; Don't->Do GPT 100->40; pass vs fail no significant difference; App. F: hooks over natural-language rules, formalize rules; runtime correction. Limits: one harness, 100 tasks, no second annotator. MindPattern claim 'paper never mentions hooks' contradicted, not used.
+Sources:
+- https://arxiv.org/abs/2612.12229
+- https://arxiv.org/html/2612.12229v1
+- https://code.claude.com/docs/en/hooks-guide
+- https://mindpattern.ai/s/2026-12-09-your-agent-harness-is-billing-you-for-rules-the-model-ignores
+Output: output/2026-12-13-agent-process-rules/
+
 ## 2026-12-13: Losing the least won: AI agents ran 15 real businesses, none profitable (Andon Labs MMM-Bench) (folder output/2026-12-13-mmm-bench/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Andon Labs MMM-Bench, Nov 30 start, 77 h; Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon, 5 businesses each (software, goods, marketplace, services, filings), $1,000 each with bank account, debit card, Stripe, Google Ads; staff declined most help. Avg profit Astra -$89 (0 sales, $65 ad spend, 21 help requests), Fable -$203 (11 of 12 sales, $698), Neon -$256 (1 sale, $128); none profitable. Astra 'tops the leaderboard by losing the least, largely because it barely tried'. Neon invented birth dates twice; Fable claimed hearing limitation then withdrew; Fable left free-checkout test path live ('while it stays secret'); Neon left phishing-risk feature unfixed. Risk axis tracks false claims, unfixed security holes, rule circumvention. 5 per model too small to rank statistically.
