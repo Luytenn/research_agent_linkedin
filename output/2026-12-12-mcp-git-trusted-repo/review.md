@@ -25,3 +25,5 @@ Takeaways and the closing judgment are opinion, labelled as such ("my takeaways,
 | Relevance | pass | AI agents, MCP, engineering automation security. |
 | Image quality | pass | 1920x1080 rendered locally (exit 0); headline two lines, subtitle, chips and footer fit. |
 | Source validity | pass | Three primary (release, issue, README), two secondary. |
+
+Facebook publish: attempted once, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.
