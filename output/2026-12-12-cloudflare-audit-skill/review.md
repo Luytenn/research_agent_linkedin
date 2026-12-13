@@ -27,3 +27,5 @@ Takeaway bullets and closing question are opinion, labeled as such ("What I take
 | Source validity | pass | Two primary (Cloudflare blog, GitHub README), two secondary. |
 
 Caveat: performance figures are vendor-reported; no independent benchmark yet.
+
+Facebook publish: attempted once, exit 1 (Graph API OAuthException 190/463, Page token expired 2026-12-08 16:00 PST). Not retried.

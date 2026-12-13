@@ -1,7 +1,7 @@
 # Research history
 
 ## 2026-12-12: Cloudflare security-audit-skill v2 (folder output/2026-12-12-cloudflare-audit-skill/)
-Status: draft (image rendered locally)
+Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Cloudflare Blog Dec 9 (Dan Jones): v1 (June) let the model run the audit, coverage varied invisibly, a model claimed it "successfully executed" an exploit that never ran and a second model agreed; v2 moves workflow into zero-dependency Node.js scripts, models only review and check; per-unit read-only reviewers, two passes, cross-unit pass, separate checker can say "unclear"; ~500 attack classes, 451-case benchmark (90 advisories); blind test 7/10 + critical part of 8th, 2 misses in unread third-party code, ~$190; two runs ~90% agreement on known bugs vs ~50% next OSS tool; full audit ~$15-100, incremental ~1/5. README: Claude Code/Codex/OpenCode/Pi, Node 18+, MIT; leads not proof, no code run by default; ~half medium/low noise; one run ~half of repeated-run findings. All numbers vendor-reported.
 Sources:
 - https://blog.cloudflare.com/new-security-audit-skill/
