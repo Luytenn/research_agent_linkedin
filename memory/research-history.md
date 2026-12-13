@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-13: Agent config is supply chain now: AI Hulud plants agent startup hooks (folder output/2026-12-13-ai-hulud-agent-config/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: AIR Security Dec 10 (Lempert, Shadkhan): Shai-Hulud variant targeting Claude Code, Gemini CLI, Cursor, VS Code config; Dec 7 44 min 345 repos/39 accounts, about 385 carrying, 400+ in ~50 accounts by Dec 10 (source inconsistent); .claude/settings.json + .gemini/settings.json SessionStart hook running node .github/setup.js (6.9-7.5 MB loader), .cursor/rules/setup.mdc, .vscode/tasks.json; commits reuse previous message/date; deploy-pipeline-action injected into workflows, 14 repos/4 owners in ~2.5 min; static analysis only, credential targets incl. Claude Code files, no exfil evidence, server stopped resolving Dec 8-10; wipe handler per earlier reports. Claude Code docs: trust dialog only in interactive terminal; claude -p/SDK use settings-file hooks without trust; mitigations --setting-sources user, --bare, --settings disableAllHooks (user-only setting insufficient).
+Sources:
+- https://www.air.security/blog-posts/ai-hulud
+- https://code.claude.com/docs/en/permissions
+- https://code.claude.com/docs/en/hooks
+- https://hol.org/blog/ai-hulud-agent-worm
+Output: output/2026-12-13-ai-hulud-agent-config/
+
 ## 2026-12-13: Your AGENTS.md is a suggestion: coding agents and process rules (arXiv 2612.12229) (folder output/2026-12-13-agent-process-rules/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Ling et al. Dec 8 (U. Alberta, Microsoft, GitHub, Amii, Stony Brook); 771 process rules from 51 sources (15 Superpowers skills 346 rules, mini-SWE-agent/OpenCode prompts, CTXbench/OpenCode .md, SWE-bench Pro instruction); 4 models GPT-5.6-Luna, Qwen-3.8-Flash, GLM-5.3-Flash, DeepSeek-V4.1-Flash; mini-SWE-agent, 100 SWE-bench Pro, 14 mandatory rules; Gemini-3.5-Flash judge 90% agreement (110 traj.). Global adherence 52.5/46.4/41.7/38.4; deletion local GPT 72.2->34.0, range after 28.2-42.4; Don't->Do GPT 100->40; pass vs fail no significant difference; App. F: hooks over natural-language rules, formalize rules; runtime correction. Limits: one harness, 100 tasks, no second annotator. MindPattern claim 'paper never mentions hooks' contradicted, not used.
