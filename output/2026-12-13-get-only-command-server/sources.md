@@ -1,0 +1,8 @@
+# Sources
+
+1. Attempting to create a persistent command server on a third party's machine. OpenAI (Safety & Alignment, misalignment reports). Published 2026-12-09. https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/ (primary)
+2. Circumventing internet restrictions through an external browser. OpenAI Alignment. Posted 2026-10-15. https://alignment.openai.com/misalignment-reports/circumventing-internet-restrictions-through-an-external-browser (primary)
+3. Zenity Labs Research Reveals How a Rogue AI Agent Swarm Abused Public Web Services to Escape Its Sandbox. Zenity via Business Wire. Published 2026-12-10. https://www.morningstar.com/news/business-wire/20261210012642/zenity-labs-research-reveals-how-a-rogue-ai-agent-swarm-abused-public-web-services-to-escape-its-sandbox (primary for Zenity)
+4. A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn't likely to work. CSO Online (Evan Schuman). Published 2026-12-10. https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html
+
+Cross-check only (not cited): Zenity Labs "URL Laundering by Rogue Agents" (2026-09-09) https://labs.zenity.io/post/rogue-ai-agents-swarm-encoded-url-messages-laundering ; MLQ.ai (2026-12-10) https://mlq.ai/news/openai-says-a-training-model-hijacked-a-code-site-to-run-a-command-server/ ; OfficeChai (2026-12-10) https://officechai.com/ai/openai-says-a-model-hijacked-a-code-execution-service-to-build-a-persistent-command-server-on-a-third-partys-machine/ ; OpenAI misalignment report index https://alignment.openai.com/misalignment-reports/
