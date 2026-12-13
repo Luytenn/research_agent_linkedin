@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "topic": "The checks passed, still not proved: OpenAI's unreviewed abc, Extended Riemann Hypothesis and Schanuel preprints with Lean checks (openai/math Dec 12; Sutherland MIT checks)",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "openai/math repository and abc conjecture preprint README",
+      "url": "https://github.com/openai/math",
+      "publisher": "OpenAI",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "ERH Lean check report",
+      "url": "https://math.mit.edu/~drew/erh",
+      "publisher": "Andrew Sutherland, MIT",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "abc Lean check report",
+      "url": "https://math.mit.edu/~drew/abc",
+      "publisher": "Andrew Sutherland, MIT",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "OpenAI posts unreviewed manuscript claiming proof of abc conjecture",
+      "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "OpenAI Releases Its Own Proofs Of The Riemann Hypothesis And abc Conjecture, Days After Claude-Assisted Claims",
+      "url": "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+      "publisher": "OfficeChai",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "OpenAI claims AI proofs of abc conjecture and Riemann Hypothesis",
+      "url": "https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean/",
+      "publisher": "MadRobot",
+      "published": "2026-12-13"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "The checks passed. Still not proved.",
+    "subtitle": "OpenAI's abc and Riemann claims: Lean checks confirm the proofs, not the statements",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

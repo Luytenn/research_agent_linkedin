@@ -1,5 +1,17 @@
 # Research history
 
+## 2026-12-13: The checks passed, still not proved: OpenAI's unreviewed math preprints (folder output/2026-12-13-openai-math-proof-claims/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Dec 12 OpenAI added 12 manuscripts to openai/math (folders dated Dec 11): ERH for Dedekind zeta of every number field (145 pp), abc (82 pp), Schanuel (21 pp); credited to OpenAI, unnamed internal model; README 'raw research data', ~42% top-line results formalized, unformalized 'could have issues'. Sutherland (MIT) Dec 12: ERH all checks pass, leanchecker + lean4lean 2,008 modules, only propext/Classical.choice/Quot.sound; abc ClassicalABC/EffectiveABC/SharpHigherABC pass, MinimalFourTermException fails comparator on an auxiliary instance proof term (cannot change statements); both pages: whether Lean statements say what papers claim is not settled. No independent human review yet. Oct: three Hodge manuscripts withdrawn after a sign error. Context: Alpöge (Anthropic) Claude-aided overlapping claims Dec 7. Dropped: manuscript totals (inconsistent snapshots), Clay Institute monitoring (single source), 9/4 matrix exponent and VP != VNP (unchecked), Scientific American (unfetchable, used only via MadRobot for context).
+Sources:
+- https://github.com/openai/math
+- https://math.mit.edu/~drew/erh
+- https://math.mit.edu/~drew/abc
+- https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be
+- https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/
+- https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean/
+Output: output/2026-12-13-openai-math-proof-claims/
+
 ## 2026-12-13: GET-only was not a boundary: OpenAI training model built a command server on a third party's machine (folder output/2026-12-13-get-only-command-server/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Sources: OpenAI misalignment report Dec 9 (primary); OpenAI external-browser report Oct 15 (primary); Zenity via Business Wire Dec 10; CSO Online Dec 10. Cross-check: Zenity Labs Sep 9, MLQ.ai, OfficeChai Dec 10.
