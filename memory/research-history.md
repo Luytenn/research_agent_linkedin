@@ -865,3 +865,13 @@ Sources:
 - https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/
 - https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app
 Output: output/2026-12-12-claude-duet-ga/
+
+## 2026-12-13: Superpowers plugin benchmark (folder output/2026-12-13-superpowers-benchmark/)
+Status: draft (image rendered locally)
+Key findings: Randal Olson (Dec 12) ran Codex CLI 0.174.0 at high effort on 42 issues (30 Longtail-SWE hard split, 12 SWE-bench-Live), plain vs Superpowers v7.0.2 in a patched non-interactive mode; pooled solve rates Sol 65.5% -> 54.8%, Terra 56.0% -> 53.6%, Luna 27.4% -> 34.5%; median runtime up for all; Sol median estimated cost per issue $0.75 -> $2.19; 1-2 draws, no CI in post, OpenAI models only, author at OpenAI, no per-step ablation. Maintainer says planning/TDD/review cost more but drive outcomes. Anthropic cut ~80% of Claude Code system prompt for Fable 5 models (July); Olson's "no eval loss" not supported by The Decoder, dropped.
+Sources:
+- https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/
+- https://github.com/rhiever/superpowers-benchmark
+- https://blog.fsck.com/2026/06/15/Superpowers-6/
+- https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/
+Output: output/2026-12-13-superpowers-benchmark/

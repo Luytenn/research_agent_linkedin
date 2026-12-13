@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "topic": "More process, fewer fixes: Superpowers plugin benchmark lowers GPT-6.2 Sol solve rate 65.5% to 54.8% and nearly triples cost in Codex (Olson, Dec 12)",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "The Superpowers plugin is probably making your AI coding agent worse", "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/", "publisher": "Randal S. Olson", "published": "2026-12-12"},
+    {"title": "rhiever/superpowers-benchmark (README, methods)", "url": "https://github.com/rhiever/superpowers-benchmark", "publisher": "GitHub", "published": "2026-12-12"},
+    {"title": "Superpowers 6", "url": "https://blog.fsck.com/2026/06/15/Superpowers-6/", "publisher": "Jesse Vincent", "published": "2026-06-15"},
+    {"title": "Anthropic says it cut 80 percent of Claude Code's system prompt because Fable 5 models want a smaller system prompt", "url": "https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/", "publisher": "The Decoder", "published": "2026-07-02"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "More process, fewer fixes",
+    "subtitle": "Superpowers plugin: Sol 65.5% to 54.8% solved, cost per issue $0.75 to $2.19",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
