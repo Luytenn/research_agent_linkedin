@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "topic": "Let the lock designers test the locks: 227 cryptographers ask Anthropic and OpenAI for model access",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai/",
+      "publisher": "cryptography-letter.ai",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Joint statement on cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publisher": "Anthropic and OpenAI",
+      "published": "2026-12-05"
+    },
+    {
+      "title": "Cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publisher": "Claude changelog",
+      "published": "2026-12-08"
+    },
+    {
+      "title": "Cryptographers Urge Anthropic and OpenAI to Grant Researchers Access to Models",
+      "url": "https://letsdatascience.com/news/cryptographers-urge-anthropic-and-openai-to-grant-researcher-b2380fca",
+      "publisher": "Let's Data Science",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Un cri de coeur chiffre: why restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "publisher": "Paul Grubbs",
+      "published": "2026-12-08"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Let the lock designers test the locks",
+    "subtitle": "227 cryptographers ask Anthropic and OpenAI for vetted model access",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

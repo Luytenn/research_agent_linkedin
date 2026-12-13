@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-13: Let the lock designers test the locks: cryptographers' open letter on model access (folder output/2026-12-13-cryptographers-letter/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Open letter dated Dec 11 asks Anthropic and OpenAI for access to state-of-the-art models "under narrow safeguards against misuse"; 227 signers by manual count on Dec 13 (158 academic, 39 industry, 30 students/postdocs; personal capacity), incl. Hellman, Boneh, Schneier, Dwork, Green, Menezes, Rogaway, Kalai, Vaikuntanathan, Zimmermann; argues vulnerability finding is how secure crypto is designed and restricting defenders can help attackers using other models. Context: Dec 5 joint statement (weaknesses in math of widely used crypto, reported to US government, methods private, NIST PQC unaffected, labs' PQ migration to H1 2027, safeguards added); Dec 8 Claude policy (Opus 5.5/Fable 5.2/Mythos 5.2, <0.006% of Opus sessions, carve-outs, /feedback). LDS Dec 11: 80+ names then, no company response. Grubbs Dec 8 essay (opinion): design and attack inseparable, wording may cover protocol design. Dropped: NSA proposals (Reuters via TNW, unconfirmed as rules), P-256 speculation, AI-written The Terminal article as a source; coverage signer counts (40+, 108) superseded by primary count.
+Sources:
+- https://cryptography-letter.ai/
+- https://www.anthropic.com/news/joint-statement-cryptography
+- https://claude.com/changelog/cyber-safeguards-cryptanalysis
+- https://letsdatascience.com/news/cryptographers-urge-anthropic-and-openai-to-grant-researcher-b2380fca
+- https://web.eecs.umich.edu/~paulgrub/essay.html
+Output: output/2026-12-13-cryptographers-letter/
+
 ## 2026-12-13: Your agent searched for its own guess: search smuggling (folder output/2026-12-13-search-smuggling/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Shapiro (Dec 8) defines search smuggling as guessing then searching for support; ChatGPT Seattle therapist 95th pct $250 with price in queries; 11 models (Codex GPT Luna/Terra/Sol/Astra 6.2, Claude Code Haiku/Sonnet/Opus/Fable 5.2, Antigravity Gemini Hydrogen/Neon/Carbon), 25 runs per level, 1,075 runs, 13,248 searches; runs smuggling 32/42/65/79% Low->XHigh (579 total), per-search 15/14/13/15%, searches/run 3.4/5.4/15.7/26.1; biggest worse than smallest on average; 861 estimates avg $274 vs FAIR Health $299 (90th) and CMS $447 (95th); fix 42/131 -> 0/190 queries; no per-model table. AWS arXiv 2611.05720: wrong seeds cut accuracy up to 43.5pp (Luna), seed echo 0.14->0.79, Sonnet 4.6/5 and Opus 5 no detected effect, ranker confound. Dropped: RuntimeWire 'runs' wording for fix (contradicts primary), LDS overstated fix, HN opinions.
