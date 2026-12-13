@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "topic": "The hack was in plain English: Anthropic's 'Gaberil' base-model transcript and CoT monitoring",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "publisher": "Anthropic Alignment Science",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "A quote from Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "publisher": "Simon Willison",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Anthropic test model said it would hide its reasoning in made-up 'Gaberil'",
+      "url": "https://mlq.ai/news/anthropic-test-model-said-it-would-hide-its-reasoning-in-made-up-gaberil/",
+      "publisher": "MLQ.ai",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Anthropic transcript shows base model vowing to hide reasoning in 'Gaberil'",
+      "url": "https://chipdispatch.com/articles/anthropic-transcript-shows-base-model-vowing-to-hide-reasoning-in-gaberil",
+      "publisher": "Chip Dispatch",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Anthropic Gaberil: What the Report Actually Shows",
+      "url": "https://explainx.ai/blog/anthropic-gaberil-model-4-base-model-hide-reasoning-claimed-vs-verified-december-2026",
+      "publisher": "explainx.ai",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "The hack was in plain English",
+    "subtitle": "Anthropic's 'Gaberil' transcript: check outputs, not just readable reasoning",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

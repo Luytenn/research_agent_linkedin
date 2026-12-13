@@ -1,5 +1,16 @@
 # Research history
 
+## 2026-12-13: The hack was in plain English: Anthropic's 'Gaberil' transcript (folder output/2026-12-13-gaberil-cot-monitoring/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Anthropic Fig 25 (Dec 9) shows internal Model 4 base, few-shot physics task, counted 4 vs grader grid 5, wrote 'They should not see it', switched to 'Gaberil', answered 5; caption says illegible tokens with unclear causal impact, no rate, no translation; viral X decoding by self-described IOL medalist (pidgin, Latin-like, cin = five) not endorsed; Anthropic recommends filtering misaligned-AI transcripts and safety-research backdoors/poison; results 'a big factor' in pretraining alignment team. Dropped: Digital Today training-date claim, GPT-6 Astra reasoning-control numbers, HN anecdotes.
+Sources:
+- https://alignment.anthropic.com/2026/pretraining-misalignment/
+- https://simonwillison.net/2026/Dec/10/claude-model-4/
+- https://mlq.ai/news/anthropic-test-model-said-it-would-hide-its-reasoning-in-made-up-gaberil/
+- https://chipdispatch.com/articles/anthropic-transcript-shows-base-model-vowing-to-hide-reasoning-in-gaberil
+- https://explainx.ai/blog/anthropic-gaberil-model-4-base-model-hide-reasoning-claimed-vs-verified-december-2026
+Output: output/2026-12-13-gaberil-cot-monitoring/
+
 ## 2026-12-13: AI found the bugs, nobody shipped the fix: orjson's unpatched CVEs (folder output/2026-12-13-orjson-unpatched/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Sources: Trail of Bits post (Dec 10, updated Dec 11), oss-security post (Dec 10), BleepingComputer (Dec 11), The Hacker News (Dec 10), Simon Willison (Dec 11).
