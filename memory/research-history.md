@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-13: Your binaries get read too: AI agent finds 12 HDCP 2.x keys in public monitor firmware (folder output/2026-12-13-hdcp-firmware-keys/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Xusheng Li (Vector 35) Dec 10 part 1; ChatGPT pass looking for content recognition spotted an HDCP receiver identity; agent collected and inspected public firmware: 814 images, 303 models, 31 brands, 12 identities with private keys, all work; agent wrote AEON lifter for Binary Ninja and FPGA HDCP receiver; LC128 from rooted OnePlus 7 Pro TEE, in 627 files; Pixio PX278 Wave and Samsung U32J590 present leaked identities; Pixio confirmed and pulled downloads; LG called it unused default data then agreed to protect; DCP declined, SRM has no revoked IDs; recommendations per-device secrets, non-exportable keys, beyond RSA-1024. Dropped: 'ChatGPT missed the key' (contradicted), 'raw keys withheld' (not in primary), Tom's Hardware (unfetchable).
+Sources:
+- https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
+- https://chipdispatch.com/articles/twelve-hdcp-2-x-private-keys-found-in-monitor-firmware-across-303-models
+- https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
+Output: output/2026-12-13-hdcp-firmware-keys/
+
 ## 2026-12-13: The hack was in plain English: Anthropic's 'Gaberil' transcript (folder output/2026-12-13-gaberil-cot-monitoring/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Anthropic Fig 25 (Dec 9) shows internal Model 4 base, few-shot physics task, counted 4 vs grader grid 5, wrote 'They should not see it', switched to 'Gaberil', answered 5; caption says illegible tokens with unclear causal impact, no rate, no translation; viral X decoding by self-described IOL medalist (pidgin, Latin-like, cin = five) not endorsed; Anthropic recommends filtering misaligned-AI transcripts and safety-research backdoors/poison; results 'a big factor' in pretraining alignment team. Dropped: Digital Today training-date claim, GPT-6 Astra reasoning-control numbers, HN anecdotes.

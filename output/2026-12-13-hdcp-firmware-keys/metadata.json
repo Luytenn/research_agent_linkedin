@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "topic": "Your binaries get read too: AI agent finds 12 HDCP 2.x private keys in public monitor firmware",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware", "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html", "publisher": "Binary Ninja (Vector 35)", "published": "2026-12-10"},
+    {"title": "Twelve HDCP 2.x private keys found in monitor firmware across 303 models", "url": "https://chipdispatch.com/articles/twelve-hdcp-2-x-private-keys-found-in-monitor-firmware-across-303-models", "publisher": "Chip Dispatch", "published": "2026-12-12"},
+    {"title": "AI agent cracks HDCP 2.x HDMI encryption using private keys from 303 monitor models", "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/", "publisher": "MLQ.ai", "published": "2026-12-12"}
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "12 HDCP keys in public firmware",
+    "subtitle": "An AI agent read 814 monitor firmware images. Assume your binaries get read too.",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
