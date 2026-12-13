@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Mozilla finds 146 Firefox bugs with GPT-6 Cyber (folder output/2026-12-12-mozilla-gpt6-cyber/)
+Status: draft (image rendered locally)
+Key findings: OpenAI customer story Dec 11 (Brian Grinstead quoted): 146 bugs in ~3 weeks of live testing on current Firefox code, 17 high-severity; thin Python wrapper on Codex SDK; targets from threat model and file risk (memory safety, web-content exposure); own VM per target with source + fuzzing tools; gate 1 deterministic (e.g. crashing test case), gate 2 second agent checks validity incl. whether first agent altered code, rates severity; "extremely low false positive rate", no figure; suggested patch + test, engineer checks root cause, second engineer reviews; ~8x program-wide 2026 vs 2025; variant scan 198 targets -> 14 bugs (3 high). Mozilla Hacks May 7: 271 Mythos Preview bugs fixed in Firefox 150 (180 high/80 moderate/11 low), a number are sandbox escapes; GPT-4/Sonnet 3.5 static analysis showed promise but FP rate impractical. i10X: no Mozilla confirmation, no fix count. Fact-checker: 16 rows, 12 supported, 3 wording fixes, 1 opinion.
+Sources:
+- https://openai.com/business/customer-stories/mozilla-firefox-security/
+- https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/
+- https://www.firefox.com/en-US/blog/ai-security-zero-day-vulnerabilities/
+- https://i10x.ai/news/mozilla-gpt-6-cyber-146-firefox-bugs-17-high-two-agent-gates-fix-count-missing
+Output: output/2026-12-12-mozilla-gpt6-cyber/
+
 ## 2026-12-12: mcp-server-git trusts the repository (folder output/2026-12-12-mcp-git-trusted-repo/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: MCP reference servers v2.8.0 (Dec 11) ships mcp-server-git 2026.12.11, which "removes the server's hardening against hostile repositories"; repo trusted as Git trusts it, safe.directory is the boundary; repo-configured hooks/filters/drivers run; no Git version floor; LFS as content; promisor remotes allowed; git_merge/git_checkout no stricter than Git, destructiveHint; still vulns: args outside --repository, option injection, credential exposure. Issue #5839 (cliffhall, Dec 7): Git docs say untrusted .git is unsafe, each fix exposed the next bypass, server.py 725->3,873 (v2.0.0->v2.7.0) -> 1,730, tests 13,073 -> 5,558, no tool removed. Docker image sets safe.directory '*'. Another tool writing into .git (filesystem server) can plant config. Manifold GitSpawn: core.fsmonitor runs on background git status, clone doesn't trigger, repo must arrive as files.

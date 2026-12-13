@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-12 | A second agent that doubts the first: Mozilla's 146 Firefox bugs with GPT-6 Cyber | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your git server now trusts the repo: mcp-server-git drops hostile-repo hardening | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | A harness pretending to be a skill: Cloudflare security-audit-skill v2 | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Same usage, new count: GitHub Copilot usage metrics recount | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

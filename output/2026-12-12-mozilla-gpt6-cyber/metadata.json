@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "topic": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs in ~3 weeks (17 high-severity; OpenAI customer story Dec 11): two-gate pipeline (deterministic crash test, then a second agent checks the first did not alter code and rates severity), per-target VMs, engineer checks patch fixes root cause; no fix count or false-positive figure; context: 271 Mythos Preview bugs fixed in Firefox 150",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+      "publisher": "OpenAI",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Behind the Scenes Hardening Firefox with Claude Mythos Preview",
+      "url": "https://hacks.mozilla.org/2026/05/behind-the-scenes-hardening-firefox/",
+      "publisher": "Mozilla Hacks",
+      "published": "2026-05-07"
+    },
+    {
+      "title": "The zero-days are numbered",
+      "url": "https://www.firefox.com/en-US/blog/ai-security-zero-day-vulnerabilities/",
+      "publisher": "Firefox blog (Mozilla)",
+      "published": "2026-04-21"
+    },
+    {
+      "title": "Mozilla Reports 146 Firefox Bugs From GPT-6 Cyber: Two Agent Gates, No Fix Count",
+      "url": "https://i10x.ai/news/mozilla-gpt-6-cyber-146-firefox-bugs-17-high-two-agent-gates-fix-count-missing",
+      "publisher": "i10X",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "A second agent that doubts the first",
+    "subtitle": "How Mozilla gated 146 GPT-6 Cyber findings in Firefox",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
