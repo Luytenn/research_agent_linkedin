@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-12",
+  "topic": "mcp-server-git 2026.12.11 (MCP reference servers v2.8.0, Dec 11) drops hostile-repository hardening: repo trusted as Git trusts it, safe.directory is the boundary; repo hooks/filters/drivers run; issue #5839 rationale (each fix exposed the next bypass, server.py 725->3,873->1,730 lines); Docker image safe.directory '*'; combined .git-writing tools can plant config; GitSpawn core.fsmonitor context",
+  "category": "AI Agents",
+  "sources": [
+    {"title": "Release v2.8.0, modelcontextprotocol/servers", "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0", "publisher": "GitHub", "published": "2026-12-11"},
+    {"title": "Issue #5839: git: align the threat model with git's (trusted repositories) and remove the hardening it retires", "url": "https://github.com/modelcontextprotocol/servers/issues/5839", "publisher": "GitHub", "published": "2026-12-07"},
+    {"title": "mcp-server-git README v2.8.0", "url": "https://raw.githubusercontent.com/modelcontextprotocol/servers/v2.8.0/src/git/README.md", "publisher": "GitHub", "published": ""},
+    {"title": "MCP servers v2.8.0 patches fetch and filesystem flaws and trusts git repositories", "url": "https://aiagentnews.io/stories/mcp-servers-v2-8-0-patches-fetch-and-filesystem-flaws-and-trusts-git", "publisher": "AI Agent News", "published": "2026-12-11"},
+    {"title": "GitSpawn: A Single Flaw Lets Untrusted Repos Run Code in Claude Code, Codex, Cursor, and Grok", "url": "https://www.manifold.security/blog/ai-coding-agents-git-hijack", "publisher": "Manifold Security", "published": "2026-09-01"}
+  ],
+  "image": {"status": "generated", "provider": "local/pillow", "title": "Your git server now trusts the repo", "subtitle": "mcp-server-git drops its hostile-repository hardening", "error": ""},
+  "review": {"factual_accuracy": "pass", "originality": "pass", "writing": "pass", "relevance": "pass", "image_quality": "pass", "sources": "pass"},
+  "status": "draft",
+  "published": false
+}

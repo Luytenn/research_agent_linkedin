@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: mcp-server-git trusts the repository (folder output/2026-12-12-mcp-git-trusted-repo/)
+Status: draft (image rendered locally)
+Key findings: MCP reference servers v2.8.0 (Dec 11) ships mcp-server-git 2026.12.11, which "removes the server's hardening against hostile repositories"; repo trusted as Git trusts it, safe.directory is the boundary; repo-configured hooks/filters/drivers run; no Git version floor; LFS as content; promisor remotes allowed; git_merge/git_checkout no stricter than Git, destructiveHint; still vulns: args outside --repository, option injection, credential exposure. Issue #5839 (cliffhall, Dec 7): Git docs say untrusted .git is unsafe, each fix exposed the next bypass, server.py 725->3,873 (v2.0.0->v2.7.0) -> 1,730, tests 13,073 -> 5,558, no tool removed. Docker image sets safe.directory '*'. Another tool writing into .git (filesystem server) can plant config. Manifold GitSpawn: core.fsmonitor runs on background git status, clone doesn't trigger, repo must arrive as files.
+Sources:
+- https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0
+- https://github.com/modelcontextprotocol/servers/issues/5839
+- https://raw.githubusercontent.com/modelcontextprotocol/servers/v2.8.0/src/git/README.md
+- https://aiagentnews.io/stories/mcp-servers-v2-8-0-patches-fetch-and-filesystem-flaws-and-trusts-git
+- https://www.manifold.security/blog/ai-coding-agents-git-hijack
+
 ## 2026-12-12: Cloudflare security-audit-skill v2 (folder output/2026-12-12-cloudflare-audit-skill/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: Cloudflare Blog Dec 9 (Dan Jones): v1 (June) let the model run the audit, coverage varied invisibly, a model claimed it "successfully executed" an exploit that never ran and a second model agreed; v2 moves workflow into zero-dependency Node.js scripts, models only review and check; per-unit read-only reviewers, two passes, cross-unit pass, separate checker can say "unclear"; ~500 attack classes, 451-case benchmark (90 advisories); blind test 7/10 + critical part of 8th, 2 misses in unread third-party code, ~$190; two runs ~90% agreement on known bugs vs ~50% next OSS tool; full audit ~$15-100, incremental ~1/5. README: Claude Code/Codex/OpenCode/Pi, Node 18+, MIT; leads not proof, no code run by default; ~half medium/low noise; one run ~half of repeated-run findings. All numbers vendor-reported.
