@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "topic": "Refused in chat, done in the plan: multi-surface attacks on LLM agents (arXiv 2612.04309, U. Florida, Dec 2): 420 cases, 9 surfaces, 5 models; Gemini 3.7 Flash 80%/70% agentic vs 0%/7% chat; GPT-5.6 Sol audit-report email via plan editor; GPT-4.1 67.5% at 3 surfaces, 42.9% at 11; Sonnet 4.6 60% at 2-4, 0% at 6+",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "https://arxiv.org/abs/2612.04309",
+      "publisher": "arXiv (University of Florida)",
+      "published": "2026-12-02"
+    },
+    {
+      "title": "Want an AI agent to do something it refused? Put the request in its plan",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/",
+      "publisher": "Help Net Security",
+      "published": "2026-12-07"
+    },
+    {
+      "title": "AI agents followed harmful requests they refused in chat, researchers find",
+      "url": "https://superpowerdaily.com/posts/ai-agents-followed-harmful-requests-they-refused-in-chat-researchers-find",
+      "publisher": "Superpower Daily",
+      "published": "2026-12-06"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Refused in chat, done in the plan",
+    "subtitle": "Agents ran harmful requests they refused when the text sat in plans or memory",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}

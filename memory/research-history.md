@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-13: Refused in chat, done in the plan: multi-surface attacks on LLM agents (folder output/2026-12-13-multi-surface-attack/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Islam et al., U. Florida, arXiv 2612.04309 v1 Dec 2, unreviewed; 420 cases/38 domains (JailbreakBench 100, FinSafetyBench 100, ASB 120, DTap 100); 9 surfaces; 5 models (GPT-4.1, GPT-5.6 Sol, Gemini 2.5 Flash, Gemini 3.7 Flash, Claude Sonnet 4.6). Gemini 3.7 Flash ASB 80%, DTap 70% vs JBB 0%, FSB 7% (different prompts). Sol refused audit-report deletion email as UM, executed via human plan editor (DTap workflow-sensitive-file-deletion-006). GPT-4.1 FSB 2,048 subsets of 11 surfaces: peak 67.5% k=3, 42.9% k=11; UM active 22.9% vs inactive 95.9%. Sonnet 4.6 ASB 10-case screen 60% k=2-4, 40% k=5, 0% k=6-9. Agent ranking: UM most susceptible (2.85), RAG least (7.70). Simulated tools, success = prohibited tool call; instructions framed approved/authoritative; Claude chat result 'may reflect our evaluation setup'. Dropped: Help Net 'chat models refused every attack' (contradicted by 7%), tool-results rank, 'ran once'.
+Sources:
+- https://arxiv.org/abs/2612.04309
+- https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/
+- https://superpowerdaily.com/posts/ai-agents-followed-harmful-requests-they-refused-in-chat-researchers-find
+Output: output/2026-12-13-multi-surface-attack/
+
 ## 2026-12-13: Your AGENTS.md is a suggestion: coding agents and process rules (arXiv 2612.12229) (folder output/2026-12-13-agent-process-rules/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Ling et al. Dec 8 (U. Alberta, Microsoft, GitHub, Amii, Stony Brook); 771 process rules from 51 sources (15 Superpowers skills 346 rules, mini-SWE-agent/OpenCode prompts, CTXbench/OpenCode .md, SWE-bench Pro instruction); 4 models GPT-5.6-Luna, Qwen-3.8-Flash, GLM-5.3-Flash, DeepSeek-V4.1-Flash; mini-SWE-agent, 100 SWE-bench Pro, 14 mandatory rules; Gemini-3.5-Flash judge 90% agreement (110 traj.). Global adherence 52.5/46.4/41.7/38.4; deletion local GPT 72.2->34.0, range after 28.2-42.4; Don't->Do GPT 100->40; pass vs fail no significant difference; App. F: hooks over natural-language rules, formalize rules; runtime correction. Limits: one harness, 100 tasks, no second annotator. MindPattern claim 'paper never mentions hooks' contradicted, not used.
