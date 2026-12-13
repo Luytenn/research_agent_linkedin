@@ -1,5 +1,10 @@
 # Research history
 
+## 2026-12-13: AI found the bugs, nobody shipped the fix: orjson's unpatched CVEs (folder output/2026-12-13-orjson-unpatched/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Sources: Trail of Bits post (Dec 10, updated Dec 11), oss-security post (Dec 10), BleepingComputer (Dec 11), The Hacker News (Dec 10), Simon Willison (Dec 11).
+Key findings: found independently by Trail of Bits and OpenAI using GPT-5.6, GPT-6, GPT-6 Cyber; code execution when serializing untrusted data; weak hash in key cache alters parsed JSON (JWT admin forge demo, cross-request cache poisoning); five CVEs (3 OpenAI CNA, 2 CERT); 3.13.0 back to at least 3.10.6 affected, no downgrade; ~8M downloads/day, ~3,000/17,000 dependents; Aug 6 first contact, single maintainer reply Aug 26 without confirmation, 3.12.0 (Aug 14) and 3.13.0 (Oct 7) unfixed, CERT could not reach maintainer, Nov 17 deadline, Dec 10 disclosure; mitigations json or jiter, meteorjson (orjson 3.13 API, fixes through May 31 2027), conda-forge ships meteorjson for orjson installs; detect with uv tree --frozen --invert --package orjson. Conflicts: discovery date (BleepingComputer July 25, not on ToB page), download counts (8M/day vs 238M or 227M monthly), CERT vs CERT/CC.
+
 ## 2026-12-13: Your LLM traces are a key store, PostHog attack (folder output/2026-12-13-posthog-trace-keys/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Sources: PostHog incident report (Dec 11), PostHog AI Observability privacy mode docs, SecurityWeek on Braintrust (May 8), CSA research note on LiteLLM 1.107.0 (Oct 23).

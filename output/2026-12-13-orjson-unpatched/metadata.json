@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "topic": "AI found the bugs, nobody shipped the fix: orjson's five unpatched CVEs found with GPT models by Trail of Bits and OpenAI, maintainer unresponsive, disclosed without a patch (Dec 10)",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "publisher": "Trail of Bits",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "orjson disclosure post",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/11/1",
+      "publisher": "oss-security",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution",
+      "publisher": "BleepingComputer",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "orjson disclosure coverage",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "publisher": "The Hacker News",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson (link post)",
+      "url": "https://simonwillison.net/2026/dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "publisher": "Simon Willison",
+      "published": "2026-12-11"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "AI found the bugs. Nobody shipped the fix.",
+    "subtitle": "orjson: 5 CVEs, 8M downloads a day, no patched release",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
