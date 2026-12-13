@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-12: Cloudflare security-audit-skill v2 (folder output/2026-12-12-cloudflare-audit-skill/)
+Status: draft (image rendered locally)
+Key findings: Cloudflare Blog Dec 9 (Dan Jones): v1 (June) let the model run the audit, coverage varied invisibly, a model claimed it "successfully executed" an exploit that never ran and a second model agreed; v2 moves workflow into zero-dependency Node.js scripts, models only review and check; per-unit read-only reviewers, two passes, cross-unit pass, separate checker can say "unclear"; ~500 attack classes, 451-case benchmark (90 advisories); blind test 7/10 + critical part of 8th, 2 misses in unread third-party code, ~$190; two runs ~90% agreement on known bugs vs ~50% next OSS tool; full audit ~$15-100, incremental ~1/5. README: Claude Code/Codex/OpenCode/Pi, Node 18+, MIT; leads not proof, no code run by default; ~half medium/low noise; one run ~half of repeated-run findings. All numbers vendor-reported.
+Sources:
+- https://blog.cloudflare.com/new-security-audit-skill/
+- https://github.com/cloudflare/security-audit-skill
+- https://letsdatascience.com/news/cloudflare-open-sources-rebuilt-security-audit-skill-for-ai-a3cae17f
+- https://flaviocopes.com/cloudflare-security-audit-skill/
+Output: output/2026-12-12-cloudflare-audit-skill/
+
 ## 2026-12-12: GitHub Copilot usage metrics recount (folder output/2026-12-12-copilot-metrics-recount/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Key findings: GitHub Changelog Dec 11: Copilot code review (moved onto cloud agent platform earlier in 2026) was counted as cloud agent activity; cloud agent active users and used_copilot_cloud_agent/used_copilot_coding_agent now cloud agent only; each code review counts once in session_count (code_review client); requests without usable session ID no longer count toward session_count. Counts may drop from Dec 10 reports; usage, billing, request counts, token totals, ai_credits_used unchanged; past days not recalculated, wait a full 28 days. January v2 phases: Phase 2 Agent use = cloud agent/code review/CLI; Phase 3 Agent first = Copilot app or VS Code Agents window; ai_adoption_phase.version v2, earlier v1. Current v1 (docs): Phase 2 exactly one surface, Phase 3 app or 2+ surfaces; engagement = 2 distinct days in trailing 28. Oct 6: SDK-based IDE agent sessions mostly missing, some counted as CLI, no backfill. Fact-checker: 15 factual rows all supported, 1 inference consistent.

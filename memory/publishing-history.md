@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-12 | A harness pretending to be a skill: Cloudflare security-audit-skill v2 | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Same usage, new count: GitHub Copilot usage metrics recount | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your agent's home folder is loot: Mops Stealer takes .claude/.codex/.gemini | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-12 | Your 429s are not their downtime: Claude status page measures uptime by successful requests | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
