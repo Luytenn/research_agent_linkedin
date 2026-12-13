@@ -2,6 +2,7 @@
 
 | Date | Topic | Status | Published URL | Approved by |
 |------|-------|--------|---------------|-------------|
+| 2026-12-13 | Your agent searched for its own guess: search smuggling in AI research agents | draft | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | Your binaries get read too: AI agent finds 12 HDCP 2.x keys in public monitor firmware | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | The hack was in plain English: Anthropic's 'Gaberil' transcript | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |
 | 2026-12-13 | More process, fewer fixes: Superpowers plugin benchmark | draft (Facebook publish failed: expired Page token, exit 1, not retried) | | Standing policy (config/publish_policy.json) |

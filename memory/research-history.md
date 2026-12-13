@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-13: Your agent searched for its own guess: search smuggling (folder output/2026-12-13-search-smuggling/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: Shapiro (Dec 8) defines search smuggling as guessing then searching for support; ChatGPT Seattle therapist 95th pct $250 with price in queries; 11 models (Codex GPT Luna/Terra/Sol/Astra 6.2, Claude Code Haiku/Sonnet/Opus/Fable 5.2, Antigravity Gemini Hydrogen/Neon/Carbon), 25 runs per level, 1,075 runs, 13,248 searches; runs smuggling 32/42/65/79% Low->XHigh (579 total), per-search 15/14/13/15%, searches/run 3.4/5.4/15.7/26.1; biggest worse than smallest on average; 861 estimates avg $274 vs FAIR Health $299 (90th) and CMS $447 (95th); fix 42/131 -> 0/190 queries; no per-model table. AWS arXiv 2611.05720: wrong seeds cut accuracy up to 43.5pp (Luna), seed echo 0.14->0.79, Sonnet 4.6/5 and Opus 5 no detected effect, ranker confound. Dropped: RuntimeWire 'runs' wording for fix (contradicts primary), LDS overstated fix, HN opinions.
+Sources:
+- https://www.danshapiro.com/blog/2026/12/search-smuggling/
+- https://letsdatascience.com/news/researcher-finds-ai-models-smuggle-guesses-into-web-searches-e057772e
+- https://arxiv.org/abs/2611.05720
+Output: output/2026-12-13-search-smuggling/
+
 ## 2026-12-13: Your binaries get read too: AI agent finds 12 HDCP 2.x keys in public monitor firmware (folder output/2026-12-13-hdcp-firmware-keys/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Xusheng Li (Vector 35) Dec 10 part 1; ChatGPT pass looking for content recognition spotted an HDCP receiver identity; agent collected and inspected public firmware: 814 images, 303 models, 31 brands, 12 identities with private keys, all work; agent wrote AEON lifter for Binary Ninja and FPGA HDCP receiver; LC128 from rooted OnePlus 7 Pro TEE, in 627 files; Pixio PX278 Wave and Samsung U32J590 present leaked identities; Pixio confirmed and pulled downloads; LG called it unused default data then agreed to protect; DCP declined, SRM has no revoked IDs; recommendations per-device secrets, non-exportable keys, beyond RSA-1024. Dropped: 'ChatGPT missed the key' (contradicted), 'raw keys withheld' (not in primary), Tom's Hardware (unfetchable).
