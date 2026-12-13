@@ -3,10 +3,30 @@
   "topic": "Agent config is supply chain now: AI Hulud worm planted SessionStart hooks, Cursor rules and VS Code tasks in ~385 GitHub repos (400+ reached) to run a 7 MB credential-stealer loader; claude -p and SDK runs skip the workspace trust dialog and still use settings-file hooks",
   "category": "AI Agents",
   "sources": [
-    {"title": "AI Hulud", "url": "https://www.air.security/blog-posts/ai-hulud", "publisher": "AIR Security", "published": "2026-12-10"},
-    {"title": "Configure permissions (workspace trust; what runs before you trust a folder)", "url": "https://code.claude.com/docs/en/permissions", "publisher": "Anthropic (Claude Code docs)", "published": ""},
-    {"title": "Hooks reference", "url": "https://code.claude.com/docs/en/hooks", "publisher": "Anthropic (Claude Code docs)", "published": ""},
-    {"title": "AI Hulud worm plants credential stealer in GitHub repos for AI agents", "url": "https://hol.org/blog/ai-hulud-agent-worm", "publisher": "HOL", "published": "2026-12-11"}
+    {
+      "title": "AI Hulud",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "publisher": "AIR Security",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Configure permissions (workspace trust; what runs before you trust a folder)",
+      "url": "https://code.claude.com/docs/en/permissions",
+      "publisher": "Anthropic (Claude Code docs)",
+      "published": ""
+    },
+    {
+      "title": "Hooks reference",
+      "url": "https://code.claude.com/docs/en/hooks",
+      "publisher": "Anthropic (Claude Code docs)",
+      "published": ""
+    },
+    {
+      "title": "AI Hulud worm plants credential stealer in GitHub repos for AI agents",
+      "url": "https://hol.org/blog/ai-hulud-agent-worm",
+      "publisher": "HOL",
+      "published": "2026-12-11"
+    }
   ],
   "image": {
     "status": "generated",
@@ -24,5 +44,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-13T17:19:58Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
