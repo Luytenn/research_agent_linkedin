@@ -3,10 +3,30 @@
   "topic": "More process, fewer fixes: Superpowers plugin benchmark lowers GPT-6.2 Sol solve rate 65.5% to 54.8% and nearly triples cost in Codex (Olson, Dec 12)",
   "category": "AI Agents",
   "sources": [
-    {"title": "The Superpowers plugin is probably making your AI coding agent worse", "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/", "publisher": "Randal S. Olson", "published": "2026-12-12"},
-    {"title": "rhiever/superpowers-benchmark (README, methods)", "url": "https://github.com/rhiever/superpowers-benchmark", "publisher": "GitHub", "published": "2026-12-12"},
-    {"title": "Superpowers 6", "url": "https://blog.fsck.com/2026/06/15/Superpowers-6/", "publisher": "Jesse Vincent", "published": "2026-06-15"},
-    {"title": "Anthropic says it cut 80 percent of Claude Code's system prompt because Fable 5 models want a smaller system prompt", "url": "https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/", "publisher": "The Decoder", "published": "2026-07-02"}
+    {
+      "title": "The Superpowers plugin is probably making your AI coding agent worse",
+      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+      "publisher": "Randal S. Olson",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "rhiever/superpowers-benchmark (README, methods)",
+      "url": "https://github.com/rhiever/superpowers-benchmark",
+      "publisher": "GitHub",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "Superpowers 6",
+      "url": "https://blog.fsck.com/2026/06/15/Superpowers-6/",
+      "publisher": "Jesse Vincent",
+      "published": "2026-06-15"
+    },
+    {
+      "title": "Anthropic says it cut 80 percent of Claude Code's system prompt because Fable 5 models want a smaller system prompt",
+      "url": "https://the-decoder.com/anthropic-says-it-cut-80-percent-of-claude-codes-system-prompt-because-fable-5-models-want-a-smaller-system-prompt/",
+      "publisher": "The Decoder",
+      "published": "2026-07-02"
+    }
   ],
   "image": {
     "status": "generated",
@@ -24,5 +44,14 @@
     "sources": "pass"
   },
   "status": "draft",
-  "published": false
+  "published": false,
+  "publication_attempts": [
+    {
+      "platform": "facebook",
+      "at": "2026-12-13T07:19:55Z",
+      "exit_code": 1,
+      "error": "Graph API HTTP 400 OAuthException code 190 subcode 463: Page access token session expired 2026-12-08 16:00 PST",
+      "retried": false
+    }
+  ]
 }
