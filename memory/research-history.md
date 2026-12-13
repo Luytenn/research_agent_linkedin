@@ -1,5 +1,14 @@
 # Research history
 
+## 2026-12-13: Agents send 79% of the tokens: OpenRouter State of AI 2026 (folder output/2026-12-13-openrouter-agent-tokens/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: 3.13 quadrillion tokens through Nov 30 (25x); keys scored by 7-signal behavioural classifier (>=0.5 agentic); Feb 6 agents passed humans; 8.3x week of Nov 23; Nov agents 21% requests, 79% tokens, 54% spend; Oct 112 vs 6 turns, tool 80% vs 1%, 86,200 vs ~3,500 tokens/request; price $0.88->$0.14 (-84%), caching 33 pts, open-weight 28, input mix 16, newer models 3; cached input 28%->85%, agentic 55%->91%; open-weight 78% tokens; 43% of 247K guardrails spend limits, 95% below 80%; 82%/<3 months, 43%/<1 month. Dropped: 203T weekly (not on primary), 5.6 quadrillion 2027 projection, Stripe deal timing (sources disagree), region pinning 4%.
+Sources:
+- https://openrouter.ai/state-of-ai/2026
+- https://www.i-scoop.eu/openrouter-state-of-ai-2026/
+- https://cryptobriefing.com/openrouter-agentic-api-keys-203-trillion-tokens/
+Output: output/2026-12-13-openrouter-agent-tokens/
+
 ## 2026-12-13: Refused in chat, done in the plan: multi-surface attacks on LLM agents (folder output/2026-12-13-multi-surface-attack/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: Islam et al., U. Florida, arXiv 2612.04309 v1 Dec 2, unreviewed; 420 cases/38 domains (JailbreakBench 100, FinSafetyBench 100, ASB 120, DTap 100); 9 surfaces; 5 models (GPT-4.1, GPT-5.6 Sol, Gemini 2.5 Flash, Gemini 3.7 Flash, Claude Sonnet 4.6). Gemini 3.7 Flash ASB 80%, DTap 70% vs JBB 0%, FSB 7% (different prompts). Sol refused audit-report deletion email as UM, executed via human plan editor (DTap workflow-sensitive-file-deletion-006). GPT-4.1 FSB 2,048 subsets of 11 surfaces: peak 67.5% k=3, 42.9% k=11; UM active 22.9% vs inactive 95.9%. Sonnet 4.6 ASB 10-case screen 60% k=2-4, 40% k=5, 0% k=6-9. Agent ranking: UM most susceptible (2.85), RAG least (7.70). Simulated tools, success = prohibited tool call; instructions framed approved/authoritative; Claude chat result 'may reflect our evaluation setup'. Dropped: Help Net 'chat models refused every attack' (contradicted by 7%), tool-results rank, 'ran once'.

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "topic": "Agents send 79% of the tokens: OpenRouter State of AI 2026 (21% of requests, 8.3x humans week of Nov 23, 112 vs 6 turns, $0.88->$0.14 with caching 33 pts, agentic cache 55%->91%, 43% of tokens to models <1 month old)",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "State of AI 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "publisher": "OpenRouter",
+      "published": "2026-12"
+    },
+    {
+      "title": "OpenRouter's State of AI 2026 shows agents now drive most AI tokens, and few teams pin where they run",
+      "url": "https://www.i-scoop.eu/openrouter-state-of-ai-2026/",
+      "publisher": "i-SCOOP",
+      "published": "2026-12-09"
+    },
+    {
+      "title": "OpenRouter says agentic API keys used 203 trillion tokens in one week",
+      "url": "https://cryptobriefing.com/openrouter-agentic-api-keys-203-trillion-tokens/",
+      "publisher": "Crypto Briefing",
+      "published": "2026-12-12"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Agents send 79% of the tokens",
+    "subtitle": "21% of requests on OpenRouter, kept affordable by the cache",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
