@@ -1,5 +1,10 @@
 # Research history
 
+## 2026-12-13: Your LLM traces are a key store, PostHog attack (folder output/2026-12-13-posthog-trace-keys/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Sources: PostHog incident report (Dec 11), PostHog AI Observability privacy mode docs, SecurityWeek on Braintrust (May 8), CSA research note on LiteLLM 1.107.0 (Oct 23).
+Key findings: attacker read public source, MCP server bug reached internal services (Dec 6 19:35 UTC), SQLi in deprecated endpoint (32 queries), validation bug, data warehouse, searched 14 days of query logs and AI traces; 329 AI provider keys by provider; three key sources incl. PostHog's own AI feature traces ("If a trace contained a key, our copy contained it too."); 321 customers' names/emails viewed; <0.5% of orgs. Privacy mode drops inputs/outputs, keeps metadata, off by default. Braintrust AWS account breach, rotate org-level AI keys. LiteLLM: logged Claude Code request/response bodies may have held GitHub CLI tokens, foothold for 1.107.0 per LiteLLM, parts unconfirmed. Fact-checker: 27 rows, no contradictions, 6 wording fixes (hedging, key sources, viewed vs taken). Third-party coverage of PostHog thin (aggregators only, not used).
+
 ## 2026-12-12: Infostealers take coding agents' config folders (folder output/2026-12-12-agent-config-stealer/)
 Status: draft (image rendered locally; Facebook publish failed, expired Page token)
 Sources: Socket (Dec 7), Help Net Security (Dec 9), Dark Reading on AIR Security TrojanPony (Nov 30), Claude Code docs Authentication, Codex docs Authentication.

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-13",
+  "topic": "Your LLM traces are a key store: PostHog attacker took 329 AI provider keys via an MCP server bug, query logs and AI traces (Dec 6-8); Braintrust (May) and LiteLLM (Oct) show observability and gateway logs as credential stores",
+  "category": "AI Agents",
+  "sources": [
+    {
+      "title": "PostHog got attacked. Here's what we're doing about it",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "publisher": "PostHog",
+      "published": "2026-12-11"
+    },
+    {
+      "title": "Privacy mode (AI Observability docs)",
+      "url": "https://posthog.com/docs/ai-observability/privacy-mode",
+      "publisher": "PostHog",
+      "published": "2026-12-13"
+    },
+    {
+      "title": "Braintrust breach and AI provider key rotation",
+      "url": "https://www.securityweek.com/ai-firm-braintrust-prompts-api-key-rotation-after-data-breach/amp/",
+      "publisher": "SecurityWeek",
+      "published": "2026-05-08"
+    },
+    {
+      "title": "LiteLLM 1.107.0: When Model-Gateway Logs Become the Credential Store",
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-litellm-1107-gateway-log-token-compromise/",
+      "publisher": "Cloud Security Alliance",
+      "published": "2026-10-23"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Your LLM traces are a key store",
+    "subtitle": "PostHog attacker took 329 AI provider keys from traces and logs",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
