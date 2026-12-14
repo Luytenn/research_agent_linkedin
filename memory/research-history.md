@@ -1,5 +1,15 @@
 # Research history
 
+## 2026-12-13: Treat your AI as a possible insider: UK AISI first technical best practices (folder output/2026-12-13-aisi-frontier-practices/)
+Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
+Key findings: AISI published three voluntary v1.0 documents "for discussion" on Dec 10 (monitoring, AI R&D automation transparency, risk documentation). Monitoring: oversight-undermining activity unsanctioned, append-only tamper-evident logs the AI can't access (ideally kept a year), monitoring failure never counts as approval, recall/FPR at deployed threshold, red-team monitors, CoT monitor may be paired with action-only, two-person review, human review not gold standard. Risk docs: named senior sign-off for every high-stakes activity, internal deployments with real tool calls are high-stakes, different-group review, external review advisory, stop affected agents on control incident, fortnightly register and 48-hour notice to home government. R&D: share of AI findings humans independently verified, compute AI can allocate without approval. Contributor list attributed to PPC Land (not confirmed in PDF text read). No thresholds or enforcement; "may well not be sufficient".
+Sources:
+- https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+- AISI PDFs (monitoring, risk documentation, R&D automation), linked from the blog
+- https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models
+- https://ppc.land/uk-aisi-says-ai-labs-should-treat-their-own-models-as-insider-threats/
+Output: output/2026-12-13-aisi-frontier-practices/
+
 ## 2026-12-13: Before AI scans, keep the list: NSPM-19 (folder output/2026-12-13-nspm19-ai-cyber-inventory/)
 Status: draft (image rendered locally; Facebook publish result recorded in publishing-history.md)
 Key findings: NSPM-19 dated Dec 11 directs civilian agencies to use SI models/tools "as authorized, appropriate, and effective"; 30-day dynamically maintained inventory of internet-facing IT and OT; 60-day deeper-scan parameters for high-impact systems; 90-day risk assessment; 180-day remaining analysis; 12-month end-of-life replacement subject to appropriations; 60-day conditional civil-penalty relief for prompt disclosure and correction; CISA promotes secure SI test environments; Zero Trust plan for unpatchable IT/OT; PPD-41 review. Reactions: Leiserson "mixed bag" (workforce cuts), Barlet (tech adoption is not progress). Dropped: affected-state counts (17 vs more than a dozen), June EO details.

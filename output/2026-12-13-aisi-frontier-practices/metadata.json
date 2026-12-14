@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "topic": "Treat your AI as a possible insider: UK AISI's first technical best practices for frontier AI (monitoring, AI R&D automation transparency, risk documentation), Dec 10 2026",
+  "category": "AI",
+  "sources": [
+    {
+      "title": "Towards safer frontier AI development: our first technical best practices",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "publisher": "UK AI Security Institute",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Technical Best Practice for Monitoring of Frontier AI Systems",
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf",
+      "publisher": "UK AI Security Institute",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Technical Best Practice for Risk Documentation of High Stakes Frontier AI Activities",
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf",
+      "publisher": "UK AI Security Institute",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Technical Best Practice for Transparency into AI R&D Automation",
+      "url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf",
+      "publisher": "UK AI Security Institute",
+      "published": "2026-12-10"
+    },
+    {
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models",
+      "publisher": "The Decoder",
+      "published": "2026-12-12"
+    },
+    {
+      "title": "UK AISI says AI labs should treat their own models as insider threats",
+      "url": "https://ppc.land/uk-aisi-says-ai-labs-should-treat-their-own-models-as-insider-threats/",
+      "publisher": "PPC Land",
+      "published": "2026-12-13"
+    }
+  ],
+  "image": {
+    "status": "generated",
+    "provider": "local/pillow",
+    "title": "Treat your AI as a possible insider",
+    "subtitle": "UK AISI's first frontier AI best practices: monitoring, R&D transparency, risk sign-off",
+    "error": ""
+  },
+  "review": {
+    "factual_accuracy": "pass",
+    "originality": "pass",
+    "writing": "pass",
+    "relevance": "pass",
+    "image_quality": "pass",
+    "sources": "pass"
+  },
+  "status": "draft",
+  "published": false
+}
